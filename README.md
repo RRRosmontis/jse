@@ -1,24 +1,27 @@
 # jse
 
-本地实验代码与论文附录归档。附录以 `Full Version_20261208_c421f4e` 为唯一版本依据，不混入旧本地稿。
+实验代码与论文结果按实验分组。附录以完整稿快照 `c421f4e` 为准，不混入旧稿。
 
-| 目录 | 内容 |
-| --- | --- |
-| [appendix/full-version](appendix/full-version/) | 完整 TeX 快照及配图，保留原结构与编译入口；[附录 A–I](appendix/full-version/sections_new/appendix.tex) |
-| [materials/实验交接_20261120/研究实施](materials/实验交接_20261120/研究实施/) | 数据准备、窗口构造、模型适配、训练和核验脚本 |
-| [materials/next_experiments](materials/next_experiments/) | 补充实验、评分脚本及保存的结果（包括 P12 的 `e12/order_fix` 复算） |
-| [materials/cdr_fusion](materials/cdr_fusion/) | 压力回放、CDR 诊断、仿真与测试 |
-| [materials](materials/) | 原冻结评价、补全敏感性、外部压力及机制诊断的归档汇总 |
+- [src/](src/)：源码、测试和运行配置。第二层采用 `实验编号-实验名称`，如 [E12 标签敏感性](src/e12-label-sensitivity/)；无编号的主实验采用描述性名称，如 [RQ1 深度预测](src/rq1-deep-forecasting/) 和 [CDR 风险诊断](src/cdr-risk-diagnostics/)。
+- [results/](results/)：保存的评分和结果，采用与源码一致的实验目录名，如 [E12 结果](results/e12-label-sensitivity/)。只有结果或只有源码的实验只出现在相应目录中。
+- [完整稿与附录 A–I](results/paper-appendix/full-version/)：保留原 TeX 结构、配图及编译入口；[附录正文](results/paper-appendix/full-version/sections_new/appendix.tex)。
 
 ## 附录与实验索引
 
-- A–C：风险推导、22 场景和风险诊断见 [CDR 代码](materials/cdr_fusion/) 与 [压力评价结果](materials/final_2024_external_pressure/) 。历史 Bentkus 数值为开发诊断。
-- D：归一化与分层见 [E7](materials/next_experiments/e7/) 和 [Holm 校正 E2](materials/next_experiments/e2/)。
-- E–F：窗口、预处理与模型适配见 [主实验工程](materials/实验交接_20261120/研究实施/rq1_deep_models/)；置换与容量匹配见 [E10](materials/next_experiments/e10/) 和 [E2a](materials/next_experiments/e2a/)。
-- G–H：见 [补全与冻结评分](materials/final_2024_completed_sensitivity/)，[跨年归因 E4](materials/next_experiments/e4/)，[代理标签 E12](materials/next_experiments/e12/order_fix/)，[跨地区 ARX E14](materials/next_experiments/e14/)；I 为文献比较。
+| 附录 | 主要实验与结果 |
+| --- | --- |
+| A–C 风险诊断与压力评价 | [CDR 源码](src/cdr-risk-diagnostics/) · [CDR 结果](results/cdr-risk-diagnostics/) · [22 场景外部压力评价](results/external-pressure-2024/) |
+| D 归一化、国别分解与分层 | [E7 尺度与状态分层](results/e7-scale-and-state-strata/) · [E2 Holm 校正](results/e2-holm-correction/) |
+| E–F 建模与训练设置 | [RQ1 模型训练与配置](src/rq1-deep-forecasting/) · [E10 置换诊断](results/e10-permutation/) · [E2a 容量匹配](results/e2a-capacity-matched-control/) |
+| G–H 补全、跨年及稳健性 | [冻结结果](results/frozen-2024/) · [次级结果](results/secondary-2024/) · [补全结果](results/data-completion-2024/) · [E4 跨年归因代码](src/e4-cross-year-attribution/) · [E12 标签复算](results/e12-label-sensitivity/order_fix/) · [E14 外部 ARX](results/e14-external-arx/) |
+| I 文献比较 | [完整稿附录](results/paper-appendix/full-version/sections_new/appendix.tex) |
 
-## 归档范围
+## 运行归档脚本
 
-[SOURCES.json](SOURCES.json) 记录每个收录文件在原项目下的位置。第一方 Python 副本去掉三引号说明与装饰分隔线，保留有用的 `#` 注释。结果文件和 TeX 快照按原样保留。
+[运行入口](run_experiment.py) 会把文件复制到独立的临时工作区，并按 [LAYOUT.json](LAYOUT.json) 恢复脚本预期的原目录关系，不改写仓库中的归档结果。例如：
 
-本仓库不是完全自包含的重跑环境：不打包原始输入、逐样本预测归档、模型权重或第三方模型代码；主实验工程的上游版本清单和现有获取脚本随源码保存。部分脚本依赖原目录下未随仓库分发的输入，部分正式训练、置换和压力运行的执行记录仍在原运行环境。未核实本仓库可从零重现全部论文结果；保留各实验原有协议及已知边界，不把探查性结果等同于正文主评价。
+```sh
+python run_experiment.py src/cdr-risk-diagnostics/test_cdr_core.py
+```
+
+如需补充输入，先运行 `python run_experiment.py` 创建独立工作区，按原相对路径补齐文件，再用 `python run_experiment.py --workspace /path/to/workspace src/experiment/script.py` 运行。原始输入、逐样本预测归档、模型权重及第三方模型代码不在本仓库中；新布局不改变既有运行依赖。[SOURCES.json](SOURCES.json) 记录各文件来源。
