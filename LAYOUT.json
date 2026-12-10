@@ -409,21 +409,5 @@
   "results/rq2-mechanism/input_integrity.json": "materials/rq2_mechanism_results/input_integrity.json",
   "results/rq2-mechanism/post_hoc_constant_alpha_envelope.csv": "materials/rq2_mechanism_results/post_hoc_constant_alpha_envelope.csv",
   "results/rq2-mechanism/selection_surface.csv": "materials/rq2_mechanism_results/selection_surface.csv",
-  "results/rq2-mechanism/selection_vs_external_perturbation.csv": "materials/rq2_mechanism_results/selection_vs_external_perturbation.csv",
-  "results/paper-appendix/full-version/F4.png": "appendix/full-version/F4.png",
-  "results/paper-appendix/full-version/FULL_VERSION_BACKUP.txt": "appendix/full-version/FULL_VERSION_BACKUP.txt",
-  "results/paper-appendix/full-version/Figure_1.png": "appendix/full-version/Figure_1.png",
-  "results/paper-appendix/full-version/fig5_pressure_evaluation.png": "appendix/full-version/fig5_pressure_evaluation.png",
-  "results/paper-appendix/full-version/framework_workflow.png": "appendix/full-version/framework_workflow.png",
-  "results/paper-appendix/full-version/main.tex": "appendix/full-version/main.tex",
-  "results/paper-appendix/full-version/sections_new/appendix.tex": "appendix/full-version/sections_new/appendix.tex",
-  "results/paper-appendix/full-version/sections_new/data.tex": "appendix/full-version/sections_new/data.tex",
-  "results/paper-appendix/full-version/sections_new/discussion.tex": "appendix/full-version/sections_new/discussion.tex",
-  "results/paper-appendix/full-version/sections_new/framework.tex": "appendix/full-version/sections_new/framework.tex",
-  "results/paper-appendix/full-version/sections_new/frontmatter.tex": "appendix/full-version/sections_new/frontmatter.tex",
-  "results/paper-appendix/full-version/sections_new/introduction.tex": "appendix/full-version/sections_new/introduction.tex",
-  "results/paper-appendix/full-version/sections_new/references.tex": "appendix/full-version/sections_new/references.tex",
-  "results/paper-appendix/full-version/sections_new/related_work.tex": "appendix/full-version/sections_new/related_work.tex",
-  "results/paper-appendix/full-version/sections_new/results.tex": "appendix/full-version/sections_new/results.tex",
-  "results/paper-appendix/full-version/图3.png": "appendix/full-version/图3.png"
+  "results/rq2-mechanism/selection_vs_external_perturbation.csv": "materials/rq2_mechanism_results/selection_vs_external_perturbation.csv"
 }

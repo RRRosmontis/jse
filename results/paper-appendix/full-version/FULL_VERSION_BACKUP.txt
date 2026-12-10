@@ -1,5 +1,0 @@
-FULL VERSION
-Project: https://latex.rrrosmontis.icu/project/6b0b07d472a8a7331b9003a0
-Online HEAD verified: c421f4e3b64a36bf8368505e1a963407de942e96
-Snapshot date: 2026-12-08 (Asia/Shanghai)
-Verified project files: 15

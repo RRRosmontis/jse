@@ -410,20 +410,6 @@
   "results/rq2-mechanism/post_hoc_constant_alpha_envelope.csv": "materials/rq2_mechanism_results/post_hoc_constant_alpha_envelope.csv",
   "results/rq2-mechanism/selection_surface.csv": "materials/rq2_mechanism_results/selection_surface.csv",
   "results/rq2-mechanism/selection_vs_external_perturbation.csv": "materials/rq2_mechanism_results/selection_vs_external_perturbation.csv",
-  "results/paper-appendix/full-version/F4.png": "materials/tex/Full Version_20261208_c421f4e/F4.png",
-  "results/paper-appendix/full-version/FULL_VERSION_BACKUP.txt": "materials/tex/Full Version_20261208_c421f4e/FULL_VERSION_BACKUP.txt",
-  "results/paper-appendix/full-version/Figure_1.png": "materials/tex/Full Version_20261208_c421f4e/Figure_1.png",
-  "results/paper-appendix/full-version/fig5_pressure_evaluation.png": "materials/tex/Full Version_20261208_c421f4e/fig5_pressure_evaluation.png",
-  "results/paper-appendix/full-version/framework_workflow.png": "materials/tex/Full Version_20261208_c421f4e/framework_workflow.png",
-  "results/paper-appendix/full-version/main.tex": "materials/tex/Full Version_20261208_c421f4e/main.tex",
-  "results/paper-appendix/full-version/sections_new/appendix.tex": "materials/tex/Full Version_20261208_c421f4e/sections_new/appendix.tex",
-  "results/paper-appendix/full-version/sections_new/data.tex": "materials/tex/Full Version_20261208_c421f4e/sections_new/data.tex",
-  "results/paper-appendix/full-version/sections_new/discussion.tex": "materials/tex/Full Version_20261208_c421f4e/sections_new/discussion.tex",
-  "results/paper-appendix/full-version/sections_new/framework.tex": "materials/tex/Full Version_20261208_c421f4e/sections_new/framework.tex",
-  "results/paper-appendix/full-version/sections_new/frontmatter.tex": "materials/tex/Full Version_20261208_c421f4e/sections_new/frontmatter.tex",
-  "results/paper-appendix/full-version/sections_new/introduction.tex": "materials/tex/Full Version_20261208_c421f4e/sections_new/introduction.tex",
-  "results/paper-appendix/full-version/sections_new/references.tex": "materials/tex/Full Version_20261208_c421f4e/sections_new/references.tex",
-  "results/paper-appendix/full-version/sections_new/related_work.tex": "materials/tex/Full Version_20261208_c421f4e/sections_new/related_work.tex",
-  "results/paper-appendix/full-version/sections_new/results.tex": "materials/tex/Full Version_20261208_c421f4e/sections_new/results.tex",
-  "results/paper-appendix/full-version/图3.png": "materials/tex/Full Version_20261208_c421f4e/图3.png"
+  "results/joint-static-dynamic-gate/paired-mae.md": "附录结果表：tab:joint-gate-detail",
+  "results/e4-cross-year-attribution/paired-mae.md": "附录结果表：tab:years"
 }
