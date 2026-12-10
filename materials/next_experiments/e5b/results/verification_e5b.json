@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "country": "FRA",
+      "clean_max_abs_vs_task": 7.105427357601002e-15,
+      "n_common": 366
+    },
+    {
+      "country": "DEU",
+      "clean_max_abs_vs_task": 5.684341886080802e-14,
+      "n_common": 366
+    },
+    {
+      "country": "BEL",
+      "clean_max_abs_vs_task": 2.842170943040401e-14,
+      "n_common": 366
+    }
+  ],
+  "tasks": 3,
+  "countries": [
+    "FRA",
+    "DEU",
+    "BEL"
+  ],
+  "scenarios": [
+    "clean",
+    "cross_missing_all",
+    "cross_missing_oneborder",
+    "cross_scale_1p2",
+    "cross_unit_1000",
+    "cross_sign_reverse",
+    "cross_shift_p1",
+    "cross_shift_p2",
+    "cross_shift_m1",
+    "cross_shift_m2",
+    "local_covariates_missing",
+    "target_history_missing"
+  ],
+  "n_predictions": 13176,
+  "all_finite": true,
+  "role": "mechanism_input_sensitivity_replicated_base_strict",
+  "no_mae_or_R": true
+}

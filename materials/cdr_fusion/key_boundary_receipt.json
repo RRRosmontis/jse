@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "date": "2026-11-23",
+  "reviewer_agent_id": "786dcdfe-f2a7-4ace-b39e-a653d44011c2",
+  "review_report_sha256": "7d5936cb21cf627c9829710226dd4c565f5edd47c4eaa258c616088b6b8ec08c",
+  "receipt_written_by": "main session, from the independently written CMB_SIMULATION_REVIEW.md after its receipt write hit ENOSYS",
+  "development_replay_allowed": true,
+  "development_scope": ["2023 development", "2024 retrospective development"],
+  "new_period_allowed": false,
+  "strong_serial_dependence_claim": false,
+  "finite_sample": false,
+  "distribution_free": false,
+  "anytime": false,
+  "asymptotic_fixed_terminal": true,
+  "studentized_main_allowed": false,
+  "per_cell_or_argmax_rescue_allowed": false,
+  "n350_exact_90_percent_coverage_verified": false,
+  "AR_0_85_failure_preserved": true,
+  "core_sha256": "4f91321da698cd5f41fdf15e535a6efc35678dce2515de48bb49ab04a3857a75",
+  "simulation_sha256": "e70a904c4f005a85c8b81db4820ba632c50e525069d9045f29f811f48f2342e9",
+  "replay_adapter_sha256": "8f85d36540fa91b713b3430accd302464a77d8d809561cc92dfff2bacc4c25c5",
+  "preregistration_sha256": "95dce71180015336af1b0b4518885f9c9f0454ea5e2e7e475d043865d26b2f2c",
+  "theorem_sha256": "6593ffd5b1ee6aa7e825c4036ad4b8c3016266b627366934aff9d85b74e63a15",
+  "evidence_sha256": {
+    "screening_1000_corrected": "1d000e3210326d11edf7ff8aa75066c43baa410aaa2dc51a00db5ffdd4e508a6",
+    "key_10000_corrected": "8607144bfd2456182ede18884f92fc39c7fd9beb57cb46f4d136821f771d07d4",
+    "formal_B9999_R200": "792c597163c3b26e1f71f52fbd5890b3e7812544624afdea1e949a8207ddc76e",
+    "synthetic_core_smoke": "fd330fcecffae3bb500f0d29c54912b734005ab98b9778855a4272e1f2ac9f1a",
+    "results_report": "630779879166f299a0893e2276f7f9e507d03bba77a0a8a303768dd2919f6f03"
+  },
+  "required_real_gates": [
+    "all four units, formal B=9999, ell=14, two frozen seeds and exact decision stability",
+    "2023 full 363 days plus same-350-day exact-comparability audit",
+    "primary 2023 active coverage>=0.10 and at least two countries nonzero",
+    "2024 fixed_R_02 gain retention point estimate>=0.25 or NA if denominator<=1e-6, with absolute gains and paired CI",
+    "dependence/nondegeneracy/sensitivity audit; unstable or strong-dependence results are local or descriptive",
+    "all real baselines and ablations, including online_hedge",
+    "any real-gate failure stops without retuning block length, B, cap, model or dual-track selection"
+  ]
+}

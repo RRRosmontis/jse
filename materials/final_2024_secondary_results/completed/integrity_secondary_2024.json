@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-11-22T06:11:05.598246+00:00",
+  "passed": true,
+  "errors": [],
+  "version": "completed",
+  "labels_read_only_after_manifest_hash_verification": true,
+  "manifest_labels_read": false,
+  "manifest_sha256": "459abf94b5206396549350ea223e6b957e64c94dd26323ea6c89caac290e956a",
+  "checks": {
+    "direct_prediction_rows": 19764,
+    "R_prediction_rows": 6588,
+    "baseline_prediction_rows": 2196,
+    "msgnet_pairing_prediction_rows": 6588,
+    "label_rows": 1098,
+    "metric_rows": 32,
+    "internal_comparison_rows": 28,
+    "baseline_interval_rows": 64,
+    "all_daily_matrices": "366x3, complete; dropna forbidden",
+    "frozen_source_mappings": 54,
+    "msgnet_retrained": false,
+    "tuned_R": false,
+    "R_baseline": false,
+    "implementation_hashes_reverified": 7
+  },
+  "outputs_sha256": {
+    "metrics_secondary_2024.csv": "a60167813f5a2a253b2a3d62041f2f522a013016ef29a697c4ce6563ee7fb85d",
+    "internal_comparisons_secondary_2024.csv": "66a4225df679acd88ee10f9e017b89b0bd7d8e62f34410a1943870611421b344",
+    "baseline_intervals_secondary_2024.csv": "3b316e70f2fcdee81f1b224d5161e0657040131d33c736c5c819324e0b13c5d9",
+    "scores_secondary_2024.json": "696d3a87e61bc2744b7ebd88e57f476a6d8e4639d4c5400cc534f44889bd6502"
+  },
+  "uses_2024_for_selection": false
+}

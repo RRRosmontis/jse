@@ -1,0 +1,13 @@
+unit,method,country,mae
+timexer__natural,C,BEL,17.97021730457903
+timexer__natural,C,DEU,43.64908093573285
+timexer__natural,C,FRA,3.0522639869718255
+timexer__natural,C,equal_country_mean,21.557187409094567
+timexer__natural,L,BEL,18.386060356108768
+timexer__natural,L,DEU,43.95642526865339
+timexer__natural,L,FRA,2.9972887828473116
+timexer__natural,L,equal_country_mean,21.779924802536488
+timexer__natural,R,BEL,18.227703525434666
+timexer__natural,R,DEU,43.54817059931009
+timexer__natural,R,FRA,3.0522639869718255
+timexer__natural,R,equal_country_mean,21.609379370572196

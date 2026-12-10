@@ -1,0 +1,10 @@
+{
+  "task_root": "/data/public/AgentX/paper-xb/研究实施/rq1_deep_models/runs/rq1_2024_pressure_external/base_tasks/tasks",
+  "windows": "/data/public/AgentX/paper-xb/研究实施/rq1_deep_models/data/windows_28d_2024",
+  "input_sha256": {
+    "predictions_e5b.csv": "09544c8ef183b5af8ee54f778ab379d369168a831eedc6bd097a9820147c9fec",
+    "summary_e5b.csv": "e4067f8faa1403821a27a02b98950e89d61feb23a6e40d33471bd1a81743be53"
+  },
+  "verification_sha256": "f588d3d767f5d3b93d4bd51bb583b5f4080332e033c55db58a50350a8f04268b",
+  "role": "mechanism_input_sensitivity_replicated_base_strict"
+}

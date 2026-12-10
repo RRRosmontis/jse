@@ -1,0 +1,349 @@
+{
+  "created_utc": "2026-11-22T03:40:04.804262+00:00",
+  "predictions": {
+    "created_utc": "2026-11-22T03:40:04.365824+00:00",
+    "model": "MSGNet frozen 2024",
+    "evaluation_role": "post_freeze_data_completion_sensitivity_not_primary",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "alpha": {
+      "BEL": 0.55,
+      "DEU": 0.45,
+      "FRA": 0.45
+    },
+    "alpha_source": "runs/rq1_residual_20261121/selected_weights.csv (2022 validation only)",
+    "frozen_epochs_source": "runs/rq1_gpu_20261121/final/tasks/*/status.json best_epoch",
+    "frozen_epochs": {
+      "2024frozen__msgnet__FRA__L__s11": 9,
+      "2024frozen__msgnet__FRA__L__s22": 10,
+      "2024frozen__msgnet__FRA__L__s33": 5,
+      "2024frozen__msgnet__FRA__C__s11": 7,
+      "2024frozen__msgnet__FRA__C__s22": 2,
+      "2024frozen__msgnet__FRA__C__s33": 7,
+      "2024frozen__msgnet__DEU__L__s11": 4,
+      "2024frozen__msgnet__DEU__L__s22": 4,
+      "2024frozen__msgnet__DEU__L__s33": 12,
+      "2024frozen__msgnet__DEU__C__s11": 6,
+      "2024frozen__msgnet__DEU__C__s22": 2,
+      "2024frozen__msgnet__DEU__C__s33": 2,
+      "2024frozen__msgnet__BEL__L__s11": 4,
+      "2024frozen__msgnet__BEL__L__s22": 2,
+      "2024frozen__msgnet__BEL__L__s33": 3,
+      "2024frozen__msgnet__BEL__C__s11": 4,
+      "2024frozen__msgnet__BEL__C__s22": 2,
+      "2024frozen__msgnet__BEL__C__s33": 2
+    },
+    "primary_aggregation": "pair L/C/R within country/date/seed; absolute error per seed; mean errors across seeds within country/date; then contrasts",
+    "seed_mean_file_role": "secondary sensitivity only; not the preregistered primary contrast",
+    "per_seed_prediction_file": "predictions_per_seed_frozen.csv",
+    "per_seed_prediction_sha256": "9ab68aea8382319f23fce20acebafba68bf3e3519f1a8ef6fc6a030fdeee4061",
+    "seed_mean_prediction_file": "predictions_frozen.csv",
+    "seed_mean_prediction_sha256": "69f9e23b3d435ab89d9d3fe99270f7f912e9964c8b76c4bf58fe9b018767d787",
+    "task_files": {
+      "2024frozen__msgnet__FRA__L__s11": "22d4c15f00f4cc8ce5f85da0dea8361b5fb2adff58b182d67eeac25e1ef68194",
+      "2024frozen__msgnet__FRA__L__s22": "2e7d1d7d99aa6a6125296fab4400707fe8d5806342bd303c82ca38634220ab76",
+      "2024frozen__msgnet__FRA__L__s33": "67d7dffe5d7cfd8e781b56b5e8503404f9423f4263e0c3a66205c2aeaee5f7b9",
+      "2024frozen__msgnet__FRA__C__s11": "d3551d6806a6382f1cf19d9ea27832a9b5d50747b03451495c44e145cd86f4db",
+      "2024frozen__msgnet__FRA__C__s22": "19b120287bed289f7f4da123b83beeb4160d4956de614d94f642c4c0d4f29d10",
+      "2024frozen__msgnet__FRA__C__s33": "33ce1945f55e9feff2e5ad61ee220897446300419fc053a50a4b8bcb204836b8",
+      "2024frozen__msgnet__DEU__L__s11": "e96ec71802430b5aee1a9232eb74e7415bba5de86edc417068d7faee8cbea1cc",
+      "2024frozen__msgnet__DEU__L__s22": "a0dcd08d22c89c3ae5f3038d03618837764235c85055972de089dcd66c4bfdfc",
+      "2024frozen__msgnet__DEU__L__s33": "f4943259a2912ad55b74ec9fa133d3f1872bf42986064fde4941345f08798d7c",
+      "2024frozen__msgnet__DEU__C__s11": "288b5a48441c0ba270b57ea3721f61fe823556322c6f9248941f6b34adfbdcd5",
+      "2024frozen__msgnet__DEU__C__s22": "d38dc674d32d5a315346ea0b755be34ae101080a3fed32a8b8567778dabcb225",
+      "2024frozen__msgnet__DEU__C__s33": "c7a03755e0787654ea9a777bbc7e9e51b50d9138be248ffd16598e6e760625a1",
+      "2024frozen__msgnet__BEL__L__s11": "871e64b2b9faa7cbceae10c208d1853ca5bc5a50b2ccff52de6a51339f10aeae",
+      "2024frozen__msgnet__BEL__L__s22": "5e80a10a2962f357f8f8544e330d8d4efbbe5bc158ddbb4cc6829f4a4b821d7b",
+      "2024frozen__msgnet__BEL__L__s33": "bf2e117088f293e346a1e343b5ce356f452c491f2109c08f86394485163deba7",
+      "2024frozen__msgnet__BEL__C__s11": "3681b07fcf1c745cd804224c4f64309882062b5692f9e2f91a58a9a80379f137",
+      "2024frozen__msgnet__BEL__C__s22": "aa3a2e6f159fc33df67c4fa7c6245ea07b436ae8b9a8e55e0de11f7080cf5dee",
+      "2024frozen__msgnet__BEL__C__s33": "fc2faf33f255250060f41ad09e128c1bbeb6fcc5a39045c529253400d7a21849"
+    },
+    "labels_read": false,
+    "correction": "2026-11-22 independent review: restored the development-period error-mean convention"
+  },
+  "evaluation_role": "post_freeze_data_completion_sensitivity_not_primary",
+  "label_rows": 1098,
+  "label_flags": {
+    "N": 1097,
+    "F": 1
+  },
+  "label_source_sha256": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923",
+  "quality": "all",
+  "uses_2024_for_selection": false,
+  "multiplicity": "single confirmatory comparison: equal-country MSGNet R-L; per-country, R-C and C-L are exploratory and unadjusted",
+  "aggregation": "mean predictions across seeds, then absolute errors (sensitivity only)",
+  "metrics": [
+    {
+      "country": "BEL",
+      "method": "C",
+      "mae": 18.23766514062022
+    },
+    {
+      "country": "BEL",
+      "method": "L",
+      "mae": 18.132690039103988
+    },
+    {
+      "country": "BEL",
+      "method": "R",
+      "mae": 17.991525779776406
+    },
+    {
+      "country": "DEU",
+      "method": "C",
+      "mae": 45.97325479158579
+    },
+    {
+      "country": "DEU",
+      "method": "L",
+      "mae": 46.60822458904811
+    },
+    {
+      "country": "DEU",
+      "method": "R",
+      "mae": 45.34407738631312
+    },
+    {
+      "country": "FRA",
+      "method": "C",
+      "mae": 3.208158030240873
+    },
+    {
+      "country": "FRA",
+      "method": "L",
+      "mae": 3.4649884286672292
+    },
+    {
+      "country": "FRA",
+      "method": "R",
+      "mae": 3.3109394683816245
+    }
+  ],
+  "country_equal_mae": {
+    "C": 22.47302598748229,
+    "L": 22.73530101893978,
+    "R": 22.215514211490383
+  },
+  "comparisons": [
+    {
+      "candidate": "R",
+      "reference": "L",
+      "country": "FRA",
+      "dates": 366,
+      "candidate_mae": 3.3109394683816245,
+      "reference_mae": 3.4649884286672292,
+      "mae_difference": -0.15404896028560466,
+      "relative_gain_vs_reference": 0.04445872286645931,
+      "ci95": [
+        -0.23841652248295905,
+        -0.0721547114329426
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "R",
+      "reference": "L",
+      "country": "DEU",
+      "dates": 366,
+      "candidate_mae": 45.3440773863131,
+      "reference_mae": 46.60822458904811,
+      "mae_difference": -1.2641472027350054,
+      "relative_gain_vs_reference": 0.02712283537682857,
+      "ci95": [
+        -2.489998835408067,
+        -0.03304497603636317
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "R",
+      "reference": "L",
+      "country": "BEL",
+      "dates": 366,
+      "candidate_mae": 17.99152577977641,
+      "reference_mae": 18.132690039103988,
+      "mae_difference": -0.14116425932758112,
+      "relative_gain_vs_reference": 0.007785069894381574,
+      "ci95": [
+        -0.4742601994331143,
+        0.2220018856131069
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "R",
+      "reference": "L",
+      "country": "equal_country_mean",
+      "dates": 366,
+      "candidate_mae": 22.21551421149038,
+      "reference_mae": 22.735301018939776,
+      "mae_difference": -0.5197868074493971,
+      "relative_gain_vs_reference": 0.02286254345242166,
+      "ci95": [
+        -0.9450125906816697,
+        -0.08174637907109984
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "R",
+      "reference": "C",
+      "country": "FRA",
+      "dates": 366,
+      "candidate_mae": 3.3109394683816245,
+      "reference_mae": 3.208158030240873,
+      "mae_difference": 0.10278143814075134,
+      "relative_gain_vs_reference": -0.032037523454863714,
+      "ci95": [
+        -0.012454438355768262,
+        0.2124270933703579
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "R",
+      "reference": "C",
+      "country": "DEU",
+      "dates": 366,
+      "candidate_mae": 45.3440773863131,
+      "reference_mae": 45.97325479158579,
+      "mae_difference": -0.6291774052726743,
+      "relative_gain_vs_reference": 0.013685726801919382,
+      "ci95": [
+        -1.9943045778117747,
+        0.790332055202738
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "R",
+      "reference": "C",
+      "country": "BEL",
+      "dates": 366,
+      "candidate_mae": 17.99152577977641,
+      "reference_mae": 18.23766514062022,
+      "mae_difference": -0.2461393608438117,
+      "relative_gain_vs_reference": 0.013496210120427789,
+      "ci95": [
+        -0.6247141269626092,
+        0.10809916320080842
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "R",
+      "reference": "C",
+      "country": "equal_country_mean",
+      "dates": 366,
+      "candidate_mae": 22.21551421149038,
+      "reference_mae": 22.47302598748229,
+      "mae_difference": -0.25751177599191155,
+      "relative_gain_vs_reference": 0.01145870503310717,
+      "ci95": [
+        -0.7379841079055405,
+        0.21650850869144087
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "C",
+      "reference": "L",
+      "country": "FRA",
+      "dates": 366,
+      "candidate_mae": 3.208158030240873,
+      "reference_mae": 3.4649884286672292,
+      "mae_difference": -0.256830398426356,
+      "relative_gain_vs_reference": 0.07412157463542904,
+      "ci95": [
+        -0.44388156844612137,
+        -0.06634217638821652
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "C",
+      "reference": "L",
+      "country": "DEU",
+      "dates": 366,
+      "candidate_mae": 45.97325479158579,
+      "reference_mae": 46.60822458904811,
+      "mae_difference": -0.6349697974623311,
+      "relative_gain_vs_reference": 0.013623556852056852,
+      "ci95": [
+        -3.1103480954368723,
+        1.8331039715043573
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "C",
+      "reference": "L",
+      "country": "BEL",
+      "dates": 366,
+      "candidate_mae": 18.23766514062022,
+      "reference_mae": 18.132690039103988,
+      "mae_difference": 0.10497510151623057,
+      "relative_gain_vs_reference": -0.005789273477341029,
+      "ci95": [
+        -0.5618830573096453,
+        0.791112342846571
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    },
+    {
+      "candidate": "C",
+      "reference": "L",
+      "country": "equal_country_mean",
+      "dates": 366,
+      "candidate_mae": 22.47302598748229,
+      "reference_mae": 22.735301018939776,
+      "mae_difference": -0.26227503145748554,
+      "relative_gain_vs_reference": 0.01153602634242651,
+      "ci95": [
+        -1.1396607348822543,
+        0.6111960706275067
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    }
+  ]
+}

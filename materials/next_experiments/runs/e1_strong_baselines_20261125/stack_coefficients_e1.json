@@ -1,0 +1,114 @@
+{
+  "coefficients": {
+    "FRA": {
+      "country": "FRA",
+      "intercept": 5.24504854412509,
+      "b_L": 0.5253369004974555,
+      "b_C": 0.43381380949047205,
+      "fit_rows": 1083,
+      "fit_mae": 9.523784595625468,
+      "lp_status": 0,
+      "minimum_constraint_slack": -2.842170943040401e-14,
+      "coefficient_at_box_bound": false,
+      "lp_objective": 10314.258717124416,
+      "tie_break_l1_weight": 1e-08,
+      "coefficient_box": [
+        -1000000.0,
+        1000000.0
+      ],
+      "role": "secondary descriptive comparator; not in the Holm family"
+    },
+    "DEU": {
+      "country": "DEU",
+      "intercept": 126.44488347070599,
+      "b_L": 0.40305347344342973,
+      "b_C": 0.35085649521382384,
+      "fit_rows": 1083,
+      "fit_mae": 75.52758136162815,
+      "lp_status": 0,
+      "minimum_constraint_slack": -1.1368683772161603e-13,
+      "coefficient_at_box_bound": false,
+      "lp_objective": 81796.3706159152,
+      "tie_break_l1_weight": 1e-08,
+      "coefficient_box": [
+        -1000000.0,
+        1000000.0
+      ],
+      "role": "secondary descriptive comparator; not in the Holm family"
+    },
+    "BEL": {
+      "country": "BEL",
+      "intercept": 25.707612342095874,
+      "b_L": 0.3756540915734948,
+      "b_C": 0.4976595970301716,
+      "fit_rows": 1083,
+      "fit_mae": 44.18071024756505,
+      "lp_status": 0,
+      "minimum_constraint_slack": -5.684341886080802e-14,
+      "coefficient_at_box_bound": false,
+      "lp_objective": 47847.70919837868,
+      "tie_break_l1_weight": 1e-08,
+      "coefficient_box": [
+        -1000000.0,
+        1000000.0
+      ],
+      "role": "secondary descriptive comparator; not in the Holm family"
+    }
+  },
+  "rows": [
+    {
+      "country": "FRA",
+      "intercept": 5.24504854412509,
+      "b_L": 0.5253369004974555,
+      "b_C": 0.43381380949047205,
+      "fit_rows": 1083,
+      "fit_mae": 9.523784595625468,
+      "lp_status": 0,
+      "minimum_constraint_slack": -2.842170943040401e-14,
+      "coefficient_at_box_bound": false,
+      "lp_objective": 10314.258717124416,
+      "tie_break_l1_weight": 1e-08,
+      "coefficient_box": [
+        -1000000.0,
+        1000000.0
+      ],
+      "role": "secondary descriptive comparator; not in the Holm family"
+    },
+    {
+      "country": "DEU",
+      "intercept": 126.44488347070599,
+      "b_L": 0.40305347344342973,
+      "b_C": 0.35085649521382384,
+      "fit_rows": 1083,
+      "fit_mae": 75.52758136162815,
+      "lp_status": 0,
+      "minimum_constraint_slack": -1.1368683772161603e-13,
+      "coefficient_at_box_bound": false,
+      "lp_objective": 81796.3706159152,
+      "tie_break_l1_weight": 1e-08,
+      "coefficient_box": [
+        -1000000.0,
+        1000000.0
+      ],
+      "role": "secondary descriptive comparator; not in the Holm family"
+    },
+    {
+      "country": "BEL",
+      "intercept": 25.707612342095874,
+      "b_L": 0.3756540915734948,
+      "b_C": 0.4976595970301716,
+      "fit_rows": 1083,
+      "fit_mae": 44.18071024756505,
+      "lp_status": 0,
+      "minimum_constraint_slack": -5.684341886080802e-14,
+      "coefficient_at_box_bound": false,
+      "lp_objective": 47847.70919837868,
+      "tie_break_l1_weight": 1e-08,
+      "coefficient_box": [
+        -1000000.0,
+        1000000.0
+      ],
+      "role": "secondary descriptive comparator; not in the Holm family"
+    }
+  ]
+}

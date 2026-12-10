@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "reproduction_checks": [
+    {
+      "role": "primary_common_alpha",
+      "point_error": 4.5102810375396984e-17,
+      "ci95_low_error": 5.551115123125783e-17,
+      "ci95_high_error": 4.440892098500626e-16
+    },
+    {
+      "role": "secondary_policy_alpha",
+      "point_error": 3.8163916471489756e-17,
+      "ci95_low_error": 1.6653345369377348e-16,
+      "ci95_high_error": 4.996003610813204e-16
+    }
+  ],
+  "max_abs_R_cross_vs_frozen_R": 0.0,
+  "tost_definition": "p_lower=P(bootstrap mean<=-delta), p_upper=P(bootstrap mean>=delta), p=max; 90% equivalence interval",
+  "primary_margin": 0.5,
+  "sensitivity_margin": 0.25,
+  "evidence_role": "retrospective_mechanism_2024",
+  "input_hashes": {
+    "materials/next_experiments/e2a/alpha_selection_e2a.json": "24d0c9ceaaaceb1f59aa2137c6bbdf46f01de0ab09e2ec7b67106acc3e43d8b7",
+    "materials/next_experiments/e2a/inputs/final/msgnet__BEL__L2__s11/predictions.csv": "e7b219e2f1a3f323b578b93522602cb69d0f135be190240d7d33cce8f464e1bf",
+    "materials/next_experiments/e2a/inputs/final/msgnet__BEL__L2__s22/predictions.csv": "f0e02af7d46c6731a860ff67356a73fcabe42eee5eac88f23d3bf93a8e1c3396",
+    "materials/next_experiments/e2a/inputs/final/msgnet__BEL__L2__s33/predictions.csv": "ececa8b64a6bad61547930d9f798db47b9bf05ceb22ced54a5e614eb54720a79",
+    "materials/next_experiments/e2a/inputs/final/msgnet__DEU__L2__s11/predictions.csv": "169e4637a625d5a6ee711c6005c4f72b8fe30ef53831e4b41b132bbb4afa67b8",
+    "materials/next_experiments/e2a/inputs/final/msgnet__DEU__L2__s22/predictions.csv": "3f20a4114b93ef1670bf16b09a1471d5bd3c3eb3f5ffdc69fc325f88e21b0e95",
+    "materials/next_experiments/e2a/inputs/final/msgnet__DEU__L2__s33/predictions.csv": "63ab961cc0b4f78f046ce632586bac2e1b34aa4082b608b7c4c4d37c9a9bfade",
+    "materials/next_experiments/e2a/inputs/final/msgnet__FRA__L2__s11/predictions.csv": "32630342f73b68ef5aa5f246c70d6bfaa956bab47898d789150301ed6b45854e",
+    "materials/next_experiments/e2a/inputs/final/msgnet__FRA__L2__s22/predictions.csv": "47cf6f2f456c728abc2b152605fc3309fd1892d1eef52e32e9793b41f37c5722",
+    "materials/next_experiments/e2a/inputs/final/msgnet__FRA__L2__s33/predictions.csv": "f39e16377bcfbff05c9a0f5f95a9c5170fe75a1a5413bd55baabdc2c9eb760c3",
+    "materials/next_experiments/e2a/inputs/predictions_per_seed_frozen.csv": "ea0be7e111ce0441434b7846f6e628d1231f78508985832e771d17de86314967",
+    "materials/next_experiments/e2a/results/contrasts_e2a.csv": "258c535cd69f0d7a17525e4671e893224d806452492eece512c972dbf181ab44",
+    "materials/实验交接_20261120/核查资料/econ.csv": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923"
+  },
+  "script_sha256": "69a69c9e2595e5c7d4f5b5c0fd63fd22fb7096835d8eb3e09f9e354c8597a28d",
+  "protocol_sha256": "a4bc5b92863f36d56d8f06deb6e606fbd85dbbcd6a911ddb5a527c273c2c625e"
+}

@@ -1,0 +1,107 @@
+{
+  "base_model_identity": "replicated_base_strict",
+  "tasks": [
+    {
+      "country": "FRA",
+      "seed": 11,
+      "old_mae": 3.3767409790943406,
+      "new_mae": 3.3568158749408474,
+      "new_minus_old": -0.019925104153493134,
+      "external_vs_base_max": 0.0
+    },
+    {
+      "country": "FRA",
+      "seed": 22,
+      "old_mae": 3.1422690185133124,
+      "new_mae": 3.142197678118659,
+      "new_minus_old": -7.134039465350739e-05,
+      "external_vs_base_max": 0.0
+    },
+    {
+      "country": "FRA",
+      "seed": 33,
+      "old_mae": 3.7069915153291486,
+      "new_mae": 3.5301126258954594,
+      "new_minus_old": -0.17687888943368923,
+      "external_vs_base_max": 0.0
+    },
+    {
+      "country": "DEU",
+      "seed": 11,
+      "old_mae": 49.72022952711831,
+      "new_mae": 50.19988396996495,
+      "new_minus_old": 0.4796544428466376,
+      "external_vs_base_max": 0.0
+    },
+    {
+      "country": "DEU",
+      "seed": 22,
+      "old_mae": 46.56082701206384,
+      "new_mae": 46.56069482829554,
+      "new_minus_old": -0.0001321837683008198,
+      "external_vs_base_max": 0.0
+    },
+    {
+      "country": "DEU",
+      "seed": 33,
+      "old_mae": 47.402463646848204,
+      "new_mae": 47.40237247966865,
+      "new_minus_old": -9.116717955492959e-05,
+      "external_vs_base_max": 0.0
+    },
+    {
+      "country": "BEL",
+      "seed": 11,
+      "old_mae": 18.622122834242404,
+      "new_mae": 18.622452389756454,
+      "new_minus_old": 0.0003295555140496731,
+      "external_vs_base_max": 0.0
+    },
+    {
+      "country": "BEL",
+      "seed": 22,
+      "old_mae": 18.851792294802205,
+      "new_mae": 18.851615691928696,
+      "new_minus_old": -0.00017660287350906856,
+      "external_vs_base_max": 0.0
+    },
+    {
+      "country": "BEL",
+      "seed": 33,
+      "old_mae": 18.54758614284412,
+      "new_mae": 18.721945494787807,
+      "new_minus_old": 0.17435935194368568,
+      "external_vs_base_max": 0.0
+    }
+  ],
+  "country_summary": [
+    {
+      "country": "BEL",
+      "old_mae": 18.673833757296244,
+      "new_mae": 18.732004525490986,
+      "new_minus_old": 0.058170768194742095,
+      "level": "country_mean_over_seeds"
+    },
+    {
+      "country": "DEU",
+      "old_mae": 47.89450672867679,
+      "new_mae": 48.05431709264305,
+      "new_minus_old": 0.1598103639662606,
+      "level": "country_mean_over_seeds"
+    },
+    {
+      "country": "FRA",
+      "old_mae": 3.4086671709789336,
+      "new_mae": 3.3430420596516552,
+      "new_minus_old": -0.06562511132727862,
+      "level": "country_mean_over_seeds"
+    }
+  ],
+  "equal_country": {
+    "old_mae": 23.32566921898399,
+    "new_mae": 23.376454559261898,
+    "new_minus_old": 0.05078534027790802
+  },
+  "external_natural_matches_base_max": 0.0,
+  "labels_read_after_scores": true
+}

@@ -1,0 +1,328 @@
+{
+  "repository": "https://github.com/YoZhibo/MSGNet",
+  "commit": "953b8330a2ca469dab4955e804b46a61eb08a9c2",
+  "commit_date": "2024-02-11T15:04:20Z",
+  "retrieved_at_utc": "2026-11-18T11:02:44.560736+00:00",
+  "archive_url": "https://codeload.github.com/YoZhibo/MSGNet/zip/953b8330a2ca469dab4955e804b46a61eb08a9c2",
+  "archive_sha256": "aa6388fd3db6bc4bd594c6cb7653405fc5685e2ab36cce32852527aec33818a1",
+  "archive_file": "MSGNet_953b8330a2ca469dab4955e804b46a61eb08a9c2.zip",
+  "author_files_modified": false,
+  "license_files": [],
+  "files": [
+    {
+      "path": "data_provider/__pycache__/data_factory.cpython-38.pyc",
+      "bytes": 1174,
+      "sha256": "c3312d54bb89fea6541fa26c653ad30f575656297a93cebb15834468f7916270"
+    },
+    {
+      "path": "data_provider/__pycache__/data_factory.cpython-39.pyc",
+      "bytes": 1174,
+      "sha256": "9e4bec4cafa814f4463a3c41d7c653321a1e282c43834ab5012db2a2952e6ddd"
+    },
+    {
+      "path": "data_provider/__pycache__/data_loader.cpython-38.pyc",
+      "bytes": 15747,
+      "sha256": "20fcc93bac1c0253d412af2b629e9fae02b622cb95304628626c30d25eccb7ea"
+    },
+    {
+      "path": "data_provider/__pycache__/data_loader.cpython-39.pyc",
+      "bytes": 13481,
+      "sha256": "f2a433b3dc2e849b631c5c6377fafb4b23b50db3dcf2832e8c5ce84ec2718477"
+    },
+    {
+      "path": "data_provider/data_factory.py",
+      "bytes": 1561,
+      "sha256": "82d918de31ec9c8e09676eaf882b9edccf93cc399fcd59a6fa492cfae7e8da9f"
+    },
+    {
+      "path": "data_provider/data_loader.py",
+      "bytes": 18680,
+      "sha256": "03171fa8854b60fdd517cae87eca7903fb3f159dcc32ec313478d9fc3cf055a1"
+    },
+    {
+      "path": "exp/__pycache__/exp_basic.cpython-38.pyc",
+      "bytes": 1584,
+      "sha256": "1c52ac73bb86ee8705ae7148bb476f5f0ff3be0abc54ce2af7694610d80dd9f9"
+    },
+    {
+      "path": "exp/__pycache__/exp_basic.cpython-39.pyc",
+      "bytes": 1584,
+      "sha256": "995ce7c6f78289da2fe523863c3767a6cda475e3e14831022baa3f4b085e4839"
+    },
+    {
+      "path": "exp/__pycache__/exp_main.cpython-38.pyc",
+      "bytes": 8983,
+      "sha256": "c5b0b957cda55e3a024bec3b8a301becbb1cb947c2d9b23c9e352e7956d42f71"
+    },
+    {
+      "path": "exp/__pycache__/exp_main.cpython-39.pyc",
+      "bytes": 8965,
+      "sha256": "86b559c144e09303f31c640e491d34aaa202cd4880b67041fb1fd17753ba389a"
+    },
+    {
+      "path": "exp/exp_basic.py",
+      "bytes": 885,
+      "sha256": "6c69badaaf13536a212e2b96975e2d59ebd7b5546550e487ea52249173e10afe"
+    },
+    {
+      "path": "exp/exp_main.py",
+      "bytes": 15599,
+      "sha256": "40090a55a3768b0908320a9e323db8cbe842c81ba211e2a6bf692b2aebc4ff84"
+    },
+    {
+      "path": "exp/exp_stat.py",
+      "bytes": 3572,
+      "sha256": "2917c6bb8401e9348a0af2fcec226c0204f2c292c354252e3080705858a6b503"
+    },
+    {
+      "path": "layers/__pycache__/AutoCorrelation.cpython-38.pyc",
+      "bytes": 5608,
+      "sha256": "264127711b9c05b5c0ed75029f04d65b499e0f7f7641c6c9b12cec3b13a8e05c"
+    },
+    {
+      "path": "layers/__pycache__/AutoCorrelation.cpython-39.pyc",
+      "bytes": 5604,
+      "sha256": "3da2d3f834af291b1f36ceb8ed8a7d6ba5c066bee7de57ccfb3f41e1703529ad"
+    },
+    {
+      "path": "layers/__pycache__/Autoformer_EncDec.cpython-38.pyc",
+      "bytes": 6205,
+      "sha256": "79da6ffd68003bc62149f727af2fa90d25aa482784a64553b40b52e5dcb6b2b8"
+    },
+    {
+      "path": "layers/__pycache__/Autoformer_EncDec.cpython-39.pyc",
+      "bytes": 6187,
+      "sha256": "f190a4c1c5f89637687dae5eaf49bb83902a1a7c2dce142d56d0ec3c6d53ab0f"
+    },
+    {
+      "path": "layers/__pycache__/Embed.cpython-38.pyc",
+      "bytes": 8672,
+      "sha256": "21963bcc079455344c28f6c91925bdf6d1ab327784fd8c74fb6634ce0a5cfa9a"
+    },
+    {
+      "path": "layers/__pycache__/Embed.cpython-39.pyc",
+      "bytes": 7214,
+      "sha256": "01fb1b3ae56581e198f588041ed4d25b2de5e36cd683f4ea95a12bd81f252c87"
+    },
+    {
+      "path": "layers/__pycache__/MSGBlock.cpython-39.pyc",
+      "bytes": 10031,
+      "sha256": "fae20bd01d6558ea76c7d1ba4d6b9b1808c6c9d89fe7a339833bc96e5406f81a"
+    },
+    {
+      "path": "layers/__pycache__/SelfAttention_Family.cpython-38.pyc",
+      "bytes": 5159,
+      "sha256": "78a826416ed37710117253c1c61db85463fd63c965f8a2121105a32daade4040"
+    },
+    {
+      "path": "layers/__pycache__/SelfAttention_Family.cpython-39.pyc",
+      "bytes": 5143,
+      "sha256": "bd97a516342da8875d66b55a25f3a4227f731d38ed43de09cf5e027b9124f7fa"
+    },
+    {
+      "path": "layers/__pycache__/Transformer_EncDec.cpython-38.pyc",
+      "bytes": 4450,
+      "sha256": "02b4b6cf4d77fc8e59f1d8a5847c8b567ab7afcfb461d8156e6fd36117673671"
+    },
+    {
+      "path": "layers/__pycache__/Transformer_EncDec.cpython-39.pyc",
+      "bytes": 4436,
+      "sha256": "e2ea2166a4ab3474de44bc64e7e5fb3fda5720fcb7656045052d9d66cff65f31"
+    },
+    {
+      "path": "layers/AutoCorrelation.py",
+      "bytes": 6896,
+      "sha256": "74e8db1b2dcad20815e1a509d65706f61c14e7d2b29e88a766617012db7fa6ac"
+    },
+    {
+      "path": "layers/Autoformer_EncDec.py",
+      "bytes": 6162,
+      "sha256": "512a01144804da2a64ade5c1e687b624a0257238da18ea02af0720479ea216e2"
+    },
+    {
+      "path": "layers/Embed.py",
+      "bytes": 6778,
+      "sha256": "9448bacd680c0ce98f78aacad8587f4eea6263fbae484b6ec20fbcae17ddc6f8"
+    },
+    {
+      "path": "layers/MSGBlock.py",
+      "bytes": 10227,
+      "sha256": "a545d558ca79cb2abce23f4352f2132fa42ee66aae36906f53db4b43df7a6d2a"
+    },
+    {
+      "path": "layers/SelfAttention_Family.py",
+      "bytes": 6071,
+      "sha256": "92e5c265370f7aa736b5ce60a5454d0dace2de9921ba63f0c3fde66e3fa07ad2"
+    },
+    {
+      "path": "layers/Transformer_EncDec.py",
+      "bytes": 4715,
+      "sha256": "f7d5d057e6bdb93293044cce2c8b1009009e972e9cdaa859c1175b4ad27761a3"
+    },
+    {
+      "path": "models/__pycache__/Autoformer.cpython-39.pyc",
+      "bytes": 3539,
+      "sha256": "6f39271989978be6ce03a3b6859ce0fefa7f7321357a83124c2fa2be968aaa85"
+    },
+    {
+      "path": "models/__pycache__/DLinear.cpython-39.pyc",
+      "bytes": 2927,
+      "sha256": "fbc7bfca7ce5a91c029a103a87ca7ff3c36d4abb3bc8ef7f7b28c29653eeff8c"
+    },
+    {
+      "path": "models/__pycache__/Informer.cpython-39.pyc",
+      "bytes": 3213,
+      "sha256": "ce75de492b93758284674eabe715a3738589ffaffb29f6576addee8e60e0433e"
+    },
+    {
+      "path": "models/__pycache__/MSGNet.cpython-39.pyc",
+      "bytes": 3956,
+      "sha256": "be87446bbc666372856055cc755e9f68ef62fb4e20b47a16430c71a4522cd98b"
+    },
+    {
+      "path": "models/Autoformer.py",
+      "bytes": 6165,
+      "sha256": "69571eb9f31cec3620c3f72b841a3029d8bd6715083c0a54a6d44e6072390378"
+    },
+    {
+      "path": "models/DLinear.py",
+      "bytes": 3748,
+      "sha256": "f614cbb94ea30617ba06c5c1b7d4567563d655f07d4c8bba79b81288c9aeca1a"
+    },
+    {
+      "path": "models/Informer.py",
+      "bytes": 5080,
+      "sha256": "5ceb024cfddb28385290bf7b3b0e8aeaeddf4aa038b8b38f336390e79223e66b"
+    },
+    {
+      "path": "models/MSGNet.py",
+      "bytes": 5387,
+      "sha256": "08a5388ce828f3743ae2394c63a821b4b09758aa45702edc6560275183e469ea"
+    },
+    {
+      "path": "pic/main_result.jpg",
+      "bytes": 596194,
+      "sha256": "c2ec5e27d7aa6810fdb68834e40acfd1b5c8ec10345a34eee79c7cdc10fbf3b7"
+    },
+    {
+      "path": "pic/model1.jpg",
+      "bytes": 113119,
+      "sha256": "4b96fffd7678ad8b1301112f0f7c794e24b8377e1286e70ecd91c40657faae05"
+    },
+    {
+      "path": "pic/model2.jpg",
+      "bytes": 111281,
+      "sha256": "4ce74e2889b88f77af850456f648f8bb24d670f6cc69dfb7436640841fbd77f5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2095,
+      "sha256": "a2539c4b3b14e392f1a8cb66517e6edc7b40fd04f8cbae4a5d46263dc40dee41"
+    },
+    {
+      "path": "run_longExp.py",
+      "bytes": 10434,
+      "sha256": "726cb8ffe120436039f330cf1e810e380e71697265a7d712e20fa88c16341977"
+    },
+    {
+      "path": "scripts/electricity.sh",
+      "bytes": 2972,
+      "sha256": "46c6d6fb820b7303a11966ede3cabb853f77e71be38e7d657b8f52c4019b13b7"
+    },
+    {
+      "path": "scripts/ETTh1.sh",
+      "bytes": 2903,
+      "sha256": "77c11e69ff1462138e988d3143dca36c987b91c6979e641a83b68bc757ee8f1f"
+    },
+    {
+      "path": "scripts/ETTh2.sh",
+      "bytes": 2818,
+      "sha256": "45e6ea15097e029757c0874c01ede75ccc2ba71258cc78537844f0893c7aa154"
+    },
+    {
+      "path": "scripts/ETTm1.sh",
+      "bytes": 2761,
+      "sha256": "8bde6dd57103b65d1775cdea7292b89229ce1d04378b7fd279649742f8615761"
+    },
+    {
+      "path": "scripts/ETTm2.sh",
+      "bytes": 2843,
+      "sha256": "877c9bbc5ab18038f81a8ed335c0c593652eb75828d44de32a067df641f8c8c8"
+    },
+    {
+      "path": "scripts/exchange.sh",
+      "bytes": 2964,
+      "sha256": "2cf72d4d55b261f0466b3690c46afffd06650ebc9b54eb53672cdf289bb88e1d"
+    },
+    {
+      "path": "scripts/Flight.sh",
+      "bytes": 956,
+      "sha256": "7658c05c21b8eae88aeceeb6e6e486344b9c1b1d8fa2d4a64e9c823070659e0c"
+    },
+    {
+      "path": "scripts/weather.sh",
+      "bytes": 2825,
+      "sha256": "ac4b3db218996edfc4bab44278ce37cfb479495f6df3b0770e692a5980a7939b"
+    },
+    {
+      "path": "utils/__pycache__/masking.cpython-38.pyc",
+      "bytes": 1443,
+      "sha256": "e53a86995adc18cf51f2334ae6054103464dd43ad7f9f1d2b9c5d7d452177067"
+    },
+    {
+      "path": "utils/__pycache__/masking.cpython-39.pyc",
+      "bytes": 1463,
+      "sha256": "311fee94d4faea8638d72e8c71c9ce1eb783081073949e4bde233a677908787a"
+    },
+    {
+      "path": "utils/__pycache__/metrics.cpython-38.pyc",
+      "bytes": 2176,
+      "sha256": "69b6bc95ef27fe10e04d94b967421a1b844a11a1933341427ac30f8894e30fa9"
+    },
+    {
+      "path": "utils/__pycache__/metrics.cpython-39.pyc",
+      "bytes": 2176,
+      "sha256": "f00dfcdaa94c63840bd39b60a0327c918d9a49cbb02b58c9718fdc5df155c54a"
+    },
+    {
+      "path": "utils/__pycache__/timefeatures.cpython-38.pyc",
+      "bytes": 5323,
+      "sha256": "395c7eb54d862ddf2071ed073f7938a699eac00a89b881a3b65fb5d1c8896826"
+    },
+    {
+      "path": "utils/__pycache__/timefeatures.cpython-39.pyc",
+      "bytes": 5301,
+      "sha256": "a4ce41c52cf47a90a1f6d7ad3f1669acf56b2586a358a7f8ee43caf8eac2aa34"
+    },
+    {
+      "path": "utils/__pycache__/tools.cpython-38.pyc",
+      "bytes": 4245,
+      "sha256": "1f4cfa5b89532effa680e01fefb6a867aa18ee83d5d97f6e6e016db12fc5f666"
+    },
+    {
+      "path": "utils/__pycache__/tools.cpython-39.pyc",
+      "bytes": 4255,
+      "sha256": "8a4f7988e7ed6276897198878b371427c997131fd4563448304a606709ba1937"
+    },
+    {
+      "path": "utils/masking.py",
+      "bytes": 832,
+      "sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef"
+    },
+    {
+      "path": "utils/metrics.py",
+      "bytes": 1496,
+      "sha256": "48bd5771e60fb3d3b72f09383db9d405ae7f3419cefa376fda6af4d94dfcd629"
+    },
+    {
+      "path": "utils/timefeatures.py",
+      "bytes": 3743,
+      "sha256": "2ad031a425f6f02b88db1918333a30937e41b18f435df90e6bcbb6470427221b"
+    },
+    {
+      "path": "utils/tools.py",
+      "bytes": 3928,
+      "sha256": "9870b465a3c12eca0d7a0e58a7ff4df9874a1d0b7e273809d8bd96130a308450"
+    }
+  ]
+}

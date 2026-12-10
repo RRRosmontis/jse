@@ -1,0 +1,5 @@
+backbone,training,mean_voi,always_on_breakeven_cost,max_state_voi,min_state_voi
+msgnet,augmented,0.583,0.583,0.934,-0.408
+msgnet,natural,0.652,0.652,0.891,0.116
+timexer,augmented,0.234,0.234,0.298,0.163
+timexer,natural,0.173,0.173,0.263,0.107

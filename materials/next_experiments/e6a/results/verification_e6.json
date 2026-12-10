@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": {
+    "blocks": true,
+    "finite": true,
+    "drift_fixed5_reduces_harm": true,
+    "drift_fixed3_reduces_harm": true,
+    "stationary_false_revoke_reported": true,
+    "no_nan": true
+  },
+  "protocol_sha256": "58d3f661831580e2bf175bd35664917e66955f94d210a2e68bd6cf16227cb4cc",
+  "input_sha256": "7f7f3489d07e177082e34b9ba93f103c1cf9b1e517fe27f49836a977875a2215",
+  "layer": "FRA|2",
+  "dose": 0.25,
+  "reps": 5000,
+  "evidence_role": "semi_synthetic_policy_simulation_not_real_revocation",
+  "real_revocation": false
+}

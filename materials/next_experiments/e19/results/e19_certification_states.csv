@@ -1,0 +1,7 @@
+delta,country,theta,lrv,state_at_366,h_at_366,required_n_days,required_years
+0.5,FRA,-0.1891,0.793,equivalence,0.0912,31.5,0.09
+0.5,DEU,0.212,122.897,undetermined,1.1357,5691.8,15.55
+0.5,BEL,-0.0925,10.858,equivalence,0.3376,251.2,0.69
+0.25,FRA,-0.1891,0.793,undetermined,0.0912,821.4,2.24
+0.25,DEU,0.212,122.897,undetermined,1.1357,326941.7,893.28
+0.25,BEL,-0.0925,10.858,undetermined,0.3376,1681.5,4.59

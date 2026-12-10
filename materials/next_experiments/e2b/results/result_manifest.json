@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "protocol_sha256": "a4bc5b92863f36d56d8f06deb6e606fbd85dbbcd6a911ddb5a527c273c2c625e",
+  "script_sha256": "69a69c9e2595e5c7d4f5b5c0fd63fd22fb7096835d8eb3e09f9e354c8597a28d",
+  "verification_sha256": "b76695b8258e689694e6067c60f879befbaccd080a27a27354cc406a7818eec7",
+  "primary_margin": 0.5,
+  "sensitivity_margin": 0.25,
+  "evidence_role": "retrospective_mechanism_2024",
+  "outputs": {
+    "e2b_daily_contrasts.csv": "8012d77da54e0f55ea68388eaf821fe6f1069de07224a5982610c0b2909d451e",
+    "e2b_tost_results.csv": "ea21b34caae42b8e719fb331cc7ce554d10b71e0adcd211eefb8905a7b7f1385",
+    "input_hashes.json": "83f962d930e9d548d8ab021f82293da7ae762e0d267141012be9d04b5d7c1939",
+    "verification_e2b.json": "b76695b8258e689694e6067c60f879befbaccd080a27a27354cc406a7818eec7"
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "status": "frozen_before_final_2024_L2",
+  "role": "2022-only alpha selection; 2024 labels never used",
+  "alpha_C": {
+    "BEL": 0.55,
+    "DEU": 0.45,
+    "FRA": 0.45
+  },
+  "alpha_C_source": "materials/next_experiments/e2a/inputs/selected_weights.csv",
+  "alpha_C_source_sha256": "ee75554b5a49ee0b2c6ef82cefea0327d5dbc749552a987d8f159ecc06f24ef4",
+  "alpha_C_validation_rows": 1083,
+  "alpha_LL": {
+    "FRA": 0.5,
+    "DEU": 0.45,
+    "BEL": 0.5
+  },
+  "countries": [
+    {
+      "country": "FRA",
+      "alpha_LL": 0.5,
+      "selection_rows": 1083,
+      "curve": [
+        {
+          "alpha": 0.0,
+          "mae": 10.231301339336238
+        },
+        {
+          "alpha": 0.05,
+          "mae": 10.137559298237525
+        },
+        {
+          "alpha": 0.1,
+          "mae": 10.04911105688972
+        },
+        {
+          "alpha": 0.15,
+          "mae": 9.970120846192007
+        },
+        {
+          "alpha": 0.2,
+          "mae": 9.900811896122004
+        },
+        {
+          "alpha": 0.25,
+          "mae": 9.83944705015932
+        },
+        {
+          "alpha": 0.3,
+          "mae": 9.793165474897759
+        },
+        {
+          "alpha": 0.35,
+          "mae": 9.760196077830255
+        },
+        {
+          "alpha": 0.4,
+          "mae": 9.738422287757254
+        },
+        {
+          "alpha": 0.45,
+          "mae": 9.72477103444165
+        },
+        {
+          "alpha": 0.5,
+          "mae": 9.721359687997191
+        },
+        {
+          "alpha": 0.55,
+          "mae": 9.731896571850701
+        },
+        {
+          "alpha": 0.6,
+          "mae": 9.757622319760031
+        },
+        {
+          "alpha": 0.65,
+          "mae": 9.798766045044978
+        },
+        {
+          "alpha": 0.7,
+          "mae": 9.854620492853261
+        },
+        {
+          "alpha": 0.75,
+          "mae": 9.922955230418712
+        },
+        {
+          "alpha": 0.8,
+          "mae": 10.001764441743424
+        },
+        {
+          "alpha": 0.85,
+          "mae": 10.093351064063105
+        },
+        {
+          "alpha": 0.9,
+          "mae": 10.191266838038446
+        },
+        {
+          "alpha": 0.95,
+          "mae": 10.29427844358693
+        },
+        {
+          "alpha": 1.0,
+          "mae": 10.403723994303558
+        }
+      ],
+      "l1_source": "2019-2021 task validation predictions",
+      "l2_source": "masked C-shaped local-only 2022 validation"
+    },
+    {
+      "country": "DEU",
+      "alpha_LL": 0.45,
+      "selection_rows": 1083,
+      "curve": [
+        {
+          "alpha": 0.0,
+          "mae": 79.11265512187572
+        },
+        {
+          "alpha": 0.05,
+          "mae": 78.71011195915445
+        },
+        {
+          "alpha": 0.1,
+          "mae": 78.35292495590471
+        },
+        {
+          "alpha": 0.15,
+          "mae": 78.02941324565568
+        },
+        {
+          "alpha": 0.2,
+          "mae": 77.75637767622426
+        },
+        {
+          "alpha": 0.25,
+          "mae": 77.54060951886157
+        },
+        {
+          "alpha": 0.3,
+          "mae": 77.34817832975939
+        },
+        {
+          "alpha": 0.35,
+          "mae": 77.1881083952833
+        },
+        {
+          "alpha": 0.4,
+          "mae": 77.07315159976736
+        },
+        {
+          "alpha": 0.45,
+          "mae": 77.02329730942343
+        },
+        {
+          "alpha": 0.5,
+          "mae": 77.02454832246185
+        },
+        {
+          "alpha": 0.55,
+          "mae": 77.05780654904342
+        },
+        {
+          "alpha": 0.6,
+          "mae": 77.14207116297632
+        },
+        {
+          "alpha": 0.65,
+          "mae": 77.29128180226185
+        },
+        {
+          "alpha": 0.7,
+          "mae": 77.47646243750425
+        },
+        {
+          "alpha": 0.75,
+          "mae": 77.72051753886515
+        },
+        {
+          "alpha": 0.8,
+          "mae": 78.03262485380696
+        },
+        {
+          "alpha": 0.85,
+          "mae": 78.39084324995623
+        },
+        {
+          "alpha": 0.9,
+          "mae": 78.77776757448045
+        },
+        {
+          "alpha": 0.95,
+          "mae": 79.20619052828508
+        },
+        {
+          "alpha": 1.0,
+          "mae": 79.70572774166666
+        }
+      ],
+      "l1_source": "2019-2021 task validation predictions",
+      "l2_source": "masked C-shaped local-only 2022 validation"
+    },
+    {
+      "country": "BEL",
+      "alpha_LL": 0.5,
+      "selection_rows": 1083,
+      "curve": [
+        {
+          "alpha": 0.0,
+          "mae": 46.22463417975404
+        },
+        {
+          "alpha": 0.05,
+          "mae": 46.026624804303964
+        },
+        {
+          "alpha": 0.1,
+          "mae": 45.85764025930005
+        },
+        {
+          "alpha": 0.15,
+          "mae": 45.705806270156536
+        },
+        {
+          "alpha": 0.2,
+          "mae": 45.577045819508484
+        },
+        {
+          "alpha": 0.25,
+          "mae": 45.469767506170804
+        },
+        {
+          "alpha": 0.3,
+          "mae": 45.37690462221529
+        },
+        {
+          "alpha": 0.35,
+          "mae": 45.29933430348181
+        },
+        {
+          "alpha": 0.4,
+          "mae": 45.2340981192061
+        },
+        {
+          "alpha": 0.45,
+          "mae": 45.20149572066192
+        },
+        {
+          "alpha": 0.5,
+          "mae": 45.19396288956737
+        },
+        {
+          "alpha": 0.55,
+          "mae": 45.19898140571824
+        },
+        {
+          "alpha": 0.6,
+          "mae": 45.21369306032832
+        },
+        {
+          "alpha": 0.65,
+          "mae": 45.24329907504145
+        },
+        {
+          "alpha": 0.7,
+          "mae": 45.30460540728509
+        },
+        {
+          "alpha": 0.75,
+          "mae": 45.391695002701454
+        },
+        {
+          "alpha": 0.8,
+          "mae": 45.513459406878674
+        },
+        {
+          "alpha": 0.85,
+          "mae": 45.65771783071617
+        },
+        {
+          "alpha": 0.9,
+          "mae": 45.821027038791016
+        },
+        {
+          "alpha": 0.95,
+          "mae": 46.00258023276844
+        },
+        {
+          "alpha": 1.0,
+          "mae": 46.19869772017559
+        }
+      ],
+      "l1_source": "2019-2021 task validation predictions",
+      "l2_source": "masked C-shaped local-only 2022 validation"
+    }
+  ],
+  "grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "tie_break": "smaller alpha",
+  "input_files": {
+    "dev/msgnet__BEL__L2__s11/predictions_development.csv": "28d4935a3dd28f053164a997eb756b030ecacba032b97354c293976ff825d58a",
+    "dev/msgnet__BEL__L2__s11/predictions_validation.csv": "45e30137e64bca28fa276e80a6b2ff0f2ee6d938b6a738673f811fbff46a8394",
+    "dev/msgnet__BEL__L2__s11/training_history.csv": "a55b12ac6bae6029d8ca761099f6aff82163d9b84fbf5487c11f21173b837fd3",
+    "dev/msgnet__BEL__L2__s22/predictions_development.csv": "1636ec6ab2fed5b183170ee2c674c7d083f4c9b3e07a2f03f292b34ca24faa00",
+    "dev/msgnet__BEL__L2__s22/predictions_validation.csv": "a191813ca3976d8cf2aead4339495f9ab020d75d9364af511b2bca7131350ce1",
+    "dev/msgnet__BEL__L2__s22/training_history.csv": "e369a8969f027240dd61fb4a5033976ba130b9963bd833af13399307e06a8831",
+    "dev/msgnet__BEL__L2__s33/predictions_development.csv": "a170df2a41f029d01547312a0bb7feddefb13d5049adb2534604a3a02a374b2f",
+    "dev/msgnet__BEL__L2__s33/predictions_validation.csv": "3b5299b077d0760508e7d8c5cc974ce33dee127fd3f20328f33cdd17c9cd133b",
+    "dev/msgnet__BEL__L2__s33/training_history.csv": "b166fc712eaaec0f8ab3c8e621b0433a7ab5e5ca5d65b3e53def1583dc4cffbe",
+    "dev/msgnet__DEU__L2__s11/predictions_development.csv": "ecaf555e637b7e16ab83a667da4a776a852c3d1bced93791d5b219088a0c1beb",
+    "dev/msgnet__DEU__L2__s11/predictions_validation.csv": "ed62d34516aadb3386cec19179fe7d240873d99483ef0dbaafa0a4afff01db8b",
+    "dev/msgnet__DEU__L2__s11/training_history.csv": "10b3026bb2b37650a4a4643a4b205957855c57e2cf2a75a203019c72999a0664",
+    "dev/msgnet__DEU__L2__s22/predictions_development.csv": "5b3c9161667a828db21424ffb06049d19db06a108c4bd5def64267d9f4b992f9",
+    "dev/msgnet__DEU__L2__s22/predictions_validation.csv": "1299639fb07bfea14df5b3b4fe297414b5dcc1306ea974abcb53ace2c7a29c09",
+    "dev/msgnet__DEU__L2__s22/training_history.csv": "8e6648ead023b46004a913fe9dfadc538a9c6bfe7f5f3a7245a211f1d9a90312",
+    "dev/msgnet__DEU__L2__s33/predictions_development.csv": "8cd15b68bd229287b16b1454a62077db1031db284a30e11559560f92d75a428f",
+    "dev/msgnet__DEU__L2__s33/predictions_validation.csv": "ef47cad4e1438e49da71f7857a8433808242b12cbdb173c80cf5ab1ff0b7499b",
+    "dev/msgnet__DEU__L2__s33/training_history.csv": "a794fe37e8f6242507650b94dc5c93489e152051291ec653918b46af4ea1aca7",
+    "dev/msgnet__FRA__L2__s11/predictions_development.csv": "22eea55d68f3d39de6ab8d1581027b007806e9a5c769d2a7640e1730493e8907",
+    "dev/msgnet__FRA__L2__s11/predictions_validation.csv": "f226bce900aa0ec0664fdaef4cbee935b1dba6f6e963ae88ccfc5b3275f1cdfa",
+    "dev/msgnet__FRA__L2__s11/training_history.csv": "cb8d049b7d978f572dbdacecfd7d694de2955b28ebbf1f3d403c67a793c8d1a5",
+    "dev/msgnet__FRA__L2__s22/predictions_development.csv": "3ec12cab87d9d4c3b99ce0e0416d03394631bd79df021305398413dcf0914127",
+    "dev/msgnet__FRA__L2__s22/predictions_validation.csv": "d61cd7cad15089bd8fd50fdf1235ea9627525c56300c86513258e3dd864494fd",
+    "dev/msgnet__FRA__L2__s22/training_history.csv": "9e91c5b9b39cc7f1a3319dd69bf4615959a8ecf8ba4eeac432cff0de42401ba8",
+    "dev/msgnet__FRA__L2__s33/predictions_development.csv": "cb77b8fc04284373a847a9dfd1bf565375dbebb9af8a515492fa182716ae122e",
+    "dev/msgnet__FRA__L2__s33/predictions_validation.csv": "a55bb8da5a12691607e29d6e164b58fe9ac34c8de6f47d6ba7ef70c1c5cdd114",
+    "dev/msgnet__FRA__L2__s33/training_history.csv": "f0def8851ea4720e41f1cb5e53477002e8bd971a2b84ff8af2e01e3e8346ebe4",
+    "original_dev/msgnet__BEL__C__s11/predictions_validation.csv": "c60dc510ebfb736ce518e7018988b3908ea2f61871903a4704075322e181b314",
+    "original_dev/msgnet__BEL__C__s22/predictions_validation.csv": "30d173d508f553ff1c73b52403669956af6107c51827101a2a15eb617b543458",
+    "original_dev/msgnet__BEL__C__s33/predictions_validation.csv": "4d54fc166e69393772079ccf7063d4f52fb603ac429f9f84f81d9f0ee8a0fd8a",
+    "original_dev/msgnet__BEL__L__s11/predictions_validation.csv": "603f5a1f25192eba30ef2066615cdc918c00a48d5a1399eb5759605f17d2ca7d",
+    "original_dev/msgnet__BEL__L__s22/predictions_validation.csv": "4b46b7816a2ed70dfbbbaab6f5f9dec584109622232d0aa2ef51e3f76a74636d",
+    "original_dev/msgnet__BEL__L__s33/predictions_validation.csv": "878ecd0e0deabf1d1b317546827ac4b961226be3ade00d021398c9c9b016d950",
+    "original_dev/msgnet__DEU__C__s11/predictions_validation.csv": "06da9d4ef15b0ef1c3dd3d936ea5f47ec49a64b40f6d0bfbc25326fff546ff87",
+    "original_dev/msgnet__DEU__C__s22/predictions_validation.csv": "f6c3ada4cb47d6bd92bf11849333701b65aa9a3d85046b822291ee0925a46a36",
+    "original_dev/msgnet__DEU__C__s33/predictions_validation.csv": "ac3336bfbd3259e56890ef5055d412a87286071077675ed5c56c20f3d4846b0c",
+    "original_dev/msgnet__DEU__L__s11/predictions_validation.csv": "c4ddd6e96ce7c95c86563bdd6b6fb3a68a5c5a65f0755df1a864eecef09cf4fa",
+    "original_dev/msgnet__DEU__L__s22/predictions_validation.csv": "13d8498e91fbfc8cc08dcbd62ff578d70a42e54541eb138c8b85bea0f070d41f",
+    "original_dev/msgnet__DEU__L__s33/predictions_validation.csv": "6aa8473d8f344d0feb34bda8388ad429f3ad3bcdbe907e72b1c3aafa1b6d19d3",
+    "original_dev/msgnet__FRA__C__s11/predictions_validation.csv": "54b744d69cca3082665cbd8fc6bf1ee62a55cb2423c3864ca643fc79376c99c0",
+    "original_dev/msgnet__FRA__C__s22/predictions_validation.csv": "304cb56ae3a660136aefa03a7156837761ef5f6bc6fd5cbfd23eb10c70a2c327",
+    "original_dev/msgnet__FRA__C__s33/predictions_validation.csv": "a37f83dd982d0b8b61fe66b02f587de53ae9b47b2d987936d85bcdb508b599a7",
+    "original_dev/msgnet__FRA__L__s11/predictions_validation.csv": "1ea0a5093fc4c20a3610d085dbab19f20bc08fb997cd151accafc2527aec4c34",
+    "original_dev/msgnet__FRA__L__s22/predictions_validation.csv": "5137e2d0dfb6f4cde2f69ffc4cd7d1a346bd3a26ed4412227b0ae5d371ce6cc8",
+    "original_dev/msgnet__FRA__L__s33/predictions_validation.csv": "27c9ce30aec97297f9c0135972a8d03a7e76505e73d0dd9072affd0a4bfac660",
+    "selected_weights.csv": "ee75554b5a49ee0b2c6ef82cefea0327d5dbc749552a987d8f159ecc06f24ef4"
+  }
+}

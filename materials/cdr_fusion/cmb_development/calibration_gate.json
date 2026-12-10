@@ -1,0 +1,454 @@
+{
+  "new_period_allowed": false,
+  "note": "2024 prediction is a separate phase and remains locked in this invocation",
+  "primary_2023_nonvacuity_gate": false,
+  "primary_dependence_warning": false,
+  "receipt_sha256": "7e006fe028dd43b361d87c81b3666419be0df74c4493075fbbd4a78210c84644",
+  "test_2024_prediction_allowed": false,
+  "units": {
+    "msgnet__augmented": {
+      "B": 9999,
+      "active_by_country": {
+        "BEL": 0.0,
+        "DEU": 0.0,
+        "FRA": 0.0
+      },
+      "active_coverage": 0.0,
+      "asymptotic": true,
+      "certificate_sha256": "914f6678effd3145c5f077224b6bce41dedb21b45b52a1f3f97156e96f07e26c",
+      "countries_with_nonzero_active": 0,
+      "daily_receipt": {
+        "R_sha256": "222794719a00b576a6f725d105903786a1569dfc7e34b59d91b6fe22b23904a6",
+        "X_sha256": "0274c2e57bd81639fb65f9035f628d2619dba22e9e10583475c0e8faac820dee",
+        "active_weight_sha256": "b13173ea1cc4342f56a5022b9708bc0a27aba0752f2e9c3d4c9752c9c7b3da29",
+        "axes": {
+          "R": "[date,12,5]",
+          "X": "[date,12,5]",
+          "active_weight": "[date,12]",
+          "row_count": "[date,12]"
+        },
+        "dtypes": {
+          "R": "float64",
+          "X": "float64",
+          "active_weight": "float64",
+          "row_count": "int64"
+        },
+        "n_days": 363,
+        "path": "/data/public/AgentX/paper-xb/研究实施/rq1_deep_models/runs/cdr_fusion_20261122/cmb_development/msgnet__augmented/daily_2023.npz",
+        "row_count_sha256": "09ddf88a8705acf7935ecbb3b3ece11043de3375cb84cad9418c570bb33a3405",
+        "row_weight": 0.005050505050505051,
+        "sha256": "119ca111c474cb219f93346b66860c1b44b0d99bd1aacc2f012c974a2d02825c"
+      },
+      "dependence": {
+        "interpretation": "diagnostic only; AR(.85) simulation showed substantial undercoverage",
+        "median_abs_lag1_autocorrelation": 0.25461764715216506,
+        "median_lrv_gamma0_ratio": 1.7901701704399677,
+        "nondegenerate_coordinates": 48,
+        "share_lrv_gamma0_ratio_gt4": 0.0,
+        "strong_dependence_warning": false
+      },
+      "distribution_free": false,
+      "ell": 14,
+      "evidence_identity": "2023 development asymptotic diagnostic only",
+      "finite_sample": false,
+      "n_days": 363,
+      "new_period_labels_read": false,
+      "numerically_stable": true,
+      "same350_active_coverage": 0.0,
+      "same350_signature_match": true,
+      "same350_tail_excluded": [
+        "2023-12-17",
+        "2023-12-18",
+        "2023-12-19",
+        "2023-12-20",
+        "2023-12-21",
+        "2023-12-22",
+        "2023-12-23",
+        "2023-12-24",
+        "2023-12-25",
+        "2023-12-26",
+        "2023-12-27",
+        "2023-12-28",
+        "2023-12-29"
+      ],
+      "sensitivities": {
+        "28": {
+          "active_coverage": 0.0,
+          "doses": {
+            "BEL|0": 0.0,
+            "BEL|1": 0.0,
+            "BEL|2": 0.0,
+            "BEL|3": 0.0,
+            "DEU|0": 0.0,
+            "DEU|1": 0.0,
+            "DEU|2": 0.0,
+            "DEU|3": 0.0,
+            "FRA|0": 0.0,
+            "FRA|1": 0.0,
+            "FRA|2": 0.0,
+            "FRA|3": 0.0
+          },
+          "q_harm": 0.20951280087138657,
+          "q_safe": 0.21412395615800883,
+          "unit_local": true
+        },
+        "7": {
+          "active_coverage": 0.0,
+          "doses": {
+            "BEL|0": 0.0,
+            "BEL|1": 0.0,
+            "BEL|2": 0.0,
+            "BEL|3": 0.0,
+            "DEU|0": 0.0,
+            "DEU|1": 0.0,
+            "DEU|2": 0.0,
+            "DEU|3": 0.0,
+            "FRA|0": 0.0,
+            "FRA|1": 0.0,
+            "FRA|2": 0.0,
+            "FRA|3": 0.0
+          },
+          "q_harm": 0.2076650555613056,
+          "q_safe": 0.21250308718903416,
+          "unit_local": true
+        }
+      },
+      "signed_max_sha256": "357c7d3c61fe256a6f63d34e87c2f5a33b79acaf6392a390a03b5bc829608b70",
+      "test_2024_labels_read": false,
+      "unit": "msgnet__augmented"
+    },
+    "msgnet__natural": {
+      "B": 9999,
+      "active_by_country": {
+        "BEL": 0.0,
+        "DEU": 0.0,
+        "FRA": 0.0
+      },
+      "active_coverage": 0.0,
+      "asymptotic": true,
+      "certificate_sha256": "0b62865ba48e5954e38bd70271e1f06ba525f710c957210f2ff6852a9136de39",
+      "countries_with_nonzero_active": 0,
+      "daily_receipt": {
+        "R_sha256": "5c7dd6127685a4aff54a0009f2efd6f732553a1868657dd2d790534385da5b10",
+        "X_sha256": "dcdcc7da141d195c45e58c00e2e41e9a2c0a5ed1c32033f67dd93812040605ee",
+        "active_weight_sha256": "b13173ea1cc4342f56a5022b9708bc0a27aba0752f2e9c3d4c9752c9c7b3da29",
+        "axes": {
+          "R": "[date,12,5]",
+          "X": "[date,12,5]",
+          "active_weight": "[date,12]",
+          "row_count": "[date,12]"
+        },
+        "dtypes": {
+          "R": "float64",
+          "X": "float64",
+          "active_weight": "float64",
+          "row_count": "int64"
+        },
+        "n_days": 363,
+        "path": "/data/public/AgentX/paper-xb/研究实施/rq1_deep_models/runs/cdr_fusion_20261122/cmb_development/msgnet__natural/daily_2023.npz",
+        "row_count_sha256": "09ddf88a8705acf7935ecbb3b3ece11043de3375cb84cad9418c570bb33a3405",
+        "row_weight": 0.005050505050505051,
+        "sha256": "7f7f3489d07e177082e34b9ba93f103c1cf9b1e517fe27f49836a977875a2215"
+      },
+      "dependence": {
+        "interpretation": "diagnostic only; AR(.85) simulation showed substantial undercoverage",
+        "median_abs_lag1_autocorrelation": 0.2540345743408784,
+        "median_lrv_gamma0_ratio": 1.9421888093147543,
+        "nondegenerate_coordinates": 48,
+        "share_lrv_gamma0_ratio_gt4": 0.0,
+        "strong_dependence_warning": false
+      },
+      "distribution_free": false,
+      "ell": 14,
+      "evidence_identity": "2023 development asymptotic diagnostic only",
+      "finite_sample": false,
+      "n_days": 363,
+      "new_period_labels_read": false,
+      "numerically_stable": false,
+      "same350_active_coverage": 0.0,
+      "same350_signature_match": true,
+      "same350_tail_excluded": [
+        "2023-12-17",
+        "2023-12-18",
+        "2023-12-19",
+        "2023-12-20",
+        "2023-12-21",
+        "2023-12-22",
+        "2023-12-23",
+        "2023-12-24",
+        "2023-12-25",
+        "2023-12-26",
+        "2023-12-27",
+        "2023-12-28",
+        "2023-12-29"
+      ],
+      "sensitivities": {
+        "28": {
+          "active_coverage": 0.0,
+          "doses": {
+            "BEL|0": 0.0,
+            "BEL|1": 0.0,
+            "BEL|2": 0.0,
+            "BEL|3": 0.0,
+            "DEU|0": 0.0,
+            "DEU|1": 0.0,
+            "DEU|2": 0.0,
+            "DEU|3": 0.0,
+            "FRA|0": 0.0,
+            "FRA|1": 0.0,
+            "FRA|2": 0.0,
+            "FRA|3": 0.0
+          },
+          "q_harm": 0.228965773780743,
+          "q_safe": 0.2289941369588857,
+          "unit_local": true
+        },
+        "7": {
+          "active_coverage": 0.0,
+          "doses": {
+            "BEL|0": 0.0,
+            "BEL|1": 0.0,
+            "BEL|2": 0.0,
+            "BEL|3": 0.0,
+            "DEU|0": 0.0,
+            "DEU|1": 0.0,
+            "DEU|2": 0.0,
+            "DEU|3": 0.0,
+            "FRA|0": 0.0,
+            "FRA|1": 0.0,
+            "FRA|2": 0.0,
+            "FRA|3": 0.0
+          },
+          "q_harm": 0.21393823344080587,
+          "q_safe": 0.21660346964448152,
+          "unit_local": true
+        }
+      },
+      "signed_max_sha256": "0db964879aa74dab3b8f747c5089f5aede92f2ef49cc8ba0072cb17c08b420e8",
+      "test_2024_labels_read": false,
+      "unit": "msgnet__natural"
+    },
+    "timexer__augmented": {
+      "B": 9999,
+      "active_by_country": {
+        "BEL": 0.0,
+        "DEU": 0.0,
+        "FRA": 0.0
+      },
+      "active_coverage": 0.0,
+      "asymptotic": true,
+      "certificate_sha256": "d51837fb407700595991fd909ef198958cbde0b899d5eeb9840d64334e81955e",
+      "countries_with_nonzero_active": 0,
+      "daily_receipt": {
+        "R_sha256": "2c0c60b022accb760ceca70a74c2839ec81dbc0f20e158d896abadd9a2e91b5f",
+        "X_sha256": "89cf297b9ee0d4ea8ce508bae7728da5b88437dd051de67a9d05abba744f3ebe",
+        "active_weight_sha256": "b13173ea1cc4342f56a5022b9708bc0a27aba0752f2e9c3d4c9752c9c7b3da29",
+        "axes": {
+          "R": "[date,12,5]",
+          "X": "[date,12,5]",
+          "active_weight": "[date,12]",
+          "row_count": "[date,12]"
+        },
+        "dtypes": {
+          "R": "float64",
+          "X": "float64",
+          "active_weight": "float64",
+          "row_count": "int64"
+        },
+        "n_days": 363,
+        "path": "/data/public/AgentX/paper-xb/研究实施/rq1_deep_models/runs/cdr_fusion_20261122/cmb_development/timexer__augmented/daily_2023.npz",
+        "row_count_sha256": "09ddf88a8705acf7935ecbb3b3ece11043de3375cb84cad9418c570bb33a3405",
+        "row_weight": 0.005050505050505051,
+        "sha256": "79198d1ffffbd830b07eb3b89627f9412d7316b94a736a1cf684d58a7917cfb5"
+      },
+      "dependence": {
+        "interpretation": "diagnostic only; AR(.85) simulation showed substantial undercoverage",
+        "median_abs_lag1_autocorrelation": 0.18442433110224976,
+        "median_lrv_gamma0_ratio": 1.1755870375734383,
+        "nondegenerate_coordinates": 48,
+        "share_lrv_gamma0_ratio_gt4": 0.0,
+        "strong_dependence_warning": false
+      },
+      "distribution_free": false,
+      "ell": 14,
+      "evidence_identity": "2023 development asymptotic diagnostic only",
+      "finite_sample": false,
+      "n_days": 363,
+      "new_period_labels_read": false,
+      "numerically_stable": false,
+      "same350_active_coverage": 0.0,
+      "same350_signature_match": false,
+      "same350_tail_excluded": [
+        "2023-12-17",
+        "2023-12-18",
+        "2023-12-19",
+        "2023-12-20",
+        "2023-12-21",
+        "2023-12-22",
+        "2023-12-23",
+        "2023-12-24",
+        "2023-12-25",
+        "2023-12-26",
+        "2023-12-27",
+        "2023-12-28",
+        "2023-12-29"
+      ],
+      "sensitivities": {
+        "28": {
+          "active_coverage": 0.0,
+          "doses": {
+            "BEL|0": 0.0,
+            "BEL|1": 0.0,
+            "BEL|2": 0.0,
+            "BEL|3": 0.0,
+            "DEU|0": 0.0,
+            "DEU|1": 0.0,
+            "DEU|2": 0.0,
+            "DEU|3": 0.0,
+            "FRA|0": 0.0,
+            "FRA|1": 0.0,
+            "FRA|2": 0.0,
+            "FRA|3": 0.0
+          },
+          "q_harm": 0.08129521452676283,
+          "q_safe": 0.08364487789023226,
+          "unit_local": true
+        },
+        "7": {
+          "active_coverage": 0.0,
+          "doses": {
+            "BEL|0": 0.0,
+            "BEL|1": 0.0,
+            "BEL|2": 0.0,
+            "BEL|3": 0.0,
+            "DEU|0": 0.0,
+            "DEU|1": 0.0,
+            "DEU|2": 0.0,
+            "DEU|3": 0.0,
+            "FRA|0": 0.0,
+            "FRA|1": 0.0,
+            "FRA|2": 0.0,
+            "FRA|3": 0.0
+          },
+          "q_harm": 0.0807808764380928,
+          "q_safe": 0.08103556499157577,
+          "unit_local": true
+        }
+      },
+      "signed_max_sha256": "10885649631d29cde69edc4870cce05fccd392973045e58c59a66cde0475e3d2",
+      "test_2024_labels_read": false,
+      "unit": "timexer__augmented"
+    },
+    "timexer__natural": {
+      "B": 9999,
+      "active_by_country": {
+        "BEL": 0.0,
+        "DEU": 0.0,
+        "FRA": 0.0
+      },
+      "active_coverage": 0.0,
+      "asymptotic": true,
+      "certificate_sha256": "f09948aefd241ebd7d1b48f0b25c74c0cc60aeef51f79054973c6ce53a22e0f1",
+      "countries_with_nonzero_active": 0,
+      "daily_receipt": {
+        "R_sha256": "5df4d2e37109ca53049102017bd33c5f1ac44e114766856710cdc95f6bb24454",
+        "X_sha256": "1c0f7d672d0bdbd0a04a6b1b7d918a9a49c15674c48d6f03b8e4d3895883aab2",
+        "active_weight_sha256": "b13173ea1cc4342f56a5022b9708bc0a27aba0752f2e9c3d4c9752c9c7b3da29",
+        "axes": {
+          "R": "[date,12,5]",
+          "X": "[date,12,5]",
+          "active_weight": "[date,12]",
+          "row_count": "[date,12]"
+        },
+        "dtypes": {
+          "R": "float64",
+          "X": "float64",
+          "active_weight": "float64",
+          "row_count": "int64"
+        },
+        "n_days": 363,
+        "path": "/data/public/AgentX/paper-xb/研究实施/rq1_deep_models/runs/cdr_fusion_20261122/cmb_development/timexer__natural/daily_2023.npz",
+        "row_count_sha256": "09ddf88a8705acf7935ecbb3b3ece11043de3375cb84cad9418c570bb33a3405",
+        "row_weight": 0.005050505050505051,
+        "sha256": "01156077d1bb128263a6ca1ee434feb79d2db8a40d59ab72c3966b5bc9a487ed"
+      },
+      "dependence": {
+        "interpretation": "diagnostic only; AR(.85) simulation showed substantial undercoverage",
+        "median_abs_lag1_autocorrelation": 0.18822992266530464,
+        "median_lrv_gamma0_ratio": 1.062990746406498,
+        "nondegenerate_coordinates": 48,
+        "share_lrv_gamma0_ratio_gt4": 0.0,
+        "strong_dependence_warning": false
+      },
+      "distribution_free": false,
+      "ell": 14,
+      "evidence_identity": "2023 development asymptotic diagnostic only",
+      "finite_sample": false,
+      "n_days": 363,
+      "new_period_labels_read": false,
+      "numerically_stable": true,
+      "same350_active_coverage": 0.0,
+      "same350_signature_match": true,
+      "same350_tail_excluded": [
+        "2023-12-17",
+        "2023-12-18",
+        "2023-12-19",
+        "2023-12-20",
+        "2023-12-21",
+        "2023-12-22",
+        "2023-12-23",
+        "2023-12-24",
+        "2023-12-25",
+        "2023-12-26",
+        "2023-12-27",
+        "2023-12-28",
+        "2023-12-29"
+      ],
+      "sensitivities": {
+        "28": {
+          "active_coverage": 0.0,
+          "doses": {
+            "BEL|0": 0.0,
+            "BEL|1": 0.0,
+            "BEL|2": 0.0,
+            "BEL|3": 0.0,
+            "DEU|0": 0.0,
+            "DEU|1": 0.0,
+            "DEU|2": 0.0,
+            "DEU|3": 0.0,
+            "FRA|0": 0.0,
+            "FRA|1": 0.0,
+            "FRA|2": 0.0,
+            "FRA|3": 0.0
+          },
+          "q_harm": 0.06819386863127949,
+          "q_safe": 0.07185427993152234,
+          "unit_local": true
+        },
+        "7": {
+          "active_coverage": 0.0,
+          "doses": {
+            "BEL|0": 0.0,
+            "BEL|1": 0.0,
+            "BEL|2": 0.0,
+            "BEL|3": 0.0,
+            "DEU|0": 0.0,
+            "DEU|1": 0.0,
+            "DEU|2": 0.0,
+            "DEU|3": 0.0,
+            "FRA|0": 0.0,
+            "FRA|1": 0.0,
+            "FRA|2": 0.0,
+            "FRA|3": 0.0
+          },
+          "q_harm": 0.07075615546756106,
+          "q_safe": 0.072841758365576,
+          "unit_local": true
+        }
+      },
+      "signed_max_sha256": "d621b805f79e72a571c7089de5d2fae347f7647e28282c3d73ae7ec0c893d7a4",
+      "test_2024_labels_read": false,
+      "unit": "timexer__natural"
+    }
+  }
+}

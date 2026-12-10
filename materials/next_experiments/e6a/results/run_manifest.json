@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "58d3f661831580e2bf175bd35664917e66955f94d210a2e68bd6cf16227cb4cc",
+  "script_sha256": "2a0ed0f2a313bf7b20a89c1db3dc58f12cc3487095b8e67009c0abb284f7c2c6",
+  "outputs": {
+    "block_stream_example.csv": "e1931c0424262368baaabd8d2b97849f3e97a6cbb25e577db29ec5bd24c3a572",
+    "policy_summary.csv": "cbb079ed83be900a12a728fa0c53d23ff932636a6f2ce7848f877b7560a375e2",
+    "verification_e6.json": "560913a6425bd78132339c04f69bca6fe49ddf7f89c850f10d8bbb99171ebede"
+  },
+  "evidence_role": "semi_synthetic_policy_simulation_not_real_revocation"
+}

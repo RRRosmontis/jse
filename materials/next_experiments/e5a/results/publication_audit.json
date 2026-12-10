@@ -1,0 +1,9 @@
+{
+  "manifest_sha256": "683d99b604e183ad214a0f440de9817323f1d9c5cd4e78fb547322f3dc423537",
+  "source": "ENTSO-E Transparency Platform File Library (FMS API)",
+  "raw_file_count": 36,
+  "raw_has_created_or_release_time": false,
+  "first_release_audit": "not_recoverable",
+  "reason": "manifest records names, bytes and SHA256 only; no official first-release timestamp",
+  "note": "final archive absence is not interpreted as real-time outage"
+}

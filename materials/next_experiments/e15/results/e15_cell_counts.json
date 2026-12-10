@@ -1,0 +1,86 @@
+{
+ "msgnet_2024": {
+  "FRA": {
+   "n_hi1_hi3": 26,
+   "n_hi1_lo3": 0
+  },
+  "DEU": {
+   "n_hi1_hi3": 3,
+   "n_hi1_lo3": 101
+  },
+  "BEL": {
+   "n_hi1_hi3": 40,
+   "n_hi1_lo3": 95
+  }
+ },
+ "timexer_2024": {
+  "FRA": {
+   "n_hi1_hi3": 26,
+   "n_hi1_lo3": 0
+  },
+  "DEU": {
+   "n_hi1_hi3": 3,
+   "n_hi1_lo3": 101
+  },
+  "BEL": {
+   "n_hi1_hi3": 40,
+   "n_hi1_lo3": 95
+  }
+ },
+ "msgnet_2022": {
+  "FRA": {
+   "n_hi1_hi3": 191,
+   "n_hi1_lo3": 56
+  },
+  "DEU": {
+   "n_hi1_hi3": 0,
+   "n_hi1_lo3": 3
+  },
+  "BEL": {
+   "n_hi1_hi3": 23,
+   "n_hi1_lo3": 0
+  }
+ },
+ "msgnet_2023": {
+  "FRA": {
+   "n_hi1_hi3": 66,
+   "n_hi1_lo3": 33
+  },
+  "DEU": {
+   "n_hi1_hi3": 1,
+   "n_hi1_lo3": 89
+  },
+  "BEL": {
+   "n_hi1_hi3": 37,
+   "n_hi1_lo3": 56
+  }
+ },
+ "timexer_2022": {
+  "FRA": {
+   "n_hi1_hi3": 191,
+   "n_hi1_lo3": 56
+  },
+  "DEU": {
+   "n_hi1_hi3": 0,
+   "n_hi1_lo3": 3
+  },
+  "BEL": {
+   "n_hi1_hi3": 23,
+   "n_hi1_lo3": 0
+  }
+ },
+ "timexer_2023": {
+  "FRA": {
+   "n_hi1_hi3": 66,
+   "n_hi1_lo3": 33
+  },
+  "DEU": {
+   "n_hi1_hi3": 1,
+   "n_hi1_lo3": 89
+  },
+  "BEL": {
+   "n_hi1_hi3": 37,
+   "n_hi1_lo3": 56
+  }
+ }
+}

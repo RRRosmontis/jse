@@ -1,0 +1,4880 @@
+{
+  "repository": "https://github.com/decisionintelligence/DUET",
+  "commit": "dcc6e6780a9138731b64b9b5398a94a1d97033f0",
+  "commit_date": "2026-05-12T09:56:21Z",
+  "retrieved_at_utc": "2026-11-18T10:36:03.009953+00:00",
+  "archive_url": "https://codeload.github.com/decisionintelligence/DUET/zip/dcc6e6780a9138731b64b9b5398a94a1d97033f0",
+  "archive_sha256": "4cb6833ea7b628dcde1ec9887bff1bdfe2a87315fcff7615581baa90ac337136",
+  "archive_file": "DUET_dcc6e6780a9138731b64b9b5398a94a1d97033f0.zip",
+  "author_files_modified": false,
+  "license_files": [
+    "LICENSE"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 54,
+      "sha256": "4cfd0b364f20e955096b745ed984c0c68f55d10352d8e2f034f543ce20c9b00c"
+    },
+    {
+      "path": "config/rolling_forecast_config.json",
+      "bytes": 1432,
+      "sha256": "395169bda4b41d0bbf5631a8b57ea346f145b26596bcdf32eb31fb6d1f0ccb09"
+    },
+    {
+      "path": "figures/detailed_structures.png",
+      "bytes": 184304,
+      "sha256": "2a57d3756532599c39f57b6c6358d27fbf59d698fe06cf8535040235038ddbd5"
+    },
+    {
+      "path": "figures/duet.png",
+      "bytes": 40062,
+      "sha256": "dae3321b820fc3421f044b0696366065cac1e8b3c6b593d00a0274dfeec97189"
+    },
+    {
+      "path": "figures/duet_full_results.png",
+      "bytes": 494482,
+      "sha256": "2f1db0d3f0f8f5e711c4c978c3b17a5109b2068a5f908314c2202ff8f1b964c8"
+    },
+    {
+      "path": "figures/DUET_unified_seq_len_96.pdf",
+      "bytes": 1444665,
+      "sha256": "d502510559c9bdbda4344dae4df1e7b6bf08bd9ba75ae8cebf8b556e5a1d79bd"
+    },
+    {
+      "path": "figures/DUET_unified_seq_len_96.png",
+      "bytes": 224695,
+      "sha256": "88961837248feae767b2cab4f4813d696165756f27edf7f6e7dd31606fcbddf8"
+    },
+    {
+      "path": "figures/other_results.png",
+      "bytes": 564561,
+      "sha256": "e58952c203886a2df7e803e3c6a135da9d05392c0e05276e0643d1d783fb7330"
+    },
+    {
+      "path": "figures/overview.png",
+      "bytes": 180308,
+      "sha256": "63921303d0bcc0a700a48786056becf5cfb8598badce2b8ffe3019330b77ef1e"
+    },
+    {
+      "path": "figures/performance.png",
+      "bytes": 394547,
+      "sha256": "ecebc7a001984783ee58bdda73737c1f95205cf4ce3c977471b94ed6f934a9e2"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1085,
+      "sha256": "212e9147f810f6ca6d14f3f6b0182f141e69f1da7d2c429aaebf27e6c0ed25b6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7818,
+      "sha256": "0dbd93cd8d440bfa1d5f571bbfb21bd80695fab0cabba55886eb9ec3c4358943"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 263,
+      "sha256": "74ac70e5b034e683fdf29094f5e1edfa5e8a06b6ee8ad1b2b22286c59d110a3c"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "bytes": 24,
+      "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/Amplifier.sh",
+      "bytes": 1547,
+      "sha256": "c4214dbd3892a57182b1fcd7d54801bd41cd11279dcc70007b2d621eff245c87"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/Crossformer.sh",
+      "bytes": 2033,
+      "sha256": "6d5b434034029365741e34923a6f03e101a86335f84f35148bcf06b28842f616"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/DLinear.sh",
+      "bytes": 1635,
+      "sha256": "4708046e48f495ed3555e690d39288f8da5d579dc3823d4b2826c465041c880f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/DUET.sh",
+      "bytes": 2363,
+      "sha256": "1730817eb922fc6a8cb48f63e7b9e276cd94bc65576b190cf3cb9cbb9cf7601c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/FEDformer.sh",
+      "bytes": 1778,
+      "sha256": "2be3d45a3d0cf3e8595a3001b382e9752b4041c72cd301b83786985464f2cd35"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/FiLM.sh",
+      "bytes": 1925,
+      "sha256": "cab88c3fa7bef57d39a62c1ce8609ad35d7dcc354188eabb24b43b5e8ce68686"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/FITS.sh",
+      "bytes": 1603,
+      "sha256": "c205940ada373903c06b7d60ec746ae087cebcf267a6760ed4574aa9f0b849c6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/HDMixer.sh",
+      "bytes": 1990,
+      "sha256": "47d1c246ec454970900298b5d5e11600b01a181ce751321dc7812022c07b53b5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/Informer.sh",
+      "bytes": 1573,
+      "sha256": "89ee9996e7fc02e3038623d17f8c5d387b63d150158149804cf85ab0328c5c56"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/iTransformer.sh",
+      "bytes": 1755,
+      "sha256": "d17957b18f87751af72cd2d49ba933f3373c605a7e5311c2a952f1257805fe14"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/MICN.sh",
+      "bytes": 1806,
+      "sha256": "aa0c3ec048fb12f46ae318ef5c359f9e671d1d97938467e009fde98e3859b3a8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/NLinear.sh",
+      "bytes": 1677,
+      "sha256": "24d6556c123c7d0844ec701faa81e4c63f3a37907a980a3537f9a02a07ab0529"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/Nonstationary_Transformer.sh",
+      "bytes": 2033,
+      "sha256": "a6534d9d0dd88458cfb4a0599ccde2def0b57bb4ecfee3b27567fabf566deab5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/PatchMLP.sh",
+      "bytes": 1836,
+      "sha256": "ff6d4f2caa4af8642bdfa06d8e31b03160475d46e58b40e46dea36794b3e1c74"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/PatchTST.sh",
+      "bytes": 1706,
+      "sha256": "f96e528730e7b66c49b2efc799952c003baea9b3e07bbe3aeda21e87b99572ea"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/Pathformer.sh",
+      "bytes": 1990,
+      "sha256": "5dce8130488cea7452ffb7d9faf0abc9a051b66ed8437b773c645a8e738318e4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/PDF.sh",
+      "bytes": 2203,
+      "sha256": "3f1cdf3eaf8b5ea842872a0ed965f92d2438f7fac2ded54682929188d8a81caf"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/RegressionModel.sh",
+      "bytes": 1359,
+      "sha256": "97f79c75a075918ce4895d9459f8257ec7a0789b9ae405f9f2211c566ba06208"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/RNNModel.sh",
+      "bytes": 1367,
+      "sha256": "9d702c7d9e09a807cbce325984701a2725f0434fc82fca0681137485a90622ce"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/SparseTSF.sh",
+      "bytes": 1687,
+      "sha256": "03c4bda24d452445cebc3189b3d68a6cb4092f31ca4813ea99413600371810b2"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/TCNModel.sh",
+      "bytes": 1438,
+      "sha256": "a53e3dba6ef2b95d755d46aac15b39b92845bb5b3bb9c597c6608858dd851551"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/TimeKAN.sh",
+      "bytes": 1986,
+      "sha256": "b922d48736fc683eae5e03c9098e5332d42b86f05454d36e16d07a000c18ea7b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/TimeMixer.sh",
+      "bytes": 2203,
+      "sha256": "24edbd2013600efb037c5d6efbcbf0a6879cc03729e7731e5a04eba7660796bd"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/TimesNet.sh",
+      "bytes": 1669,
+      "sha256": "d794c89578404de3967d03d9f2fe599d8a66a64aa383df8e8dc02b26816967d2"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/Triformer.sh",
+      "bytes": 1577,
+      "sha256": "9e8c17511573ae67283ace97d4cc28abc139f13bc5e0a10ff81e1b5deb323baa"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/VAR_model.sh",
+      "bytes": 1127,
+      "sha256": "b9fe4b1b62029051f398c1b80b51454b488127b61d75d2fd40bd5339ea633a5b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQShunyi_script/xPatch.sh",
+      "bytes": 1630,
+      "sha256": "bef385a4af7107fd8458317e6de77f0c95d645883f04ab975d001074ded541e2"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/Amplifier.sh",
+      "bytes": 1522,
+      "sha256": "165410ea1d104b01a43c6b16d62e03da9478951e13554365cc36a5554831ed9f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/Crossformer.sh",
+      "bytes": 2008,
+      "sha256": "6b65e65f1d11255cab2bcde570b90221efd1badbc94377d81140a5a199d2a73f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/DLinear.sh",
+      "bytes": 1590,
+      "sha256": "9fbd4a19ae02697d5a806ed11cf827d568bc713be982eee00ff14c37af8723a9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/DUET.sh",
+      "bytes": 2338,
+      "sha256": "230879fb00886b91ab8b09110b7fa0ff93b58828d2291a30ff739a9bed05da55"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/FEDformer.sh",
+      "bytes": 1752,
+      "sha256": "e615ffe2356301d08ffb08bb4c1a653ef496be708dd80977dd766cc2fa2a566f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/FiLM.sh",
+      "bytes": 1900,
+      "sha256": "4d4e447b4ffee502238011be598b837dfb1d5d0b3405a83c0ea8760e42d663d8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/FITS.sh",
+      "bytes": 1579,
+      "sha256": "07f5cd784f79b25a987ff30859b04209e75cbed5cddd9402fa667673a63abe12"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/HDMixer.sh",
+      "bytes": 1966,
+      "sha256": "fcd7485bf4b97a1ab3963bf37a28289b587ec01e55218d9d74a03f8d25726ea5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/Informer.sh",
+      "bytes": 1547,
+      "sha256": "6c90d441e75ad081a85ed63be52b160e65fe441779e4a8c24456fee10106bad4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/iTransformer.sh",
+      "bytes": 1731,
+      "sha256": "413892d9891699cb1c2456766900c22c816f5b0aa086d896573fe86bbdd39ec3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/MICN.sh",
+      "bytes": 1778,
+      "sha256": "4dfd5ad06f7451127a0965917de98e01bb3f3cf9332ab359a92f68770d94bfd6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/NLinear.sh",
+      "bytes": 1653,
+      "sha256": "ee23a45a7e0481b252945f8cfbc5d6e7d3a272fa2b39007d3695340c9a0bd40f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/Nonstationary_Transformer.sh",
+      "bytes": 2012,
+      "sha256": "bbee0022bbd172243783da41675b3f992d5560581bec9358b071259b115dfb11"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/PatchMLP.sh",
+      "bytes": 1698,
+      "sha256": "52521b6d5223c5a5abaafe6e694fd2ab064b6dd834f62c58ddd8464308b0e61d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/PatchTST.sh",
+      "bytes": 1752,
+      "sha256": "cf54742a727330f5056e0927150eb2e7ea4c4b6054e11bc367179a163ad4ce2c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/Pathformer.sh",
+      "bytes": 1966,
+      "sha256": "d30d87d7c50950f88581c7e8e68c2d3c07b8d197556d76ea44304b4a24f51e5d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/PDF.sh",
+      "bytes": 2210,
+      "sha256": "a2e1c80654ea5b45b9b84145cace55eca47e30105f28128a0452e1cce829e4d1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/RegressionModel.sh",
+      "bytes": 1335,
+      "sha256": "c6d23089f637b993c37deb1b20799b65dfd77eb50eea812df1fac9adf3ac40f9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/RNNModel.sh",
+      "bytes": 1343,
+      "sha256": "3c6864da93ff010e7ba8e58e3d422c7697173819b87d8742c9e5096aa3992440"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/SparseTSF.sh",
+      "bytes": 1662,
+      "sha256": "8e3af5a63f72c46170a8958b1ec02720ec9171eed6a961baf7c54e3f61e3fd45"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/TCNModel.sh",
+      "bytes": 1414,
+      "sha256": "fcc60880c39014cd1b89dfa62d092fb599691ff48ae281bba044e608a521240e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/TimeKAN.sh",
+      "bytes": 1962,
+      "sha256": "2aadb7acdbbf06ea71f91e28411ee752ef3cf4cf885c8ed69562e4ad70094832"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/TimeMixer.sh",
+      "bytes": 2183,
+      "sha256": "892fc6a5fe7f00b26908f4cd0e4a48584a5de5af85e4d3d71812688c7197114e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/TimesNet.sh",
+      "bytes": 1646,
+      "sha256": "253e737dbb6f68747212be742cdd8a5f80a2b5862d0740460354708f269a121d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/Triformer.sh",
+      "bytes": 1554,
+      "sha256": "819a83b80ca132eba75cb809ed9ddd4fd5faecedc23a7c1c01bbe805b96c9545"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/VAR_model.sh",
+      "bytes": 1103,
+      "sha256": "b427491b3ebd67ed731a7a745f96831163aa3cafbcdfa830463e13867d8c1233"
+    },
+    {
+      "path": "scripts/multivariate_forecast/AQWan_script/xPatch.sh",
+      "bytes": 1608,
+      "sha256": "01e3d9cad3363e293dc327628b30ab338d92a16e50a8d47c057074a038bdebac"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/Amplifier.sh",
+      "bytes": 1532,
+      "sha256": "15ec374a11ec4ed048938ccca6fcdd16f3df7878484e764d1ec2b39aa233178a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/Crossformer.sh",
+      "bytes": 2023,
+      "sha256": "8626a97815bd8213a5744139aa4df8d168e62fe785e4f5d50d465a47056b7bac"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/DLinear.sh",
+      "bytes": 1668,
+      "sha256": "26428788c494f65d40c06065cbe29f6474b4aca39c652eb9439a8cbf951cd402"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/DUET.sh",
+      "bytes": 2350,
+      "sha256": "221355f1ade08831b53272aff59214a179749f7a91852cea8ad664a42225713b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/FEDformer.sh",
+      "bytes": 1820,
+      "sha256": "a04890777013b63176a7cb8c98fac42b1afe7fd7ecaead4e65c1d3d08c16f5d5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/FiLM.sh",
+      "bytes": 1916,
+      "sha256": "14e9bf4c112f4894465f42ec57ae9178307e631a3c95053363af4d3e73304cbc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/FITS.sh",
+      "bytes": 1540,
+      "sha256": "fb4bacc074340bc32876d1442725f887cc4cb7fd5ce5e4887ef51b8f196ac9ef"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/HDMixer.sh",
+      "bytes": 1976,
+      "sha256": "274495e2cf989a0a1810ed18ed882e0a7180be5814c5fd9eb794a363bb08ef21"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/Informer.sh",
+      "bytes": 1568,
+      "sha256": "93054a1ab6481194580606ff6995e63fc098e2eacaee68ed0e2bd81882cb5b67"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/iTransformer.sh",
+      "bytes": 1754,
+      "sha256": "3467e8479599dd9d69bb72f2dfa416d1d292c58889c12bc3735fced57e0481f4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/MICN.sh",
+      "bytes": 1899,
+      "sha256": "a253fdf53918470b61f2b672879478214e5e179ce6cf8c276be121cd68c39ad6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/NLinear.sh",
+      "bytes": 1680,
+      "sha256": "793d9f13ea3ef0b5fef7e2fb5de41ecff6f9b53bc690890eb07cf8426f9e9eba"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/Nonstationary_Transformer.sh",
+      "bytes": 2021,
+      "sha256": "59b1d526b91342fd415bd337bd5dd2483b2bf83dd7c808db34d3625a530677d8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/PatchMLP.sh",
+      "bytes": 1603,
+      "sha256": "7fbee755f96dfbeee805b1bd89816ab76401e56f1f7e83b6fdf9f5066e301b59"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/PatchTST.sh",
+      "bytes": 2076,
+      "sha256": "a4c151ebe13bac3c042a302feeeaf943ef37c8412dc03ea1ee693f958b6f4be8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/Pathformer.sh",
+      "bytes": 2108,
+      "sha256": "4729efa000b5f30740cf09f410ff650a21c31839297df5a445fdaf0ab752b26f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/PDF.sh",
+      "bytes": 2093,
+      "sha256": "9b1f00dd5ebdaa373739ed46d6e19d8962ac13400e7e1cedf67360e822297bf0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/RegressionModel.sh",
+      "bytes": 1360,
+      "sha256": "b010416e68a18666d32afeb28090caa07249863bfee467e66f8823d899065167"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/RNNModel.sh",
+      "bytes": 1364,
+      "sha256": "a63577919f9d64a1c33cbd3054be47fdabfc8f86359105e0228134e3aaba9036"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/SparseTSF.sh",
+      "bytes": 1676,
+      "sha256": "211f1fb861f20cac30fe13bdc1e1fa686446036f18d308d62ac5e47634c80267"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/TCNModel.sh",
+      "bytes": 1432,
+      "sha256": "29bce3d4178b0b9143c7b2a1f82b930a3befbb98f485c40e3a125de09ba31547"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/TimeKAN.sh",
+      "bytes": 1976,
+      "sha256": "6bb901d937bea934c4b6cdbd6dcc0e05649c1da96a939a0796ba50c0329179ea"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/TimeMixer.sh",
+      "bytes": 2192,
+      "sha256": "79f487143146d15e32bf5d0d81a7b153de942a07281fa8cf048d8dfb775604e9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/TimesNet.sh",
+      "bytes": 1666,
+      "sha256": "44bba01479fde2ffc119eb984b82dcc3610ca3e2628f491d61e3d04632c2cd62"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/Triformer.sh",
+      "bytes": 1568,
+      "sha256": "8851ed2879492041408fe1a37f4db14a3ee9226e50942b19fecafffaa91470ee"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/VAR_model.sh",
+      "bytes": 1124,
+      "sha256": "5da1d74e4b8c08ca76ff926d8aeb88d3a863bea083bc581d61651f8c9b0f5bc3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Covid-19_script/xPatch.sh",
+      "bytes": 1753,
+      "sha256": "43901942f761fa8e8351f46cb04439520a9048898f0c4b9eca84c3db32d8baae"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/Amplifier.sh",
+      "bytes": 1529,
+      "sha256": "f657e316f124273fb4014881e4884f43578c9f4a8f50f4cdf5835bf540c7568c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/Crossformer.sh",
+      "bytes": 2017,
+      "sha256": "0095e8dc6cfc1000cf2cf4b0af0b88cb7da2bfe8f6f5e8505693313894f10634"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/DLinear.sh",
+      "bytes": 1619,
+      "sha256": "610403b870f619b35b85e5287d6c41aa2b0face690dc52a8304fb5f398e2cae0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/DUET.sh",
+      "bytes": 2342,
+      "sha256": "cae9e3f7431dde6afb8e28b58454bb7e6a204764c3c7cb8e4d99ff868bf0a599"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/FEDformer.sh",
+      "bytes": 1810,
+      "sha256": "db50b3d88a0ae702491d6b48eff2a7f3d570cf07a161ab89afa80bea60ba8afa"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/FiLM.sh",
+      "bytes": 1910,
+      "sha256": "5c208922150eb9346a4bd1c78c7cda45e7a2cc1ab029bbed5938f027cfa09b99"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/FITS.sh",
+      "bytes": 1594,
+      "sha256": "d799668bd1014c1f405ea8d92dab1598a81cca4e0badf3037070193ecd5fd654"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/HDMixer.sh",
+      "bytes": 1972,
+      "sha256": "836e7b29a756bdf400baebbb3141aa230c5abb5fe74e5702e31239b97ad0b309"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/Informer.sh",
+      "bytes": 1559,
+      "sha256": "00c9bd6da737e3166ffb42c7df9f5919d3f6010e764a7e22df5c7172d039a97f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/iTransformer.sh",
+      "bytes": 1718,
+      "sha256": "b199106fb5e2409da8a6b6dbf1943de86008564c7fa69ad8c2b6120da8b4fc8f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/MICN.sh",
+      "bytes": 1792,
+      "sha256": "99a52a522849a5ae7e2cb2ca17dd5eb3547b7c0d2aa96fa81a23f197a5b6de7a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/NLinear.sh",
+      "bytes": 1640,
+      "sha256": "bf58808ab9bdcd4e3c977c7e911a8fc2da3410bf4f3dec486207c23761cf70e5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/Nonstationary_Transformer.sh",
+      "bytes": 2020,
+      "sha256": "f66d78611f92bef8fae08449a26ed0087e6be1bcd4b66c48737d966576979cb5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/PatchMLP.sh",
+      "bytes": 1594,
+      "sha256": "a916580d876864a77b792ee01ade8e5e55fead1f22e2d05548d98142d7d7ff8d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/PatchTST.sh",
+      "bytes": 1690,
+      "sha256": "1c2ec73f18345c5d51dcec6db5bcc9204903cc8b1bf2468cb5d8d67643d528b4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/Pathformer.sh",
+      "bytes": 1974,
+      "sha256": "1f55bd5dc82d953b8802232cf9e5c70c62a72703ca5362b0eb3b2919f9875f17"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/PDF.sh",
+      "bytes": 2182,
+      "sha256": "3584d1ce3398db64d792b05ab6238aac9b9d88b45a82efb9c0e95c93ba631e52"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/RegressionModel.sh",
+      "bytes": 1350,
+      "sha256": "145910386f4c7e40fd3460b52e2510e555288dd30c44412f23b911226eae1666"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/RNNModel.sh",
+      "bytes": 1351,
+      "sha256": "e1b940a2a01da3a7031d07e838d319ccbd9c96daacfcaf374c4078c75b16d2c0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/SparseTSF.sh",
+      "bytes": 1673,
+      "sha256": "ffb46f353eaf17b6c2176926aa5f17b69a8913bd75a1b49ae239571b37afb527"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/TCNModel.sh",
+      "bytes": 1422,
+      "sha256": "a80cbbf8729f1ce91f51ecde92b4edc68aecc12c70a396a20b9804b2d17c9a81"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/TimeKAN.sh",
+      "bytes": 1970,
+      "sha256": "bc74fbcac8f78c25d4217e25d867ca2d74ddcef888edcc491b5fa9698e515f3a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/TimeMixer.sh",
+      "bytes": 2184,
+      "sha256": "484f679b6f283bd108b0d92564158b1745f75901e60e2aca7e0204bd99b5f713"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/TimesNet.sh",
+      "bytes": 1656,
+      "sha256": "554fc8aec7c741d80cf0dd96b891c130e8bf5244cc087b2af7c195b12828074b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/Triformer.sh",
+      "bytes": 1559,
+      "sha256": "e4ccb9d7d4153c1eda90b2e733f93c94dc3a4f7722f1c52be5049c55e4bda53e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/VAR_model.sh",
+      "bytes": 1111,
+      "sha256": "ff6a394ab670adfafb0e20d20cf7c0984dcbbe152d4f82759bf545f9d8e89a99"
+    },
+    {
+      "path": "scripts/multivariate_forecast/CzeLan_script/xPatch.sh",
+      "bytes": 1615,
+      "sha256": "c17a5c8e1876b7093526c2503fcf503c785d7574a89c7ba64aadafdc58c39965"
+    },
+    {
+      "path": "scripts/multivariate_forecast/DUET_unified_seq_len_96.sh",
+      "bytes": 21182,
+      "sha256": "3485b08697e1f591294198e93e5e65cbe47e74635ed9cc8528892b7df410352d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/Amplifier.sh",
+      "bytes": 1568,
+      "sha256": "6523d081318887fcb4f43fef578cfc013f1b3f2ebe4e57929590f467b0f68a30"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/Crossformer.sh",
+      "bytes": 1896,
+      "sha256": "aaf488a04e70db1511323daaa90e03bd8506a64d50e768431eeaad0d687bc247"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/DLinear.sh",
+      "bytes": 1882,
+      "sha256": "0f2a03f735ce2fe64c14b65a3047668b56259d613ac2e2eebf74e29db102efe6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/DUET.sh",
+      "bytes": 2382,
+      "sha256": "d2eeb9658043b661744b7c727803e12956210e413590e51772cb0025926e3427"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/FEDformer.sh",
+      "bytes": 1818,
+      "sha256": "1acd5ef5cc84a374be88afdb4a141e4fda3248bb2d3a9b22bafcad3d757a1d67"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/FiLM.sh",
+      "bytes": 2013,
+      "sha256": "c1bd1b1e32530fe8465ee291918294601033a40d4eed58361280a87b6a2f0146"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/FITS.sh",
+      "bytes": 1578,
+      "sha256": "1eb204e567232334cce0198d7b166835f584f1d2d6b4d963801d94a3fddea73b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/HDMixer.sh",
+      "bytes": 2012,
+      "sha256": "b98086066f8489980cf0bef053913234ffd95b6bbe6398a941810d6881a08f13"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/Informer.sh",
+      "bytes": 1612,
+      "sha256": "9f732ab4bedf1da7462b3b7354704037ed0971e23b74f0d51710c278c41c41d2"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/iTransformer.sh",
+      "bytes": 1822,
+      "sha256": "b6b95acbd000035513811e80908a190410a3ec64f0c65f03bf3b018c19f0aff3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/MICN.sh",
+      "bytes": 1633,
+      "sha256": "a24a079f1842bef153c77e17fef22e0824078d895fc45163372c5209f17dd24b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/NLinear.sh",
+      "bytes": 1722,
+      "sha256": "b388c49d8fc9010609aaa8e52a8408f314cd19d444d18c290505a5b32c253eef"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/Nonstationary_Transformer.sh",
+      "bytes": 2062,
+      "sha256": "8822af3d6ecf2a34ee50c262b3c2afb0dd3460f640d84f269577ce7c2aac9ce0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/PatchMLP.sh",
+      "bytes": 1633,
+      "sha256": "a91f2ed9079250e9498b50ba237ccce135f564cb717cb913c0d5ca574fb90c51"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/PatchTST.sh",
+      "bytes": 1749,
+      "sha256": "c3a9a9cc115db16e342949328fad6f907e99c74ab5f5e14a8030d282a5131afd"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/Pathformer.sh",
+      "bytes": 2336,
+      "sha256": "a63ba3e5fd4a04a6071074cc43cd35328592232028335769b45f5b6c57a1bf8a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/PDF.sh",
+      "bytes": 2314,
+      "sha256": "97263a5f58187702c80b8819f080d7fd06e1dc11191b7fd0bb9f18d709bbbb9a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/RegressionModel.sh",
+      "bytes": 1386,
+      "sha256": "7b5698623545c5c0b2e537f99f93ec7b754f844ba85b2b8ddead38e6c559efc8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/RNNModel.sh",
+      "bytes": 1391,
+      "sha256": "b2442af784ae97c94c4aa6ad9c244b5e690d4a04e3f0b3ddbe32d121296a7968"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/SparseTSF.sh",
+      "bytes": 1714,
+      "sha256": "c4b6f8214e454b57a0c463bccd58a44730e3b738bafb08ea1a6ccc913f44ca97"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/SRSNet.sh",
+      "bytes": 2029,
+      "sha256": "fb525b534c02f15d773bb81edfa8da564326cd5654e7719993701984ce1024f9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/TCNModel.sh",
+      "bytes": 1458,
+      "sha256": "3a423bf863517447e8aa8444c5f06dd9dc2260ad997d83a8a67a5d0fd6a4c350"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/TimeKAN.sh",
+      "bytes": 2014,
+      "sha256": "5b910106473b297a387572eed0accce2c1b5a6192c6b777684e99016cdab600f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/TimeMixer.sh",
+      "bytes": 2226,
+      "sha256": "7de20e2d1314ab3d25a4fc3c367bedfd0229876a19e39bea3eacb4ed0125465d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/TimesNet.sh",
+      "bytes": 1767,
+      "sha256": "35b62c39e302e4fdbc66846668b0b73a2dea8c166c9399d95b3a52582fc76d4f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/Triformer.sh",
+      "bytes": 1598,
+      "sha256": "f96d9925c2b782d584cfdeff075a971aed23eb4a9c6372799896daca378e1c6d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/VAR_model.sh",
+      "bytes": 1151,
+      "sha256": "f76448a02ccacd71811119a3819d484060f8e6ad095544e59085b15823258b45"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Electricity_script/xPatch.sh",
+      "bytes": 1657,
+      "sha256": "ff3f77f2ab098aba71d6e791738d40f3ba5c394f794ef1d3d26e63cf2ed9a5ea"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/Amplifier.sh",
+      "bytes": 1538,
+      "sha256": "0400fd21980b67f517526b33b7c7d7f74a15eab1be8819e90e909a43c752e33c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/CMoS.sh",
+      "bytes": 349,
+      "sha256": "9c2c6bfef6e8fe3cc3a1f57128ea9c7e14b8c44d79f7c89eddbc6ed66527cc96"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/Crossformer.sh",
+      "bytes": 1898,
+      "sha256": "3386b529d3293a2ffc7a949b9f950c37ddfea1be2c0fb80a742417359d7102ba"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/CrossLinear.sh",
+      "bytes": 426,
+      "sha256": "1625415f0564f28612cbcfaf9a23ecf0196de097eee719a126130882efb2278f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/DLinear.sh",
+      "bytes": 1753,
+      "sha256": "a371572a8b9da6c41b927c1003ee65abb3d86473bf29efafd9c14cc97ac57893"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/DTAF.sh",
+      "bytes": 2073,
+      "sha256": "119b3ff0087db6a0ab078e25f9f59e7acedcbdf09a4d9977afe01bd22c6d4f27"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/DUET.sh",
+      "bytes": 2341,
+      "sha256": "117ef2d37ee54fa5a0e0f6f875692e2c4827ca95df61b416a2a580918021b1b5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/FEDformer.sh",
+      "bytes": 1719,
+      "sha256": "f09e693c241617718ebbe600b62d4fc55bcf4a49a304802b9b96a60beb7f36e8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/FiLM.sh",
+      "bytes": 1906,
+      "sha256": "39e6c59c6984c140363e6eb2ed7a7ed4ff22b76da9602c03248586685059db12"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/FITS.sh",
+      "bytes": 1526,
+      "sha256": "7407eaa6f3c7733c6d2c2244f0b94fac7329cadc28a06f241de7f3c4fed90c44"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/HDMixer.sh",
+      "bytes": 1961,
+      "sha256": "3feb749eca2b3bbd2a22727cc05601a901c2ed7800a1097a017d673988a89d2a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/Informer.sh",
+      "bytes": 1546,
+      "sha256": "374ae0d61104d495415ccdb9767812cefec68f7ebeca47dddb6e640df2796a8d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/iTransformer.sh",
+      "bytes": 1644,
+      "sha256": "800cced8eccd3f6d22faf9e8574e8808dab6e9ef6242e0098c6f21f749596ad3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/MICN.sh",
+      "bytes": 1518,
+      "sha256": "f6b179f4db99cec937f5f64c3c1cd9a0397f56ec5dabf2e92fa886e6fc8ea886"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/NLinear.sh",
+      "bytes": 1674,
+      "sha256": "e8f5f9be6c05f6721603dbde19c0dd73365b2199bd9d92f556dcb337f3a2f07a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/Nonstationary_Transformer.sh",
+      "bytes": 1951,
+      "sha256": "3e146a65ee8a65ead44a580faccf34e5e7ca2fe2f6468ab7c3f534f42ecfc509"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/PatchMLP.sh",
+      "bytes": 1585,
+      "sha256": "288d4a3823335efd78dfe8b70e704561ac37c65498cf5ecb8267268e43318c33"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/PatchTST.sh",
+      "bytes": 1662,
+      "sha256": "0be9c0835f72445fc5697b2b14d64f68baf1eda238d38cb2bbbee39877ad67b9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/Pathformer.sh",
+      "bytes": 1858,
+      "sha256": "0847c9f90ed25e5107a30fe0f839259ec4829b08e1f024f0a99353867e212c8f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/PDF.sh",
+      "bytes": 2163,
+      "sha256": "0b3944e57047cc25c19743a10e00fac2ecc419ddf11a11adcc690df54e62f50c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/RegressionModel.sh",
+      "bytes": 1335,
+      "sha256": "e2b412dc298d90050ce9f02527873809f9288084f91c0abe7f8168e9a5adc1de"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/RNNModel.sh",
+      "bytes": 1343,
+      "sha256": "d66d3164ba9020dbc9197b10a4fcd53133a6cb03e758afceec36a309db4f70d8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/SparseTSF.sh",
+      "bytes": 1666,
+      "sha256": "2fb392e20cd45be3498729906473fd5507f5a10e302d03f23d1ae83b8310eb68"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/SRSNet.sh",
+      "bytes": 1965,
+      "sha256": "65bc1ae54a6db1278fa049d29c3ad78c060568a3995bae105efd42370ec461a4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/TCNModel.sh",
+      "bytes": 1411,
+      "sha256": "69fd4919a8530c7d81934e60bd30c67925be8298fe0c2ad79ecad0dd7e1400f8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/TimeBase.sh",
+      "bytes": 443,
+      "sha256": "65f0a6ff4fda8924c718766df38fcca949afc785652da531f920a8b4b99af731"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/TimeBridge.sh",
+      "bytes": 488,
+      "sha256": "ae02c0c1e916a636cd63bb6bb063d6a284720f2d0205a11fb452a67e19fdde7d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/TimeKAN.sh",
+      "bytes": 1962,
+      "sha256": "4fdead80b5cd7addbce3deb1251bcacc4f3a465bfb855bbf70e635e5fca08b80"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/TimeMixer.sh",
+      "bytes": 2178,
+      "sha256": "c6f7455b01c9c05eac709465e10d3b69aaf78098f55aa8e2b1ed6bb4faee457e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/TimePerceiver.sh",
+      "bytes": 432,
+      "sha256": "9906b3bd2d3b1cd596de3b4065e3ec522a721e6d8e7625d04b0fe821781dd4a3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/TimesNet.sh",
+      "bytes": 1642,
+      "sha256": "cda710e36810c101ac3ee671ec04d3045915b0e6d756fb4f928d4a6368673228"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/Triformer.sh",
+      "bytes": 1550,
+      "sha256": "ded3bb03430db58aa3c40193b5757fe3b18faeb324d431933d6ed1682c5de3fb"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/VAR_model.sh",
+      "bytes": 1103,
+      "sha256": "fa9a1fbe1a885485aab18a7d5dfba6f698878335c2da13182592fff1170af46d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh1_script/xPatch.sh",
+      "bytes": 1606,
+      "sha256": "3e9a8f2944eef72e4a5e48d5699a29cbf20766812bacb764affc03a537871f80"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/Amplifier.sh",
+      "bytes": 1519,
+      "sha256": "1173762c064e904667918c52b98a406fd0f8d61c3995ca641209aac5aba8b5b7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/Crossformer.sh",
+      "bytes": 1574,
+      "sha256": "0f004a29bd82b05e3c6f562ddec04904812a0736c57d3da35f0c5fd7a1d113b3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/DLinear.sh",
+      "bytes": 1620,
+      "sha256": "1c092d18bb8a44d3d09a0d7fb3035f908b066d80c8178fbf13087c016ae208df"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/DUET.sh",
+      "bytes": 2299,
+      "sha256": "fb28804305b3b21140843261d9ec99fbef9f6510d537f5cb666abcea90d801c8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/FEDformer.sh",
+      "bytes": 1573,
+      "sha256": "68bc4f27c7832f56518d721498d10f5049d43b01981a5fd29d62be2104d1db43"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/FiLM.sh",
+      "bytes": 1820,
+      "sha256": "1bead9cc2195e7fe9b9830e57d9261bedbb08947428103151e34ad4576c9523c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/FITS.sh",
+      "bytes": 1526,
+      "sha256": "300df884e368af4c22f78b002f5bd884b5af3f9588b36fc5644cb15d2f4589a9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/HDMixer.sh",
+      "bytes": 1966,
+      "sha256": "536458858eab1b2359b00358d476fb179f9310b1c988cacf5dce5fa0b45cfac8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/Informer.sh",
+      "bytes": 1548,
+      "sha256": "6d927453b35c2ea715de9e521076e75bfbdac580de7f63bd4a740a0486c85aba"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/iTransformer.sh",
+      "bytes": 1701,
+      "sha256": "35c6dec9df26ba7f208813483767c5b8d5ba4f9f813eff6a9ff015aa06e7178f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/MICN.sh",
+      "bytes": 1520,
+      "sha256": "f7b3921d9e7a38acb2ac67c1a6b18b1a21d6334d9b5b6b470fc26ef7764f365e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/NLinear.sh",
+      "bytes": 1674,
+      "sha256": "9bf15f5712920e70e7eecc08e500abac927c9345f9e98190438760b8160ff8ab"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/Nonstationary_Transformer.sh",
+      "bytes": 1945,
+      "sha256": "faa739aead5d63041bdc9fef926ee723f736f134c2020e0a505db6e76fa2fd13"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/PatchMLP.sh",
+      "bytes": 1582,
+      "sha256": "6138ff47c094ec23d14a88eecfb686837acc450525db3f37c3ded9be78affe3d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/PatchTST.sh",
+      "bytes": 1550,
+      "sha256": "3b3e8bf583e9f3de8e857f9a0973249b88789489776eee077509cb8884130213"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/Pathformer.sh",
+      "bytes": 1858,
+      "sha256": "958291cc34de8650a704e016122f1534bee016c86968c5408be2bc64c3d233f0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/PDF.sh",
+      "bytes": 2189,
+      "sha256": "c7bdf0f6e5130fca71018846253acd87963d43a8c2ddf7a8a1de0ff4a1e860f9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/RegressionModel.sh",
+      "bytes": 1335,
+      "sha256": "8786c7b66de7cfa719889f213cf4191d9b654b6ed007502b3e54bcd80792b63c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/RNNModel.sh",
+      "bytes": 1343,
+      "sha256": "c3c88943bf18791ae30762720f782843dd3efa305d0e436c33ccd5fac8626b13"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/SparseTSF.sh",
+      "bytes": 1665,
+      "sha256": "6ea732b36c5fc2ace9c23f7e2bacb633ae2f066098b6e147bb3493a894edb109"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/SRSNet.sh",
+      "bytes": 1991,
+      "sha256": "c68e0e4a32a21c0d07d198164e72d2d33985fdee5ca12e9abc9ef3ba0670eb0e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/TCNModel.sh",
+      "bytes": 1412,
+      "sha256": "74be8de33b9afa0acbcd7bd5f33398e7aedc5efaba1f42df13c771af0b6bfe77"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/TimeKAN.sh",
+      "bytes": 1967,
+      "sha256": "83431a80cc8a011296981099725fc0618a7a0190f334ad06f5b42726000d52f5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/TimeMixer.sh",
+      "bytes": 2177,
+      "sha256": "82177f194c17896b8d98c78e2e5ffaeddb32b5ebc426afdf9cc38fea9201a468"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/TimesNet.sh",
+      "bytes": 1595,
+      "sha256": "0befe0307f9a93280dc8bc2d427c09487e42210a1f68f09f3477efac3905937e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/Triformer.sh",
+      "bytes": 1550,
+      "sha256": "3857485938d1ec3c5f80962be666581f6387b29fee5502f55166556b0b9fbebc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/VAR_model.sh",
+      "bytes": 1103,
+      "sha256": "22ad6abe0b0b9a4a9d75d93c329d63949e691d72ccd1f497bdbc9236a46bd9f5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTh2_script/xPatch.sh",
+      "bytes": 1608,
+      "sha256": "e571a2de0cc9114b5703e32b5dcf74dbdfb222d010a5f2fab51adf4295adaba9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/Amplifier.sh",
+      "bytes": 1525,
+      "sha256": "85c461dc757cab47705fe368fe35f53e9262bafd87a33fbb00b6a2b189c03c9b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/Crossformer.sh",
+      "bytes": 1790,
+      "sha256": "e9e0c5a9a9baccd8e4b2a20fd81f57bbf9b44b4135038911c67eb075c270a0dd"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/DLinear.sh",
+      "bytes": 1570,
+      "sha256": "7223b2d8ce51f62e5a430ae08c182f740c1948eb70f04c29b8879a13161b540f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/DUET.sh",
+      "bytes": 2338,
+      "sha256": "4b1e56202b6e6fd6b2a83ab9f78e5b46680d08693210dbb76df5c1189b079c03"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/FEDformer.sh",
+      "bytes": 1602,
+      "sha256": "e89da60f275c17185c647aae1028f3fb9daa960e9019f1de5912101fffddf660"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/FiLM.sh",
+      "bytes": 1660,
+      "sha256": "bec7f61a2dfd6dddf0347c454498e3a5fadfee75c5e1b9a406817f27b2b7cb99"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/FITS.sh",
+      "bytes": 1586,
+      "sha256": "b91b24987da414cb3b98da6c89529e0c55b4a23cd0af0bd2a0fc6a527886860b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/HDMixer.sh",
+      "bytes": 1981,
+      "sha256": "0211ddc2a3e4c894f63883062460f3e360187b3ad38603b436482bb60b279699"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/Informer.sh",
+      "bytes": 1550,
+      "sha256": "bdd95a73646fe3077a826d03727bd961cee5761130302219b2855b3bbfe3b049"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/iTransformer.sh",
+      "bytes": 1762,
+      "sha256": "5fa8729d615049efde74ccb7d4e5c1386527b3507f0414b18262bb220a0667b7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/MICN.sh",
+      "bytes": 1514,
+      "sha256": "3b96b2685c5398fc98432acf5c10acb2a49f14996c61ae1c929c9b2b51049cd8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/NLinear.sh",
+      "bytes": 1670,
+      "sha256": "462695fbd5bb1b903393a3a31b4a93adb57cc7d390a78c201c2584be0cc889cc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/Nonstationary_Transformer.sh",
+      "bytes": 1964,
+      "sha256": "f81215ec16b920193a44f1399ea58fc3978c4c8479b557f2c6798a75873de6b3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/PatchMLP.sh",
+      "bytes": 1586,
+      "sha256": "633af3e80df7356dc5857f06e755de8c03bb97bdd0b4635e98ed486c52afa50b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/PatchTST.sh",
+      "bytes": 1552,
+      "sha256": "5e23ae76683f3688887dc8d745e51d5a3f530bee448c3347683f8d76598e35c0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/Pathformer.sh",
+      "bytes": 1858,
+      "sha256": "01859a696140ad5902f06b3516adede2aec586807590edb5d561bccaab6338e4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/PDF.sh",
+      "bytes": 2383,
+      "sha256": "97784a42abb5c3c5c60025fa5176ffa07694941cb389446086c2a985a9729ce4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/RegressionModel.sh",
+      "bytes": 1335,
+      "sha256": "83bad8f87e5b06fbbe3222469a49f14c937b4fbe7c2efd432f469609e976c2f8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/RNNModel.sh",
+      "bytes": 1343,
+      "sha256": "80d15ae014a6defa132dd992caf4914f65411679cd3a40ca87d5a1026630a4fe"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/SparseTSF.sh",
+      "bytes": 1666,
+      "sha256": "d02f09cc3e0382e8aea4c99cd212f2c2ca3456f69fc376aa14f27a22e5fcee5e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/SRSNet.sh",
+      "bytes": 1996,
+      "sha256": "3d1047ac4ef34fedf35f4467f3b784807fd1f93c922c94d3fe96a3d624cc2b77"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/TCNModel.sh",
+      "bytes": 1414,
+      "sha256": "e3fac11aec38ccc214f66f3729a20177b23f6bcd1d52986a7ce17b344d2ed28e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/TimeKAN.sh",
+      "bytes": 1965,
+      "sha256": "bbf62824fe07a4f5ca1962e1010bc310cb70eb0c16c031b98022174c373cd59b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/TimeMixer.sh",
+      "bytes": 2179,
+      "sha256": "c8a93b50019fd0465fbea16b3f432d9e7ae1fe38d5f0ccbc4b91a5690bfbecbb"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/TimesNet.sh",
+      "bytes": 1609,
+      "sha256": "f11823317297c09dcee6f0ac946acfb225f51c13213ac56ad10aba34ba934825"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/Triformer.sh",
+      "bytes": 1550,
+      "sha256": "923d3f5dcaa3769d2b0029e5a64b414e71a4bd3fa7db455d38365e6b88d6165d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/VAR_model.sh",
+      "bytes": 1103,
+      "sha256": "4394ab4beecf21136c61ec87c8278fd7a283f76f203b1e02dda0692a23a405dc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm1_script/xPatch.sh",
+      "bytes": 1608,
+      "sha256": "4a6dd7c0775339a280c25cd925cbece57c551b1f09abcecfc24651950b10efc2"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/Amplifier.sh",
+      "bytes": 1520,
+      "sha256": "ac6cb4d54c8aecc6778a6175a7dbb36a4155e15e21a6961d2eafc48bc16d78ca"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/Crossformer.sh",
+      "bytes": 1787,
+      "sha256": "ae79e1c959208f71767f51578e6750402ec78dd584778b9598fd7ece48f4c4af"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/DLinear.sh",
+      "bytes": 1653,
+      "sha256": "2e6bacbc27d8f5c1aaa650fce61ea21c42a9024b211abeb2d87afa40ba9de666"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/DUET.sh",
+      "bytes": 2280,
+      "sha256": "dcab97d10ba9a6ec0daa11693a74df36200601a9c030b5abdbaadb1e57f535f1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/FEDformer.sh",
+      "bytes": 1554,
+      "sha256": "7658903a99ca04d9c1eee38a31ae40681c1c69fbcce1dbf2aa28af49615ffcd5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/FiLM.sh",
+      "bytes": 1803,
+      "sha256": "8a7d536c244d8924300255f733bbf24cf49bcba68a5b504144cc0b5284306f1b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/FITS.sh",
+      "bytes": 1586,
+      "sha256": "57f98941fd248f0bab2ae28b47336f64e9abbf32e3fb217126ed1569fa7423d5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/HDMixer.sh",
+      "bytes": 1966,
+      "sha256": "72ec4f743d0885743b05c930d68f69ac093995b262d46460eea15954c5cedd8a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/Informer.sh",
+      "bytes": 1544,
+      "sha256": "c372edd9291ce5eea5ee99aa3c9a45d8d9e69ac921b4706b99426280515af45a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/iTransformer.sh",
+      "bytes": 1874,
+      "sha256": "6306605d9ace58667f5781a82493b40ecd2ea38facce536d9f784b0e189116e1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/MICN.sh",
+      "bytes": 1514,
+      "sha256": "0ad40c61d08ef378086fa11388be22b07d907ebefbe9c9ac3bcb4dd6f152257d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/NLinear.sh",
+      "bytes": 1666,
+      "sha256": "d7ca1e316a9d85a4163d82ea89d1e0ed7ec337cb8c55c00ce8e5bfaa9cd3cade"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/Nonstationary_Transformer.sh",
+      "bytes": 1966,
+      "sha256": "4038442575dddd2c94ad0632fd0100d82389314708b089c380e3cdbb56104bb8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/PatchMLP.sh",
+      "bytes": 1585,
+      "sha256": "32877ce97973905549a58b7be4a353c6c1ea0fbd8d9b0bb70e1ea2ae3b66fe91"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/PatchTST.sh",
+      "bytes": 1580,
+      "sha256": "a8bd22baefa3ad5562f719b1de3a9f4f09857af3b94b56afd86fa1b256e672a6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/Pathformer.sh",
+      "bytes": 1790,
+      "sha256": "3ef72eccc8fd1788fd405e3fd129230e2ef1e5ca8f45a87fd98b1973be943280"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/PDF.sh",
+      "bytes": 2222,
+      "sha256": "cb172eecb0ed0bd717764c9a910eae2772464e735070da46f433e83f4483dff3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/RegressionModel.sh",
+      "bytes": 1335,
+      "sha256": "2b1b4e34e0f2b091f606ea26c98969761a5e624e5f021086d51dbfe4dbdc2dbd"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/RNNModel.sh",
+      "bytes": 1343,
+      "sha256": "9df29a73082ca4662bcc0cf4a042a737a03e8047ebee1d95f87eb8036eaf3651"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/SparseTSF.sh",
+      "bytes": 1665,
+      "sha256": "50b1d3706303850fec8e56bb720b3814e57d5e0f06a9b1b336a578c3ad9011d1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/SRSNet.sh",
+      "bytes": 2056,
+      "sha256": "393919fba504477b499967358d7d1a3e5cf00fd25376e60f5229ade8d4a51ab1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/TCNModel.sh",
+      "bytes": 1412,
+      "sha256": "c63ce2e6b609b573ede600c1f17c0dd2584c277c7724ac9ca796610d2196297d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/TimeKAN.sh",
+      "bytes": 1967,
+      "sha256": "2ba41e3bc3978f6fe44fb3a14901a29c6bc076d254f60f2626eff2756ecb12db"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/TimeMixer.sh",
+      "bytes": 2179,
+      "sha256": "a376eedd1ee5206464a14a0b11c747bedc142a95f596bae18316b10c1c1bc0b8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/TimesNet.sh",
+      "bytes": 1651,
+      "sha256": "62e643bae66224a9d65c7e4e127d773c17fbb0ebd8b6cf513efcecdc4eee577c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/Triformer.sh",
+      "bytes": 1550,
+      "sha256": "ad3de032e887f4f1e17b951a0a91f3d01c925c5d222984d415c1f438c728fb84"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/VAR_model.sh",
+      "bytes": 1103,
+      "sha256": "7b599dd0e8637a99b0535b6779e559b74b74b8e5491a1bc21006c6fe2b8bda38"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ETTm2_script/xPatch.sh",
+      "bytes": 1605,
+      "sha256": "25e07af4490c69b65cbda42ad9b26f9a8b6caa89fd8a8020f2a8f8802cc24188"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/Amplifier.sh",
+      "bytes": 1609,
+      "sha256": "1bdb4fe366c08f4af12a299688caa4499a1284bbdbc79fa57a054f3c56345f7e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/Crossformer.sh",
+      "bytes": 1622,
+      "sha256": "a723ce3140d1b8752e07083b45beb32acac69c400ef5dbfdfef0013216162ee5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/DLinear.sh",
+      "bytes": 1680,
+      "sha256": "3d2463d9f9e9d0bc1f3d9abafc3494aed8042f94ed119e54439b54c2305f65e3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/DUET.sh",
+      "bytes": 2444,
+      "sha256": "90573fb5d06c1c0c7275c6f1bbed166a3fdae9d95a4aa4502a96953e7b0f5472"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/FEDformer.sh",
+      "bytes": 1661,
+      "sha256": "1c64a293d1b254043eba4d8870deb9c596230203b8f3ce30e9547ac2f0a7c957"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/FiLM.sh",
+      "bytes": 1681,
+      "sha256": "02426dbf823e45e0568244ed3c0667082dda330a5239577fea6d7df15e3b0b3f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/FITS.sh",
+      "bytes": 1542,
+      "sha256": "37f2046a42cec02043f2c80bb1f8c34d7ee1edc63474678e1c58919f288ccb4e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/HDMixer.sh",
+      "bytes": 1977,
+      "sha256": "589d9f223a43997ee78cae3f71f18ef00b6a66c1796e4128818902e4e62c5c25"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/Informer.sh",
+      "bytes": 1574,
+      "sha256": "91a3a9c3872cc8bf840661af6b263221325f3d675cb4595c9047b2bcf69d0f5a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/iTransformer.sh",
+      "bytes": 1722,
+      "sha256": "43a95fa0c3c06081fbe1e27bb9a4d92f8a324e924a463296894de67a397c34de"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/MICN.sh",
+      "bytes": 1806,
+      "sha256": "054beeb1cc1351d84ba390a3d7d6403c12d21b75f999e5b6637bf4842e9b0da4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/NLinear.sh",
+      "bytes": 1606,
+      "sha256": "db05b6b2c64c26e70295344702ec335db838ac86722c16775908ba0061d3034f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/Nonstationary_Transformer.sh",
+      "bytes": 1914,
+      "sha256": "f89b9873497042ab7c46afbf0fe509202491969ad9600dec3dbe5b1dfe070404"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/PatchMLP.sh",
+      "bytes": 1604,
+      "sha256": "aa0327378dbac8b1c84959197a48f970e344b59dc63a0e842029c23886a5bb59"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/PatchTST.sh",
+      "bytes": 1621,
+      "sha256": "1e3d8f72bb9fad8470a4a1bd3a1af15cb67b1740dca287607122e33e0c2a5af6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/Pathformer.sh",
+      "bytes": 2102,
+      "sha256": "7e996003a9636deaa16174ad2f52db22e5469f5e058e232a99fac418ffa20993"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/PDF.sh",
+      "bytes": 2197,
+      "sha256": "18c3ddc68ae8944781b55fed4f5cb53165fcd424d9c62c82dd4cc3724531c923"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/RegressionModel.sh",
+      "bytes": 1359,
+      "sha256": "8353f794366126c795f433de2e171a8deb5eaeb3bdaa729893231d6104990db1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/RNNModel.sh",
+      "bytes": 1367,
+      "sha256": "48357343f3608500a96746e88225ab87fe9d707f86e8e1e334aa65ca743a2c23"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/SparseTSF.sh",
+      "bytes": 1682,
+      "sha256": "cbff77ebc73e2c7ab4870ebcec45650ac7f3173e4115564d51e9b9ded96d0121"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/TCNModel.sh",
+      "bytes": 1436,
+      "sha256": "2f71f0c6618ff1422cc27362ae50ac12bf19b910ba72ac8659fe2ba0aead7c2d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/TimeKAN.sh",
+      "bytes": 1985,
+      "sha256": "7886f652b3f3a658d6c9601de2107d91257fbc079b833aba983a2a22b59b547a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/TimeMixer.sh",
+      "bytes": 2220,
+      "sha256": "ae8583d3fab768c29c42eb6380fce87f46b7ab6c25166f0d032b5e2264ecf204"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/TimesNet.sh",
+      "bytes": 1635,
+      "sha256": "14e7d2174b6213a9bdafdaaa736463e13069fcd981558f32e13dcd145c74bd2e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/Triformer.sh",
+      "bytes": 1574,
+      "sha256": "06acc6423016f6e9a44d43b77882d78bb1a81d48f7cbe61aa9d5c7e2527ee9dc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/VAR_model.sh",
+      "bytes": 1127,
+      "sha256": "ba275c8d98b486872675ce04f5cce84d29a1d26b12dbe551ead9b989d3a911bc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Exchange_script/xPatch.sh",
+      "bytes": 1626,
+      "sha256": "62fbd8c1548f96bb8983b0f2cf2688293547c51e826cb486716a2479f5aa2ee1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/Amplifier.sh",
+      "bytes": 1524,
+      "sha256": "39a572d5353820937b28f1a73d49576822320cc73447a9d1c5b201b77fa4b39d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/Crossformer.sh",
+      "bytes": 2084,
+      "sha256": "5fe4f2afeddd102642deca7a003ff9a8d9a918ed95d38c668f08ab59c754fa4c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/DLinear.sh",
+      "bytes": 1653,
+      "sha256": "f5453623fdd429ba774d2cff40f1bb9f6a33af39f2a986f7918b9cd59ad82141"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/DUET.sh",
+      "bytes": 2324,
+      "sha256": "f1db07f0c059aa8332be14c9d614a2ef1d960ecd2a96284ae2c23d649c69b81e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/FEDformer.sh",
+      "bytes": 1830,
+      "sha256": "a68526603d5f1572e9a99120f492b43c8823b62f9de1e0c38f34454fd495644c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/FiLM.sh",
+      "bytes": 1908,
+      "sha256": "e2cf89a1d58062eeb36da15759023c24fe7e9dcc6e3aa50fa66ba0a485e7d77d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/FITS.sh",
+      "bytes": 1532,
+      "sha256": "cf9adf5f5e6157494a6a5d513697afb147433da5008babac2f38dcf779b9113d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/HDMixer.sh",
+      "bytes": 1966,
+      "sha256": "5eb9bef921f57ef83da7858158fefc121bef3dd7fdc1039b4edc14a2b27eee9f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/Informer.sh",
+      "bytes": 1560,
+      "sha256": "55b60e10a6a8ddaf08dd10705c792705570ebbeb0ae826a93b664e3505e974ac"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/iTransformer.sh",
+      "bytes": 1747,
+      "sha256": "edc3137ac9819ed5dee6c3cb82eb4de5114e0a43c5cee2c42205c5000e0a3105"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/MICN.sh",
+      "bytes": 1893,
+      "sha256": "29cafa45b50e3b63dd4974aaee2f78937aa2ee5a2f6e82cfd0e879c8d8dc0e0c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/NLinear.sh",
+      "bytes": 1674,
+      "sha256": "6a95a05297afa7f3f9e24053d453f3886278fd926fadea4937c0f0db0db3fb32"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/Nonstationary_Transformer.sh",
+      "bytes": 2014,
+      "sha256": "fbb1b3b4429e4cb0ebcdad42b75081cca239ce5d7b780b7256cfda47f7e9e940"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/PatchMLP.sh",
+      "bytes": 1592,
+      "sha256": "3b682251b1e707320bfb95c2a5e4d18acc602a43950fb8fa2847d7030f6d544d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/PatchTST.sh",
+      "bytes": 2064,
+      "sha256": "2d5813d4ac84a51adfe7390087a00f87476a22c5dc0395b86b3dcfbfd9357d21"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/Pathformer.sh",
+      "bytes": 2100,
+      "sha256": "2ed721b632033448a25e7226f7cc320df40031bfe6d5a341d88117ed4d550115"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/PDF.sh",
+      "bytes": 2087,
+      "sha256": "4c859a89ec4b0b0fa5d637a87416ae0086f2ec8f118971941da87f215820fc54"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/RegressionModel.sh",
+      "bytes": 1352,
+      "sha256": "60ca5e3e2d3451b4e56ea169ca3a6a41d602e2c9a83ff12726e8236470faaa42"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/RNNModel.sh",
+      "bytes": 1356,
+      "sha256": "b234cf6de258790eca06c541de722be6ee9be61b37bda53582debdb9e5144366"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/SparseTSF.sh",
+      "bytes": 1668,
+      "sha256": "aad7754db5089e8d4b8ec90a4310d1b5d1c2b25ca9c0ff641c4aaf6e15dcdec0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/TCNModel.sh",
+      "bytes": 1424,
+      "sha256": "7bee100f1a88a4645dc8921433f7c65eb4fe35fd11bf78642309e13434c2e31a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/TimeKAN.sh",
+      "bytes": 1968,
+      "sha256": "1b6d2f3e5dfa9e3fc9408623288cc95d3280c485057c77a10ca87850930cd07c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/TimeMixer.sh",
+      "bytes": 2207,
+      "sha256": "1074a03c61e72feafe3a3ea63563ff26f6864edf74f2180f14ce8c1017bb1527"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/TimesNet.sh",
+      "bytes": 1660,
+      "sha256": "56a924c6c7be4227f80b4a9edebcfd106a70d1c25ce58ffec7436405a4995534"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/Triformer.sh",
+      "bytes": 1561,
+      "sha256": "729a851d2592f8e373f47e68eacd6c90530501b02e98bd1df32455a40f2e5817"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/VAR_model.sh",
+      "bytes": 1116,
+      "sha256": "5db657bdc50babbd2bcbec5423d6824d8f806d285f3fb22cd48a19debef87803"
+    },
+    {
+      "path": "scripts/multivariate_forecast/FRED-MD_script/xPatch.sh",
+      "bytes": 1743,
+      "sha256": "ecac44a550fbffb894d7d3fd7111ec1bce879ba3c75cc12aebf06199ce7a9acd"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/Amplifier.sh",
+      "bytes": 1496,
+      "sha256": "f94b50dca88a07dbbf36fef0fc4de6e7d419bce85423dea36934696033d5ddeb"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/Crossformer.sh",
+      "bytes": 1843,
+      "sha256": "2b6a028b6cd9984bbcfc806443be7f09319f2d649ab87b872b70871c0f90bbf0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/DLinear.sh",
+      "bytes": 2056,
+      "sha256": "76a9c63c464365187f8b9378e44b7a24cdba141533d3fae305ada9ccc30e4576"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/DUET.sh",
+      "bytes": 2307,
+      "sha256": "4c09f033b1228d396cfd1f864eb3ef6460e4e3367b8621d4bc3a48122196c0d1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/FEDformer.sh",
+      "bytes": 1837,
+      "sha256": "93156ad56f2bf6bae71bedf28e98f9e509dbc3fbacdc6b38cbe16859378e9aa7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/FiLM.sh",
+      "bytes": 1880,
+      "sha256": "d38c05ceb5068803e2176f1392e92e625b5909cafaded3e745b32e69b30ea3c8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/FITS.sh",
+      "bytes": 1500,
+      "sha256": "3f1895aef1419207c195b9ae2d6d2a53052c18fe30263366396c78a05a9097fc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/HDMixer.sh",
+      "bytes": 1938,
+      "sha256": "adfc2a39e9aba2df5b8ee89b58d8b1ecd7579dc1410fc8c7db64ace7b6448029"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/Informer.sh",
+      "bytes": 1573,
+      "sha256": "a13aade9f9ccdb062332f127debfc7bd01a29d77583a35d00a520d4fede3fb0c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/iTransformer.sh",
+      "bytes": 1718,
+      "sha256": "602241a9ef4e2e73e245fac09feefef472b73af83dbc3e250d4624fa340dca68"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/MICN.sh",
+      "bytes": 1828,
+      "sha256": "570a8790ef599287c04d8503635964c3f35693890e6925fb7b7ff1036ee93a0f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/NLinear.sh",
+      "bytes": 1642,
+      "sha256": "75f93d2e5b79a87724a2185df60fe163be9a0bffff781e1a2577a511dd41ec45"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/Nonstationary_Transformer.sh",
+      "bytes": 1950,
+      "sha256": "3e878b880d96ed2cfe1ca300e4552a39eaa52b9455d18dfa1c97c46beb20b4a2"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/PatchMLP.sh",
+      "bytes": 1560,
+      "sha256": "c6c2ca260f41bdde561a9843964e9900be6e442f814b56f688f24fac5276ed1e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/PatchTST.sh",
+      "bytes": 1785,
+      "sha256": "62fc0dd5986308e1f75076411b7a8d4740364c3c122239ad29ac8451ea2e9fdc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/Pathformer.sh",
+      "bytes": 2092,
+      "sha256": "f2e668df67deae2742c761531b369f66362935a1915ba9ed4b3ceb84cba7a7b7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/PDF.sh",
+      "bytes": 2111,
+      "sha256": "9af0329ab75650f53a636a146177a39ef45ec0879ab51dec4d1f4e2a07a2c494"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/RegressionModel.sh",
+      "bytes": 1320,
+      "sha256": "17832c79327b61162842958a54c7c23291d497a99651e895e6596833551ba9f4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/RNNModel.sh",
+      "bytes": 1324,
+      "sha256": "7167e644b07f6b33e21b10eb5359ab286248031595eb817b20e5b2e3605db84b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/SparseTSF.sh",
+      "bytes": 1640,
+      "sha256": "1fada2e905c92eb7c5b6bd3010e33ad9d1cd6f791d7193bde8fce3233807e28f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/TCNModel.sh",
+      "bytes": 1389,
+      "sha256": "72df9042ee3e66295b3d49739dc6256f86032a6e28aceebcfdf61cc6c5574512"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/TimeKAN.sh",
+      "bytes": 1940,
+      "sha256": "b67d515477056569cd576e1534b7abe525df2e5f9815bdb7a98ee3b9a9928430"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/TimeMixer.sh",
+      "bytes": 2175,
+      "sha256": "6b7cea4b71ebd56c329554cd30a5fc7741b4f96233c891d7949984888a551fd2"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/TimesNet.sh",
+      "bytes": 1630,
+      "sha256": "a076e3f84b77fd185207095b97f6e4b99717409eab7bb448a6aec8cbaa8e7931"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/Triformer.sh",
+      "bytes": 1528,
+      "sha256": "47d19501d3ca636dbe85a5ac50fdb3ffb967fb30133c376fa069b269982cec96"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/VAR_model.sh",
+      "bytes": 1084,
+      "sha256": "f12db72d7799db97db2cdb80e69e40a930b91d45436ee1a199b985c601a833ec"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ILI_script/xPatch.sh",
+      "bytes": 1717,
+      "sha256": "38cb1bf216f3a2004844be02669114a900d027870291224d79aedf519d25cc7b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/Amplifier.sh",
+      "bytes": 1537,
+      "sha256": "0294672c7e745ab42329f20454a1332a96c275324c5a1652c9da22a2164dced8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/Crossformer.sh",
+      "bytes": 2021,
+      "sha256": "4ed1c732682e8e7f58ce3e025f14e7b2aeb5d289bb6d6fb803fb5fcf4a957138"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/DLinear.sh",
+      "bytes": 1694,
+      "sha256": "f81adf1c599b55b349438ef636049e716d1b440ef98daa1ae2ccb4d747bff308"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/DUET.sh",
+      "bytes": 2445,
+      "sha256": "86bec5ad3b31074efba1c497625dcc9a73bd03f09d4b4c0119173423bea9008b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/FEDformer.sh",
+      "bytes": 1704,
+      "sha256": "1f430c55c40d49aad64fadcb92b5a385f098b0beddb8d872796aaeba61b28a43"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/FiLM.sh",
+      "bytes": 1820,
+      "sha256": "131ef3bae9341480c68191d12ac5509dea71cedc7abac0449f186470696a6f4e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/FITS.sh",
+      "bytes": 1546,
+      "sha256": "1c128aa348dd9b7ab96326aa4ca6367b01c305f7dd0cad37531e0cd1760194dd"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/HDMixer.sh",
+      "bytes": 1982,
+      "sha256": "bb1111da4f15f755663985187d2845fd6f385e5d652624d23af2b38124030420"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/Informer.sh",
+      "bytes": 1566,
+      "sha256": "5ea5adc71cb7124fa8b6ecea918728b89e5750195b76e88f7e8518268bb158f5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/iTransformer.sh",
+      "bytes": 1790,
+      "sha256": "2694284dcb68e734e079263969d48989c67fce9faa0c2054356f7543b665009f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/MICN.sh",
+      "bytes": 1802,
+      "sha256": "0bed9d45ee8b808538103d5b01795a9f0fd42b4b0f2421ff04d0b4224c380245"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/NLinear.sh",
+      "bytes": 1690,
+      "sha256": "8f985087f0cac8744588e8b2963cc091f0604a104cb453a2f558a3015ce9ff50"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/Nonstationary_Transformer.sh",
+      "bytes": 2030,
+      "sha256": "35a563bc3136ada652a1479420032ab03697c05ae7d1ff8f32d9755e4afda6b0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/PatchMLP.sh",
+      "bytes": 1601,
+      "sha256": "0a8e883fb98666e3045d20349c9775cb09061ac6deedd4efb6fc5cb797e29ab5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/PatchTST.sh",
+      "bytes": 1698,
+      "sha256": "db0d49a5272570f656232194d46445be2d63604fb177fdaeeb32c3b5ebb7680f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/Pathformer.sh",
+      "bytes": 2290,
+      "sha256": "b96888a04259d8f94d073cf43e93bbc06239217b89250cb529c0d108bcdef861"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/PDF.sh",
+      "bytes": 2181,
+      "sha256": "3d8d0c3e2b5c1e25b465ea71c3e0b5007c793f2d63b0d26a9f7ca55f56eb367e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/RegressionModel.sh",
+      "bytes": 1351,
+      "sha256": "b4a7471bf4aa9eaa9422e0cb848b99219298e3a60ce9299f08f4effbe3703a54"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/RNNModel.sh",
+      "bytes": 1359,
+      "sha256": "d3421633ee27abbd3dd24178f5821aa79bbcb6ed8b38267bb266ac1421517a88"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/SparseTSF.sh",
+      "bytes": 1680,
+      "sha256": "1ada2cb9489220e18c3f56ac001f5987fd7a6e34d2e7bd74b62800b580c97232"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/TCNModel.sh",
+      "bytes": 1426,
+      "sha256": "4125f0414ddac6b1b7349e376f469c5a0c548ad2aa5a00938dabe71911713ee3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/TimeKAN.sh",
+      "bytes": 1978,
+      "sha256": "bd011a36163210e5a376af723c4d1b631f5c49018de537199bec1a4a4dce2226"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/TimeMixer.sh",
+      "bytes": 2190,
+      "sha256": "a4a485fdb9af126dea39671b52e81102392caeae0f8cbeca1c280cb354a90f6a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/TimesNet.sh",
+      "bytes": 1705,
+      "sha256": "c5847a37d88b8626ba1e07b5abf1e62bc8f68a7b02d0481c6d3136ac3b1fb7e9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/Triformer.sh",
+      "bytes": 1566,
+      "sha256": "34340f1bf857b5e05231e01f4ada4800be5fc9a66b41a2e8c571e1050600e1d6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/VAR_model.sh",
+      "bytes": 1119,
+      "sha256": "889058d672e34956d97a54ba14ee4ba6e09d71475c2580a092cd65a567725d8d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/METR-LA_script/xPatch.sh",
+      "bytes": 1621,
+      "sha256": "2f4904d8a9faa556b4eb6db3e182f3d8cd6576930f0aa3249b9d75b29086b26b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/Amplifier.sh",
+      "bytes": 1522,
+      "sha256": "5bd63dc6e546b4ed102ad227dd778768f51e9b64004d4643790a390415ddf5fa"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/Crossformer.sh",
+      "bytes": 2017,
+      "sha256": "08c1c5bdcabbb373a3cebe103512b00d84b46e52feb23903c221033f61c1dac1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/DLinear.sh",
+      "bytes": 1586,
+      "sha256": "597898c186448b420a0e069c808e710df3d79e48a1a283e9ae0c880dee1ce6ce"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/DUET.sh",
+      "bytes": 2321,
+      "sha256": "b5736e7954e35025bdd4868caf04652021d4eccbec2fc036437427feb7582ba6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/FEDformer.sh",
+      "bytes": 1836,
+      "sha256": "8b389cdcbd147607256337e968f4305cd3957dffed23028320d510f09ccee828"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/FiLM.sh",
+      "bytes": 1900,
+      "sha256": "744f429fbcbe76289755ad0b24a57dbd13c61114a885be43230578d90bae8249"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/FITS.sh",
+      "bytes": 1522,
+      "sha256": "b167c77325031e7696f0e9bf4c93d5d43e2e3338670841fc2e51f8ae6cbc2499"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/HDMixer.sh",
+      "bytes": 1963,
+      "sha256": "6fc85f44befb136fc57a9e33b08b4d83260ed776b25e9523baa9a6210fad42a1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/Informer.sh",
+      "bytes": 1549,
+      "sha256": "e82f417531aed99f74cb2cdb456a3c97f1e6f7642a06465a443d4b1413e285de"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/iTransformer.sh",
+      "bytes": 1701,
+      "sha256": "3293343119faaa4ea9886bcda986882e9bc810451216c584c79dfdaadffe6127"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/MICN.sh",
+      "bytes": 1884,
+      "sha256": "0ab3638cc61dc22910fb0978e109e3bcbe56f99338a8a191a6d9b1be61930fa1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/NLinear.sh",
+      "bytes": 1651,
+      "sha256": "0a784c61668159e3486803f71557ac846f4bec0b873c699413ef6d55350d9db8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/Nonstationary_Transformer.sh",
+      "bytes": 2006,
+      "sha256": "c81c664498c648661d9be9ade1522e30d9afcf8478de6d4e89d0b2bf810775e8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/PatchMLP.sh",
+      "bytes": 2037,
+      "sha256": "0566a3f3c70b6849eeb9de68fad5588dc4ae804be48d263790ad530ac4ebf296"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/PatchTST.sh",
+      "bytes": 2097,
+      "sha256": "6f0eebd68b9b6eda2e553ac6892d7763c1431d4a650ce8a69e04816f2db9299f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/Pathformer.sh",
+      "bytes": 2084,
+      "sha256": "df40f0962e2e2b0785de97ff05c31a99e0f4f70b2221fcd78ba6e3cab7705eee"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/PDF.sh",
+      "bytes": 2107,
+      "sha256": "9dbb82ae44be1640abf5922eaf6034883ac1f2bbac7dbff17c6ef762fe65839b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/RegressionModel.sh",
+      "bytes": 1344,
+      "sha256": "b51df688b72477a4b8dc84e53aaa1743f8136175f2dcf5aebed43f043e948696"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/RNNModel.sh",
+      "bytes": 1348,
+      "sha256": "8ef2818174f0aad3dae798866eda77ee7c1bc22f4c903b9b0388aff27480ba5d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/SparseTSF.sh",
+      "bytes": 1665,
+      "sha256": "6a090575ec431f8af435a16718e8cef687a6e189ac258ab0bf69fb0f6863f9d5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/TCNModel.sh",
+      "bytes": 1416,
+      "sha256": "f3ee1e7da9b6b083098d3aa90994877e2d56155d36ec7b240613aa5aca63d919"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/TimeKAN.sh",
+      "bytes": 1964,
+      "sha256": "c71f6ff82646713362be5d4b0b8e9015217e06b59108665047c77a6bfcb25326"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/TimeMixer.sh",
+      "bytes": 2201,
+      "sha256": "483c3a3683025099f408821db877290b049238563f68351fbe3e0cb6a36d09b4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/TimesNet.sh",
+      "bytes": 1653,
+      "sha256": "2e8207f62eb2ee2c510b5de5d845a3990427d9fcfe305e1b06f1cd307d59c49b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/Triformer.sh",
+      "bytes": 1552,
+      "sha256": "f9f0d79fa6b9acf74082d0fd8eac3a6e1fe1c00116ba8179fbce0256db5d66e7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/VAR_model.sh",
+      "bytes": 1108,
+      "sha256": "80b54c820f001bfe3cd67a9f211065cbc841e11ed8590a2723d5d8f81ed659f6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NASDAQ_script/xPatch.sh",
+      "bytes": 1804,
+      "sha256": "caf4e85276d0b0ece7dce2c530e4a3f09c0bef9b757c3f50bc5c3c067c4fc8bb"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/Amplifier.sh",
+      "bytes": 1495,
+      "sha256": "3023790eb1699258645dbf2c21b0e867ae9e192d0cc2d0f155a11856dccbb41d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/Crossformer.sh",
+      "bytes": 2052,
+      "sha256": "cdfdda76dd7e7e2f0ad837bcae9a2ed003ff12537aaf1cc512656b2cd2557606"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/DLinear.sh",
+      "bytes": 1606,
+      "sha256": "2e11baa19faa475f929fce57658aa28fcab9033fdfda7f3f341518b9dcdb8664"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/DUET.sh",
+      "bytes": 2312,
+      "sha256": "c44294cea9883bba11a5f9fc2bfee316e1ce7877def5bb47e6c2c33f11fd37d0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/FEDformer.sh",
+      "bytes": 1848,
+      "sha256": "9290d7b87d3902b879f9fb363b7721c8ae9fea29447d894ed4aea6c794aee3f7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/FiLM.sh",
+      "bytes": 1875,
+      "sha256": "577cc20e3703bcb7c49c2bfc247f28925249a8de84a4a4a849a03d11c985fa84"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/FITS.sh",
+      "bytes": 1500,
+      "sha256": "b55b0c0e9496fa7eafd6557ac681750c62f96ca2eb915710f677fe385b6dd7e3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/HDMixer.sh",
+      "bytes": 1940,
+      "sha256": "959530418f0b007d580295deccd149d3f533b3a2e73c73d5cd84b7d70d3d4d60"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/Informer.sh",
+      "bytes": 1532,
+      "sha256": "907eaf8728bc36999416314fb258210d1313da6f910a229882c30f8794500328"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/iTransformer.sh",
+      "bytes": 1663,
+      "sha256": "862a0f81691d2d6b1f8343cb156f173cadde838186e3893f16c046c16aac05e0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/MICN.sh",
+      "bytes": 1863,
+      "sha256": "607a35aa447ff8dcbcd66830476bfb0a01fdcd24519863d59d1c54a29179b092"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/NLinear.sh",
+      "bytes": 1642,
+      "sha256": "ea6b4898c3ec331fe7809cb6bbc284a4b346f93f6d5b154688780dfa0d3dee75"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/Nonstationary_Transformer.sh",
+      "bytes": 1982,
+      "sha256": "57bb28ac2a3431d932954ec84fd57315f763960c0f9920ecee82fb6d94e2e4ef"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/PatchMLP.sh",
+      "bytes": 1560,
+      "sha256": "c659a5450ce2964bea273c5e17e47035c281bee8ce39cca3fbe6c1800f6464b3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/PatchTST.sh",
+      "bytes": 2090,
+      "sha256": "d913855d33fb11bade2b767b05fd447e10a5491ca0994c19ecf61604a1607be6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/Pathformer.sh",
+      "bytes": 2068,
+      "sha256": "c3f77758aa354bf586cb734a062ef2c79d5bd0ea66591dac0d20acc5f8cf1ae0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/PDF.sh",
+      "bytes": 2111,
+      "sha256": "7a1e7b26d92831f6467243b56905953bcb74af7a0783932a5b960f06b7c4a894"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/RegressionModel.sh",
+      "bytes": 1316,
+      "sha256": "76e99c6b6801882b2b7776119de69b278b12c17e6c2edfe96f33d0ebb1a9ec74"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/RNNModel.sh",
+      "bytes": 1324,
+      "sha256": "6970c2b947edf7f6c7e165b7ec3a49c52c5a523e9932b08d013723e16787dc83"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/SparseTSF.sh",
+      "bytes": 1640,
+      "sha256": "308c7df4bd1a50914d4b5a47c32b574648ecd21e84f26448455dd01cf188c84c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/TCNModel.sh",
+      "bytes": 1392,
+      "sha256": "7e674e43f114c313b54f0717c08e32adb30ba8316d4a6c811c8cd143eedc8b95"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/TimeKAN.sh",
+      "bytes": 1940,
+      "sha256": "287342228afa2192cb2c9c68c24c8f3839dfa72541bc424079aa33bcbf818d93"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/TimeMixer.sh",
+      "bytes": 2152,
+      "sha256": "0d4907c47c7b0858a9b74d9306cabbba7c608a4a539e93977dec560fd8259b7d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/TimesNet.sh",
+      "bytes": 1632,
+      "sha256": "261808a9b00ca8a618f6b911078da7786870eb325d48b89ef16a2e5b96f0b1f8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/Triformer.sh",
+      "bytes": 1528,
+      "sha256": "15d83c94b761cb73826bddd582785ed145ba02decae3843df36bda7c05a6de4a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/VAR_model.sh",
+      "bytes": 1084,
+      "sha256": "40b490d27c33b2ea782572ae4121d257a180a289169bab79898f5928d18fcd44"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NN5_script/xPatch.sh",
+      "bytes": 1704,
+      "sha256": "850aa9532313815aabad578ef80243461b52ee3237cac52682141c99507e0c59"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/Amplifier.sh",
+      "bytes": 1500,
+      "sha256": "916e3480c547ec738ce3276ca88f00644f4e1fb04e16d1f6108bc4cd5f5bd9c8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/Crossformer.sh",
+      "bytes": 1986,
+      "sha256": "4fa4106f4652e084382a71a66f270c309f51e18d06ac920f74bd60b0aec9b259"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/DLinear.sh",
+      "bytes": 1570,
+      "sha256": "f5a04667a16e489ca6a0b3549ce6ff0fd501bfe1cf8a21286ce069ec27f58979"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/DUET.sh",
+      "bytes": 2328,
+      "sha256": "f05c1605abd930bf322f2e7f0d3aca910d9c47d3487255b0a86e976e8fcad491"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/FEDformer.sh",
+      "bytes": 1845,
+      "sha256": "0030e0ee1ceadd19bd32366f6cc811aa46a7389e54fb6a7c2e08081f686b618a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/FiLM.sh",
+      "bytes": 1878,
+      "sha256": "858beb3078a0eb7c2c240c9834445ec87c4b32dc10e50296de39bb1211655ade"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/FITS.sh",
+      "bytes": 1508,
+      "sha256": "0b4c9c0c134141170a9358b88bc6b5bc1e275e14ab6646fb1fc23bcb4a09a4e8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/HDMixer.sh",
+      "bytes": 1942,
+      "sha256": "02ad48223585a49327a2901f6df1d5d465b15e78d80f781e51d6e46d4e11dde9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/Informer.sh",
+      "bytes": 1536,
+      "sha256": "478d9cc3fe085cff7b88b62e70840345274ed327cb63eaaf9a19263dc4b22317"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/iTransformer.sh",
+      "bytes": 1683,
+      "sha256": "13320bbd0e49f97c93377f2814264e540ad16bb597716a44935228f37d523bc8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/MICN.sh",
+      "bytes": 1869,
+      "sha256": "66790748c0c22ad654b70175242994ca4e3c9ec5056ebabfe8432f5680dfcf8d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/NLinear.sh",
+      "bytes": 1568,
+      "sha256": "4bb2176463861b4ecfae619b2c74749a61368c26138fc4b2186b1df4149af21b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/Nonstationary_Transformer.sh",
+      "bytes": 1988,
+      "sha256": "e9834c5ed588acab1f6803e09a554a77e209b35c0c7a976bcc4ae63e468e2ee0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/PatchMLP.sh",
+      "bytes": 2016,
+      "sha256": "2a1e913379d28b911c19a0a48d16fa679ae8cf502b7b1ce2427a491b1af8339d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/PatchTST.sh",
+      "bytes": 2038,
+      "sha256": "2e4569ab12e0bda33ddecba3d3d5cf232f173b975eba35e52f68c990d5f42068"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/Pathformer.sh",
+      "bytes": 2068,
+      "sha256": "0ca5c457c6cadc757604a1b615cba4e27b1ac5347f3323c1d50f5a7d6d0d9171"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/PDF.sh",
+      "bytes": 2063,
+      "sha256": "88a524c7a7fded3c93eaa3a67dd7312471121ebad2619ac0b940f2cb94651c9f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/RegressionModel.sh",
+      "bytes": 1324,
+      "sha256": "e25af3b0dd1cfbda9921ce756a9fcecd82c855e8e31665546132f1f14582b59d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/RNNModel.sh",
+      "bytes": 1332,
+      "sha256": "f25cf66d56f56f0b6e45aeecc5970a67abae830480d8c59197033e1037827029"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/SparseTSF.sh",
+      "bytes": 1644,
+      "sha256": "465e8815e0859997a4277d5acd24c12a42707c6dcc89b89509cb971816a78ec7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/TCNModel.sh",
+      "bytes": 1400,
+      "sha256": "501e9d64063600fb8a86d2dbb1c86bcbb3d4606ce5a7bfb0bcfca780f2f23f07"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/TimeKAN.sh",
+      "bytes": 1944,
+      "sha256": "b1a4486d402f538e82bce944a76b5e921a4981eb1ffc47a67a6326d6e1e2f69e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/TimeMixer.sh",
+      "bytes": 2160,
+      "sha256": "a128b487dc6a29bfc024ad24c62b1f3c741f1c39db751a8298249cc4ba525270"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/TimesNet.sh",
+      "bytes": 1636,
+      "sha256": "299d1642b6ba801ef073904f43d15a643744c5b075f4675654a33ba84870731e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/Triformer.sh",
+      "bytes": 1538,
+      "sha256": "7c1dfeb0a8672c087f40a7886bf9707668c2081a7cc91b8714471030904d3824"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/VAR_model.sh",
+      "bytes": 1092,
+      "sha256": "5f02786fe40b903d5125595b9c4af4ce3191d389859703ec52ea33a04b90a599"
+    },
+    {
+      "path": "scripts/multivariate_forecast/NYSE_script/xPatch.sh",
+      "bytes": 1923,
+      "sha256": "fc3c9ac9850128b396397e424820da66013b287cec1a744e4b864e8b45a6aa99"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/Amplifier.sh",
+      "bytes": 1542,
+      "sha256": "89ab615df710f8a74d530f4efb7dd53d2d92d4ac2e2cbfcf5f78447101113cdc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/Crossformer.sh",
+      "bytes": 2030,
+      "sha256": "7238b12f53d93cb933dd0f926f0a13915e0af0ae691306d720563d6276cd6b28"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/DLinear.sh",
+      "bytes": 1701,
+      "sha256": "0595ed204bea054c2064e3363ce0c5a0c08216110821c740534b1e6b4afa381b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/DUET.sh",
+      "bytes": 2442,
+      "sha256": "265422a42fd5c05013c2138591605221b3aa01a84df1d60ede5b0095ef2950fa"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/FEDformer.sh",
+      "bytes": 1712,
+      "sha256": "3bdac0433b10c0e913885ce4de899a9eb6d6cbc38ed4d4fdf5633ee4617e68ad"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/FiLM.sh",
+      "bytes": 1929,
+      "sha256": "9605c0d52b79cfee2185e3c815e136c23f8cba5a8e6b1135ef5b4ecada25af8a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/FITS.sh",
+      "bytes": 1554,
+      "sha256": "e9b1efc71279222762199eb44bc6ae9540d1fc082688f0941d991e8f2cd48eed"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/HDMixer.sh",
+      "bytes": 1492,
+      "sha256": "facb991002c5a1e763820c90a0b2372d51f9fc42821cb643419290d521cd3831"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/Informer.sh",
+      "bytes": 1574,
+      "sha256": "72b2426e5c9c4dd67d37b9e75812c325f9fc333c9a87f888e4a6dddde143df94"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/iTransformer.sh",
+      "bytes": 1798,
+      "sha256": "59a874d2ea3c0820588b8ba2a9054213c2dbe4ab3b9cd312993f643555257f2c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/MICN.sh",
+      "bytes": 1743,
+      "sha256": "51ab387c68d21ae9afe400861564f8bf56fd53dcf6603ea7c60bca188056ce75"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/NLinear.sh",
+      "bytes": 1701,
+      "sha256": "12925f813da8fd56b1a2050d1a53666b249573cf6b3337a520037cf9d3267267"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/Nonstationary_Transformer.sh",
+      "bytes": 1945,
+      "sha256": "b7621955c193f95ef209771a6be869c1ccc80ca8a6bd12c134c5e521556556a9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/PatchMLP.sh",
+      "bytes": 1608,
+      "sha256": "06ef2e43141e33635b98a72ab43f22d8106aa82365a174bac684c38783e23dc3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/PatchTST.sh",
+      "bytes": 1675,
+      "sha256": "3fed9c6ab8a62c661b0b4aa12236270682b98b81aa4ff79f89812b18f01b92b0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/Pathformer.sh",
+      "bytes": 2298,
+      "sha256": "efb905d035ec92a77f377e87030542a1349093189762bd1b1cc17aa489779c80"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/PDF.sh",
+      "bytes": 2198,
+      "sha256": "95be1f8dbc507d57e7e59b65f86c434eaab83c5de6ddf7fa2e05760839eac333"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/RegressionModel.sh",
+      "bytes": 1359,
+      "sha256": "c8d3258244b9b4562b794459aeae27b22a602e4e9d18218ecf4f4f7cae64bb7d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/RNNModel.sh",
+      "bytes": 1367,
+      "sha256": "5e9ecd73b2738608d66c6f741132eaee41a5e9a14f2b32aa634e0bf019231614"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/SparseTSF.sh",
+      "bytes": 1687,
+      "sha256": "6b978b02a526253c8315fbcab1b3e790f31d21fc09e4e49aceaf9586ee03c592"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/TCNModel.sh",
+      "bytes": 1436,
+      "sha256": "99b3810d8d4cabf717b7d181d7019acc2c361c095b5b67e1f3472e1c7059be6b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/TimeKAN.sh",
+      "bytes": 1986,
+      "sha256": "a5673556014be7165bbc62dd74a3f903b7153fc47f8b7b87c74a67675196d17b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/TimeMixer.sh",
+      "bytes": 2202,
+      "sha256": "125f277e8f6bd450401474b06a0c062205675ca10ec942c4c1370d2d9228dfbc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/TimesNet.sh",
+      "bytes": 1753,
+      "sha256": "a7a38ba7d965d24b08c4bc6dde371115adb9fb64b6e944acf69969f94e07975b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/Triformer.sh",
+      "bytes": 1574,
+      "sha256": "73d2e13b8b296c2f7cdea233738351e7edfe6614dbe0980891f449de426c7de5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/VAR_model.sh",
+      "bytes": 1127,
+      "sha256": "50e853dc85c7375e710fe63dfe93f6b8e1ca350b237eca5678892d9e6872fff8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS-BAY_script/xPatch.sh",
+      "bytes": 1627,
+      "sha256": "329d263c2b8f1de4af12b4a70f1dd85f9be684940451bc521097f2ec9f60731c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/Amplifier.sh",
+      "bytes": 1527,
+      "sha256": "6235da2fc7846505affaea32b0618eea6149fd9233af844e07be06d9d248578c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/Crossformer.sh",
+      "bytes": 2016,
+      "sha256": "44797ccb673a077f5b3b23bf2a001bb0ff3ae1480734a7a3dd0392c21ad62366"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/DLinear.sh",
+      "bytes": 1684,
+      "sha256": "0338fe30a730278ec683a668d4cb45c96a7de20b2f31094716fc5db505db5af2"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/DUET.sh",
+      "bytes": 2437,
+      "sha256": "24ac6197f64e7d8a1e2b49d1d1a635ec4335ff08a6243aab68d14a665a0aa6fe"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/FEDformer.sh",
+      "bytes": 1631,
+      "sha256": "2fd4e9882e06f0885b52e8122e8e6f7ba7117067bb7d8b5ea07c592a273029bd"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/FiLM.sh",
+      "bytes": 1930,
+      "sha256": "bd51b653c54eb963b16b163fd05142981ee364851bcf5e02829ac5312bf3c6b7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/FITS.sh",
+      "bytes": 1533,
+      "sha256": "16cfd74ccc71b1f53a725c1a863f8f6947386c95fdd6ef9d3878b24d88529881"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/HDMixer.sh",
+      "bytes": 1973,
+      "sha256": "ead478db94f5d38a23a2d4bcea3acd55376275ecbba408c1392e824254bd857d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/Informer.sh",
+      "bytes": 1558,
+      "sha256": "94aa64d7c907ea56cd0b08bba6c3ca74df0de3ec6975e04080fe0818e578e41d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/iTransformer.sh",
+      "bytes": 1782,
+      "sha256": "598ef5f7f9cbc73776e421d005a2c055cece3837bb867f37afd0d93cf22c0929"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/MICN.sh",
+      "bytes": 1526,
+      "sha256": "db47bb9cbd5209cc5375d7c30edef073901ecb72decf6c0b9d55020e30a6edf6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/NLinear.sh",
+      "bytes": 1682,
+      "sha256": "8ae12089cd0d89934b0ab56eabd91dd743065d74412340c5c2af447ee9bfebdf"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/Nonstationary_Transformer.sh",
+      "bytes": 2022,
+      "sha256": "1208035f34353d03f5c3bffa924c9696ecf2a518b08945effc6d2b6d6ca06694"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/PatchMLP.sh",
+      "bytes": 1590,
+      "sha256": "14f0a015d8173fd9064f20dbd942874888bb12d2e42eaf43616d7c21ae9ee611"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/PatchTST.sh",
+      "bytes": 1831,
+      "sha256": "1b7ff0829296ed190741b413aa5f9eaedc11ba32bd363ddbbcac229529d9ce08"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/Pathformer.sh",
+      "bytes": 2282,
+      "sha256": "21dce7892de21d3fd9c2b66242dd84a14d4b28e51f98af009a97b143faf68d18"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/PDF.sh",
+      "bytes": 2182,
+      "sha256": "54ce3985b6a11e40c3744fa21a6cffa25a5efdc123b2a60d53507741aae51f3e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/RegressionModel.sh",
+      "bytes": 1348,
+      "sha256": "13a5000a4cbcb4c13d18302b66ccd25ca69843df559a2688e48e743dbc98ec1f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/RNNModel.sh",
+      "bytes": 1351,
+      "sha256": "cbbc149b2c65e9566aca1e3d635f7fa92cd0a1f612a4982fdf68c4a09ac33432"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/SparseTSF.sh",
+      "bytes": 1670,
+      "sha256": "f4f9960252bbb90dd375ef8fe200d8f90121366e64539c8b6cfd0d9ac0ab9fe9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/TCNModel.sh",
+      "bytes": 1419,
+      "sha256": "f27397581a5d1dafef28c263cacfb98976ae4fc0847d6c54b3de0b49ce8c8269"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/TimeKAN.sh",
+      "bytes": 1970,
+      "sha256": "482ccfe904a58a163adfe5ffb582c4183ce770ac23e212f7eb3e58b2597f33d2"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/TimeMixer.sh",
+      "bytes": 2186,
+      "sha256": "e08c838636cc5b3d18d2cfe978d86448f6d25ddf3ba511bc63258feff3ee4c77"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/TimesNet.sh",
+      "bytes": 1683,
+      "sha256": "973c63fbf33b7c5c551eddedde7e516da2b98d8d7c1711f66a541c4bdc14d054"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/Triformer.sh",
+      "bytes": 1558,
+      "sha256": "f0e8c454463a917d2f04f2d7525b4a257071c5452a74a77102fc93983a3442c3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/VAR_model.sh",
+      "bytes": 1111,
+      "sha256": "3f24a1e5b25541040f6e997fbecc832b498f4d135d368723ab14988928c4079a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS04_script/xPatch.sh",
+      "bytes": 1612,
+      "sha256": "d92db133a6adfc6456155db3b4fe8778a9ce332bd6d05a02673483f93a64f5bb"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/Amplifier.sh",
+      "bytes": 1528,
+      "sha256": "dff2c0ca55c9230dc19b6b69c90b03da784faba465507fd31d7fa0268b1c536c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/Crossformer.sh",
+      "bytes": 2016,
+      "sha256": "08066d592a8d5b0fc5c586ea0a5a1ffa2e49a9c43afa83ad5bbc526fe9fdb0fc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/DLinear.sh",
+      "bytes": 1683,
+      "sha256": "65441b5d3e85a68b40f21c372b9b1ee94224f6cc838f94a3b89cb9f377bfae70"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/DUET.sh",
+      "bytes": 2436,
+      "sha256": "899dc392e672369a3ab54497727dd7013b055d6e1df33bdcae358471b91e19fa"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/FEDformer.sh",
+      "bytes": 1696,
+      "sha256": "6f5f9e54043698cc1db5a3b14090747807d685aba42d853c205afa0c7c2d9397"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/FiLM.sh",
+      "bytes": 1930,
+      "sha256": "e0a48c5fcd53c709bd182cada45baa723e1a7131390850d28d8f440fbacf2cad"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/FITS.sh",
+      "bytes": 1538,
+      "sha256": "5ae7f1691d681993f16c8607ef37dcfef40fedb9fada2489b32a66f06439d7fa"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/HDMixer.sh",
+      "bytes": 2037,
+      "sha256": "a0e8513164dd6b11ef137144ef0b4f1675555f3d6c7ead77f5a06f0c4463205d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/Informer.sh",
+      "bytes": 1558,
+      "sha256": "c7d61cd2d7349a9ce87b7fe99954a7a124af49637121f9704a2fac0eb09ea8ba"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/iTransformer.sh",
+      "bytes": 1782,
+      "sha256": "900c1e7ffe9bf3019881b56ff8d742721f5ed9d98a7eb27daed28c4abe017c64"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/MICN.sh",
+      "bytes": 1727,
+      "sha256": "44b5501cf57a9e96b9a93dfb637081e62e7c4a63f5017bb3ade212214f9561b8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/NLinear.sh",
+      "bytes": 1682,
+      "sha256": "c98f5e89a545791c9bc6ceafaedfa63104c8ab1fddc843c78f6a33abc30be831"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/Nonstationary_Transformer.sh",
+      "bytes": 2022,
+      "sha256": "1c2f988d2858851b0d2c446d31bc7d9824725146895125b62d22fcf371898e20"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/PatchMLP.sh",
+      "bytes": 1932,
+      "sha256": "a0d3fbd7896352f0b0cb6f43f7f1732d914593a8faeee1a05e734f325ce2c1b6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/PatchTST.sh",
+      "bytes": 1833,
+      "sha256": "d8536f7d3122a8a6c1bcb53c63d1f308fc5fa37f4dd4e3316389048680ce232b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/Pathformer.sh",
+      "bytes": 2286,
+      "sha256": "d5b072e19867f494d06489597a499c9d04275c9c8fc0dc93ad9cf5d927fd7e6c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/PDF.sh",
+      "bytes": 2182,
+      "sha256": "fbbdfaf20f11e67fda7af506a4583754da21fc4c87bc53c015982f54181fa54f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/RegressionModel.sh",
+      "bytes": 1349,
+      "sha256": "6cd0cec9602d5739a38da20625b4600193fa459294725ce10b9fae1b359f4fff"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/RNNModel.sh",
+      "bytes": 1351,
+      "sha256": "af5c14452fc62b03de422c9034a0148a033c35f0a65c3accb207c292b1261059"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/SparseTSF.sh",
+      "bytes": 1671,
+      "sha256": "5e8aeb6f9571d0ab4f3d32c7fc28ce03cc87c3be2ea01dbd33c93204bdfd4eb3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/TCNModel.sh",
+      "bytes": 1419,
+      "sha256": "be143656762ba3ae49c64fe845dd6b1e5fe01174a49aaeed41f483f2b1bae545"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/TimeKAN.sh",
+      "bytes": 1970,
+      "sha256": "c0faff851bc70dba2f071154250bcec70e302d613fd32a05ef668c5e987d2fac"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/TimeMixer.sh",
+      "bytes": 2224,
+      "sha256": "7689599aaaa2d79227eceac6adaec8a484ed5b53f2a3b17801e249cebb244d41"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/TimesNet.sh",
+      "bytes": 1684,
+      "sha256": "cab6f3d1ca969a91fbb1c3e0079ea9049687c8ab9b3fe23b8c01a5f692450c46"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/Triformer.sh",
+      "bytes": 1558,
+      "sha256": "3ff75c0046e1ef41d003b814116b84230e9732995eb97740f6ede1b3c7d69df3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/VAR_model.sh",
+      "bytes": 1111,
+      "sha256": "d3e12571d49a6f255a0a26ddf5271df714ced2ef9a6f713aaeb82ed6e4342e46"
+    },
+    {
+      "path": "scripts/multivariate_forecast/PEMS08_script/xPatch.sh",
+      "bytes": 1815,
+      "sha256": "d8521d537cef9a1ccc4c9636a8448964b5909783b09ef309280ab61ad7b47e7d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/Amplifier.sh",
+      "bytes": 1520,
+      "sha256": "df27f7e6cc20920100c3b4885d47afab8e85ccaab9ddc469623ff22d5225ec93"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/Crossformer.sh",
+      "bytes": 2006,
+      "sha256": "2aab1e262b6e3d92351ea06f4ea380956b168bbf74f74d7ce6c486266d2e25a1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/DLinear.sh",
+      "bytes": 1674,
+      "sha256": "1d173f84b2d39b9b5d2532a16e53d9ee8056df31dd984057ad5d88818d486335"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/DUET.sh",
+      "bytes": 2332,
+      "sha256": "aed54e4b8327c0ce17519bf5314627178bc9f01e4ca379cf90331e20badc9e3c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/FEDformer.sh",
+      "bytes": 1786,
+      "sha256": "ff4eec9bc83fc0ebed729fbb67e122ce250c463b0acc7a9f6e14adbc09ea6c5e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/FiLM.sh",
+      "bytes": 1978,
+      "sha256": "3bb44a314b0b6b07ca960f6552568b4dcb7da9ff96a4f9f14f64d88bce763d93"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/FITS.sh",
+      "bytes": 1526,
+      "sha256": "d1411803906e3068c91f976af9a473789a588add142454bc291281189af2223c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/HDMixer.sh",
+      "bytes": 1966,
+      "sha256": "dc857fcc3fb1f7967def0ccdae23624038531280bc5f019e7da9102303a30c18"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/Informer.sh",
+      "bytes": 1550,
+      "sha256": "95aa7b32010610a105bf55a2af480f2a22252a618715032218a3653ee716ad99"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/iTransformer.sh",
+      "bytes": 1674,
+      "sha256": "ebf9602499381dfa1ef92fefc1a4b0ff58bee173bcb0b1b512871f44bc26cf5d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/MICN.sh",
+      "bytes": 1786,
+      "sha256": "f96075a6fcecbc9096bceb39feb2379be03c29825b9507f17ec9d6790d9cc2cb"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/NLinear.sh",
+      "bytes": 1674,
+      "sha256": "d4503e8e6c12763c422f62dabbdc716e492761806002f192e15a1c40e95474d5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/Nonstationary_Transformer.sh",
+      "bytes": 2014,
+      "sha256": "203c03ab7a05cb0b1cbd6410956bdf5cc9466693d2dd639960b752687aa286a9"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/PatchMLP.sh",
+      "bytes": 1584,
+      "sha256": "cb73b6cc25f0e8fd50309bef5cbeafda7c0f241a6216755d9e374244a9f9ee23"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/PatchTST.sh",
+      "bytes": 1835,
+      "sha256": "92ac2e007c67ea1c380949fecf8d0c73607a7f9ec5f13847c8386a88f0664f72"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/Pathformer.sh",
+      "bytes": 2286,
+      "sha256": "df4fbbb7c2fac79374e186df9dbc2f4da50c9ae1dd17d54caa0bd9939f194c8d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/PDF.sh",
+      "bytes": 2220,
+      "sha256": "3954be96a609eba80c703aa4bce15a03f823f63bdf9b0636dc0f1759af7d69e7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/RegressionModel.sh",
+      "bytes": 1335,
+      "sha256": "311c8ed49995554a12a50c6d70e33e77e22e91d4fe640d0601205a9b96d0743d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/RNNModel.sh",
+      "bytes": 1343,
+      "sha256": "d79ee279988a5baa3397d70ebd1c99eeb65551b106eb61c1a38abebf842c37ca"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/SparseTSF.sh",
+      "bytes": 1663,
+      "sha256": "ed17f08115efd44a154ad916318fbefb65c4d5a9b988337a906828d1379c8204"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/SRSNet.sh",
+      "bytes": 1989,
+      "sha256": "a96f10b77bc0f2ecad63bd102e3681325ba2d13118946ba3f793519bf728cc38"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/TCNModel.sh",
+      "bytes": 1414,
+      "sha256": "7a68d65e25ac8ccb86c04a6ba77fe18ada89ab9452b3280a72cefb439790c308"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/TimeKAN.sh",
+      "bytes": 1965,
+      "sha256": "dc3c65c6ad5211bf5a42ae9fd7694e119b793e7963df585097726e1e9a146abd"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/TimeMixer.sh",
+      "bytes": 2199,
+      "sha256": "b6fcaa5802cc36e6bdf590702b4c893aac618d0888939e872cef4355cc1f2ced"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/TimesNet.sh",
+      "bytes": 1654,
+      "sha256": "7e72db8122aa3cd4c1e2427446041a306ecc56648402b77bd04b6d194c804bd3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/Triformer.sh",
+      "bytes": 1550,
+      "sha256": "f5bbdff269f9b95688cddbf1b8e4d227ac7edad11330e4bec56a6c75911ddc53"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/VAR_model.sh",
+      "bytes": 1103,
+      "sha256": "640372aaa7620fdabe0ef14e89982d5e03b6e16f08aa34a99801c651f3fe684c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Solar_script/xPatch.sh",
+      "bytes": 1608,
+      "sha256": "c0b104eb7b8cee837367d29cb72cea88eef82c40ed8c3f73c32248049c21cd5a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/Amplifier.sh",
+      "bytes": 1533,
+      "sha256": "31234bef95277d7e3e35097e1fef7f3ef568425fa52094229668c6a5e3063879"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/Crossformer.sh",
+      "bytes": 1983,
+      "sha256": "cf758e215943c8139af9d8d7c879b829a80907512f5bb2a76a4c90df1b540bc2"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/CrossLinear.sh",
+      "bytes": 1893,
+      "sha256": "8a759645eba6493f68b2d1d2330dba1400cc45588340dc9a54cb9fa9290d8733"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/DLinear.sh",
+      "bytes": 1690,
+      "sha256": "73772d75b35d9d101d4f7c6cf9fa8b2a9447fc8e3549fdf9e890bb783e4b9925"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/DUET.sh",
+      "bytes": 2431,
+      "sha256": "d83c4bad84995ac1fa3031897d33be7947530172c014d36c657d76cf9139ba2b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/FEDformer.sh",
+      "bytes": 1854,
+      "sha256": "2cefb125a72a93fd20b2fe535424fd59b6f296edc8703dd966f37f48228306ff"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/FiLM.sh",
+      "bytes": 1977,
+      "sha256": "f34e1c1b79cc694b5c3004ff9acef85f0d26eb934ba9ce3e574b43463ad112a4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/FITS.sh",
+      "bytes": 1546,
+      "sha256": "fcb876e3f0e1f8c5f8c5629bd78ce1bff6704bb72d5e03ebb12248497eb37bb7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/HDMixer.sh",
+      "bytes": 2046,
+      "sha256": "e65ccdba987df94b6a03b9340374d7012727b2ec04ea8cbfc967e75ea7e55f10"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/Informer.sh",
+      "bytes": 1587,
+      "sha256": "db5763e6ed067f24a7c674b919bf9030b9a72fd95f7aec515dfb6dda078142e0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/iTransformer.sh",
+      "bytes": 1787,
+      "sha256": "5677699ccd531981912b0e0c0c5c012884d0977d25bdef56562bb6d1b16dc3de"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/MICN.sh",
+      "bytes": 1819,
+      "sha256": "c5564b4bb1cb05673b120bea1a9a9d34ac4c254310264460d4587edac9450851"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/NLinear.sh",
+      "bytes": 1690,
+      "sha256": "96a5f2012684244b0a0215feec23d4cc638f4e1bdb928da7068d3d006fd289ba"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/Nonstationary_Transformer.sh",
+      "bytes": 2016,
+      "sha256": "61b06080480e6cc5b5514b9148d35f7ec685831c9f46f9aab7cd0b5aec9903b0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/PatchMLP.sh",
+      "bytes": 1598,
+      "sha256": "f212ac1f39140a54e1cb9dc3889fd2df7ed2b9b39cc59d1312db3cd180517534"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/PatchTST.sh",
+      "bytes": 1642,
+      "sha256": "8d69eda70de3f5b172bddac85929e48c7b7e2cf718183408f4596b776a150a68"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/Pathformer.sh",
+      "bytes": 2290,
+      "sha256": "d68ed4c8d4b252b4cfe3fd00ff05e74e3aad42f401a3953f2af29cf903732023"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/PDF.sh",
+      "bytes": 2196,
+      "sha256": "6f2f9a9504d6f7d86c361c345670c1421cfeb219f9061affd3c838c413df9cfa"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/RegressionModel.sh",
+      "bytes": 1351,
+      "sha256": "a63244dea409f22ad7c6df7c12295f1f70185bb3664ea3429eb6abb5fad0a0af"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/RNNModel.sh",
+      "bytes": 1359,
+      "sha256": "34d9ef1942c1d1301078a664269493d6503de5ad295af076092c20100c53b289"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/SparseTSF.sh",
+      "bytes": 1681,
+      "sha256": "77e34a4220a327d8815254bbbfe04b8e03002b2ab636218edb7af4a766012fa5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/SRSNet.sh",
+      "bytes": 2005,
+      "sha256": "94201d4ed6c774daac998d243f427a78d19e0124fe361d9dd07baa4e2a540316"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/TCNModel.sh",
+      "bytes": 1426,
+      "sha256": "7bccebd7b8fbb4bbe4bbd8e4fb98aa89a7eb0c12acba10975556fda98340a188"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/TimeKAN.sh",
+      "bytes": 1985,
+      "sha256": "1b17aef3409077bc4f2d35c7f8a0bb30ee93610b95d553ace6173e894aec3dfb"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/TimeMixer.sh",
+      "bytes": 2186,
+      "sha256": "31c8cd55e85b13c9e6b6a9b088fbdfd7150e3e4b3c14c4df10f78f820344bfad"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/TimesNet.sh",
+      "bytes": 1671,
+      "sha256": "b8f1f2517db68a270f44f33cb4bffbfccd2ab39389af0faf4abb5391dd87b202"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/Triformer.sh",
+      "bytes": 1634,
+      "sha256": "eb62a9fe5e63c7ce78bba82654bdb3b235464c3eb9b1eb6d0335a53c68994b33"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/VAR_model.sh",
+      "bytes": 1119,
+      "sha256": "95dedd977592892e7311deac2e1d3dc73e81105285afc9a3c035ea7a9b969512"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Traffic_script/xPatch.sh",
+      "bytes": 1623,
+      "sha256": "511796008fd8da7ec2900343f528bfa16f5ef122b61ee35ed878f59d2a4bdbc6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/Amplifier.sh",
+      "bytes": 1538,
+      "sha256": "fa8f99b25e2c2d3a5da5ff2816f271d6e1fe30698765e57c4b8e98bba3d22e7a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/Crossformer.sh",
+      "bytes": 1807,
+      "sha256": "c1e2815fdbf2e1ac2172f551ccd50faf7b1278cdca2352f3b3e84039594f73c3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/CrossLinear.sh",
+      "bytes": 1889,
+      "sha256": "c503c361f2024a00c376c7b4a609c044510ad1305b5c91d4c2ba1fedc1d1e30b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/DLinear.sh",
+      "bytes": 1718,
+      "sha256": "e23ba940382c49403e9aae51f539e9a9fba740b563389e18d2c1c32c87acd4cb"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/DUET.sh",
+      "bytes": 2217,
+      "sha256": "c9e991b96ba13fd1a19d3b16eb542820e9127ecd023f3f9e05aba7ddbaab6b31"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/FEDformer.sh",
+      "bytes": 1638,
+      "sha256": "f3d4b43962fbef53d0185ab6386ce3672b454ed58c7f256a787cdb2c720acc0d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/FiLM.sh",
+      "bytes": 1564,
+      "sha256": "4db098f7bf6f4c999432661ec63c592e606d0d8c623151f8fe7c2e3448d8965c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/FITS.sh",
+      "bytes": 1605,
+      "sha256": "d588bd20d6291f29983a9a76de08eeaac4239103d8e123c57f12512a88c28d82"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/HDMixer.sh",
+      "bytes": 1982,
+      "sha256": "7df8ce3f3547caf217b6f42c1cba8bda17772a10827500ef81e69afd0662fef7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/Informer.sh",
+      "bytes": 1574,
+      "sha256": "165cee71053d0f97fef28751dd0083b119b53feaf6b3673a13d8fb2a26a05c8d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/iTransformer.sh",
+      "bytes": 1758,
+      "sha256": "3b66d65fa55a0159c2d59f13bd10c99c08d7ffae088f63e0951979fc61876973"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/MICN.sh",
+      "bytes": 1531,
+      "sha256": "a0e8cb91a78a57ed9e668cc6aebc4ca34a0121355bb1a83c0b6662f1765f5165"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/NLinear.sh",
+      "bytes": 1690,
+      "sha256": "92789a715f177d6d6eb032a2669a8dbcee7088608d307ff6208d387cf1e9bfb1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/Nonstationary_Transformer.sh",
+      "bytes": 1969,
+      "sha256": "606144286d6022bbf57470bebb5e66bcbdf46c6f9b01dd6a28a2fa9a4927eed5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/PatchMLP.sh",
+      "bytes": 1602,
+      "sha256": "183d555abdb21c7d50e0c21ec77a9c65e3b80f83e1bb002c917dde5081f14225"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/PatchTST.sh",
+      "bytes": 1712,
+      "sha256": "317739c1123a93ec136e44ba2cf7f53e9c643ebfd2991349ffea31a1a445d275"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/Pathformer.sh",
+      "bytes": 1878,
+      "sha256": "c61492db896706aa6b019658f6633be81dc267e58e14922b9ab9855b0b9a07f7"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/PDF.sh",
+      "bytes": 2254,
+      "sha256": "76e8b04365f4a3270fd4f5a699160c50798b5ecd0c59ab7957607bbeaf23e99c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/RegressionModel.sh",
+      "bytes": 1351,
+      "sha256": "e989a7080e60bf18e6fe5cfb67714594a54240e16ef64f6b142a637660133944"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/RNNModel.sh",
+      "bytes": 1359,
+      "sha256": "9e120c66921d41032c21a9deafbcbdfb518d6f6520e3feb2ecf62f92dbd931af"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/SparseTSF.sh",
+      "bytes": 1678,
+      "sha256": "2cc148722f5c55ce0aa95306f40ea2d51059fd80281897c560e2c61b60538a47"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/SRSNet.sh",
+      "bytes": 1997,
+      "sha256": "7ca5efa285181c3cfcb9df6db00045b0217a3d19e0fb894e09953941bca7644d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/TCNModel.sh",
+      "bytes": 1427,
+      "sha256": "b98349257b54943fe5c8c55aa40b0de7e92a50f813988752b55fb4bac80b3f13"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/TimeKAN.sh",
+      "bytes": 1980,
+      "sha256": "9104c72f0b4b0edcd2cb821aaaffd4c50ff639727178c4dd7b43269398eb19be"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/TimeMixer.sh",
+      "bytes": 2240,
+      "sha256": "25f3032d35f97f5836ae0197cff4112a8b26307a0dca035cee979a5ab39eed29"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/TimesNet.sh",
+      "bytes": 1654,
+      "sha256": "55e028387d6f4bf1fb43ec68964c9c3a62877774a1c55b25b7c52eb9b44a9294"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/Triformer.sh",
+      "bytes": 1566,
+      "sha256": "a629fb405e5161e8d5122a819e2a8e4391b058c0ed2062d9a57ab6683695c44a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/VAR_model.sh",
+      "bytes": 1119,
+      "sha256": "1ebbd4f28ebb5b836794f7c836967163e082cab85b1be74000d9062b7b82351a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Weather_script/xPatch.sh",
+      "bytes": 1619,
+      "sha256": "008cca0c94b1cae652097dbfd336c377f5874d1de3d6383e87d0617a3c430f21"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/Amplifier.sh",
+      "bytes": 1533,
+      "sha256": "d47fd2904eb9c980f0e4927c4c4990da9689e6a809f89eaa730f14c1d80aa466"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/Crossformer.sh",
+      "bytes": 2091,
+      "sha256": "72ec40b27d755c83cd1fcf884540236177139b9acae4c631c1307bca0d817742"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/DLinear.sh",
+      "bytes": 1608,
+      "sha256": "6f22324563a318b62ae8eb84a5893ce43bf2057bf5d5c881b25372cc36b20957"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/DUET.sh",
+      "bytes": 2357,
+      "sha256": "8b22ad44da60b002d78f96b7791436a59097057d1a40a29491b355695b577b1d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/FEDformer.sh",
+      "bytes": 1760,
+      "sha256": "c5baf952e32888ec92bb6ad8f87f0f62cc4c505706ee077796c8602cb961ac9f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/FiLM.sh",
+      "bytes": 1912,
+      "sha256": "9be91bf0fc4086236eb2cd144da49602c5436c784ec5617fddf0207ace85ff03"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/FITS.sh",
+      "bytes": 1540,
+      "sha256": "37e6c5241910c1e2ebd0df9e970264c45de397d20c118f9dfebdef46700b99ce"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/HDMixer.sh",
+      "bytes": 2014,
+      "sha256": "daf35544b8d4e88e98c0267dc9856b8731bc7dc867f7ff3fcde790f0515e1823"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/Informer.sh",
+      "bytes": 1560,
+      "sha256": "0b147e8baea431f3d1f9282005fac211cbe303f26f8afd7734e05818b8a999e5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/iTransformer.sh",
+      "bytes": 1747,
+      "sha256": "49525ae1191b86b46e775012d31ff04a49cfb8fccab16fa6e37f9ea7c5ca6b5e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/MICN.sh",
+      "bytes": 1899,
+      "sha256": "2fe61cf05de1d867fc50e45784a5fa627f67c68091f8b0e0a2c351a8541ef695"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/NLinear.sh",
+      "bytes": 1600,
+      "sha256": "8e7fdcc28942708dd87b976a883d016b40aa16d999637b37b0874e75b6d725ba"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/Nonstationary_Transformer.sh",
+      "bytes": 2016,
+      "sha256": "5bc24e34109f27b0ea251bb64f0b24bf53ebaae2c5bebd29dab19fb66dbea290"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/PatchMLP.sh",
+      "bytes": 1600,
+      "sha256": "6667f26fde0868c354a3b3c65f5bfc6a7dc3b426964f88ba4cfe556b70a3a09c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/PatchTST.sh",
+      "bytes": 2076,
+      "sha256": "869036c04ac4cf23c1d3555565f240655332a3c224eae8f56bb6edf53de98301"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/Pathformer.sh",
+      "bytes": 2112,
+      "sha256": "bf60b04d0cf36937ec28878e501fa418528b7ab2df8cc39a3861720b0459b269"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/PDF.sh",
+      "bytes": 2097,
+      "sha256": "851f74e9d444676dc6bf57226dcf296a4de22298642fe8406066ed4a1c4d5f3f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/RegressionModel.sh",
+      "bytes": 1356,
+      "sha256": "1ae42ac508ec97885ea2c6f219597cdc28cbe558345a05462166641249678949"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/RNNModel.sh",
+      "bytes": 1364,
+      "sha256": "0469988fc9a33dc4aa3c4ebf63e3cbd09232610064246e75dfbae0a664f6b232"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/SparseTSF.sh",
+      "bytes": 1680,
+      "sha256": "93e25c4407752c329c345753502889971b2a25ed8927a41695c06ffb4f4bc4b1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/TCNModel.sh",
+      "bytes": 1432,
+      "sha256": "fdb2000d5ed148d94867ed8e0237ea20bb8b95bd8a5512f071475fa80254a2cd"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/TimeKAN.sh",
+      "bytes": 1976,
+      "sha256": "0b200a225faa94ecf2d141c129004dd04aea52cb86282cc8a657f6156e910e3b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/TimeMixer.sh",
+      "bytes": 2261,
+      "sha256": "78d08c17ca39c01185e48a973acc2314aa4329617c07dbe2926e1efc6d4a3255"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/TimesNet.sh",
+      "bytes": 1668,
+      "sha256": "e57bfdc462d554a9ed36e2bb835632124c553f0cdc3c9b1d9f0a93e2ca81f9d1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/Triformer.sh",
+      "bytes": 1585,
+      "sha256": "80a81c45f8a382d705d6fcb1182096d37020c4231c5ce4b952f2155959c38c64"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/VAR_model.sh",
+      "bytes": 1124,
+      "sha256": "365c3fa1ffd2f656ec44dd2c6833c80ce458678b28d1a1fc4043e368b7972bd4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wike2000_script/xPatch.sh",
+      "bytes": 1752,
+      "sha256": "dfb99e413fe2d1589c1d4121cddf999e7429f5afd5bb1d76b6111d76d02e945d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/Amplifier.sh",
+      "bytes": 1516,
+      "sha256": "74ccbc9ea1e2fe13b07ee5faa4dc3f7443f59a03b22abcca2204814a3a985295"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/Crossformer.sh",
+      "bytes": 1893,
+      "sha256": "fb8e8d5ea0ccf6f58e5c919dc751095262bea3e1c7e2f1f6c11b22e4e6ff538a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/DLinear.sh",
+      "bytes": 1657,
+      "sha256": "4e9b5531ae91ac7ac47e3d9f76bd73b1682324f19e7492af6c60ba441ac2dd5b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/DUET.sh",
+      "bytes": 2375,
+      "sha256": "5c13d7017f8a25091d3a89d9838720bee35b364fcf6960b147c17ebac85d01a6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/FEDformer.sh",
+      "bytes": 1746,
+      "sha256": "4a23ed676311ec017bd9b0fff9e84d8a9004915c9d345f8287ba2965dce5d19a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/FiLM.sh",
+      "bytes": 1889,
+      "sha256": "cb13bb08d691d939d2ee964e71920f15709c9d7e92549d6a4d52cf6d4b38a852"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/FITS.sh",
+      "bytes": 1574,
+      "sha256": "f8fab81110f7a18fe4a20dbf298c0b8da8b38aa58515cdd936392b8995828661"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/HDMixer.sh",
+      "bytes": 1958,
+      "sha256": "ccee7419fd9357354ba6518fbcbbbf2d5e4a56556afe356e615eb007886ce430"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/Informer.sh",
+      "bytes": 1541,
+      "sha256": "a5c74e54d04adc377b5fd6cea0d45782eb8cb7af78f4d5f41f752b9929fad2e5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/iTransformer.sh",
+      "bytes": 1677,
+      "sha256": "fd8878295d25b1736eecec3afb8cfc702f94ba7e481fa418f93b19c758757e5e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/MICN.sh",
+      "bytes": 1770,
+      "sha256": "3de02558f2eecfca465087f1ab310701bb55f64db79edd32d009e08e0c612a08"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/NLinear.sh",
+      "bytes": 1662,
+      "sha256": "9a9e3491dd5f3a509c9601d4722559d8a14e59ace05da133ed04685994a731e1"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/Nonstationary_Transformer.sh",
+      "bytes": 2002,
+      "sha256": "9359901acb81a49a5927202db9abe1f3811b51fa8fe5eded14ff1eb51084cade"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/PatchMLP.sh",
+      "bytes": 1576,
+      "sha256": "374eb2e6bb54baa41f9b81ed1aab85b727275cd15b3c1dcc346e35889e1d4d63"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/PatchTST.sh",
+      "bytes": 1642,
+      "sha256": "38cb3b9b88d67722de104eac3ae90797288f17b90d9d4ed9d14e5ccf58750c99"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/Pathformer.sh",
+      "bytes": 1954,
+      "sha256": "4694d88d723bb497d0c6e176b901646038f8215d7faa2c2aaea892a37c64f9af"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/PDF.sh",
+      "bytes": 2200,
+      "sha256": "4fac3c270b79fe80d6ecf1a892188d79797bf7d9c67a35648abda3a2b781c899"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/RegressionModel.sh",
+      "bytes": 1327,
+      "sha256": "33eaeba7bc10648e232baaa01fdfa156eed3103d4366cd8ee845fe6d3f18b437"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/RNNModel.sh",
+      "bytes": 1335,
+      "sha256": "fe753c8f232834bd5233d4aa1ac5e2f2eac1706ae63be98c40f493dfe5bc7765"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/SparseTSF.sh",
+      "bytes": 1656,
+      "sha256": "458c60a122f8eae84a03a08bf619cf270b16bd33537c0e4cded6cd0d285b6998"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/TCNModel.sh",
+      "bytes": 1406,
+      "sha256": "1ddd72dd54401e0be8f64953f8933bb8ad63e1428e9603d21ea3ec744dd67e1f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/TimeKAN.sh",
+      "bytes": 1956,
+      "sha256": "382494648c5f787d031062617525ca05cb89f0e044b5650ba59f733be2edccac"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/TimeMixer.sh",
+      "bytes": 2190,
+      "sha256": "10e83ab54a4d861487f419982a28662a030c64ef0656f7f7e561e498b58eb098"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/TimesNet.sh",
+      "bytes": 1629,
+      "sha256": "6b482ba7cf1c6d391cab1b9fb84ca089296408f2a93daa7d3d9413ffdf3351e6"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/Triformer.sh",
+      "bytes": 1543,
+      "sha256": "867d80099093034ac10c3c7eae3a08219696babb4cd153e0855f80c9432c6719"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/VAR_model.sh",
+      "bytes": 1095,
+      "sha256": "71acb044f2bd34da60caf95c5eb85030fd539da7472aed5f313fdaacf3981457"
+    },
+    {
+      "path": "scripts/multivariate_forecast/Wind_script/xPatch.sh",
+      "bytes": 1596,
+      "sha256": "cbdca359c7bce00502f65964625f8f4fa43784639ad36da1b01166330d83bf4a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/Amplifier.sh",
+      "bytes": 1530,
+      "sha256": "924050b071f5893009f7783185800a72cca04e8e3b1a32c4966567c11f78dbb0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/Crossformer.sh",
+      "bytes": 1798,
+      "sha256": "9fc9012dcd8b226b109f4cd10e9ddd7daf06d2bcb93e7f86c86570b4e7e2b20b"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/DLinear.sh",
+      "bytes": 1606,
+      "sha256": "db5fa697c9b619ac0b3cb507b389066c4d47d09421eae289a8675ff82e5ef890"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/DUET.sh",
+      "bytes": 2306,
+      "sha256": "4cad1e8ceb2ecdf2f10585d0f9df7e9f384d1df2f5ab812057464ac8df835339"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/FEDformer.sh",
+      "bytes": 1778,
+      "sha256": "5a4069ecd2ab5af2461927bd35abe0fa1190dbf35ab17f03dd3a479b0eee2201"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/FiLM.sh",
+      "bytes": 1907,
+      "sha256": "776ee620a59f1a57e243ec378c0877ff702bb07e2e96756c16cc26c68f4bf6fe"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/FITS.sh",
+      "bytes": 1589,
+      "sha256": "2a528d5dbf8220a35da397a98e70cd581c6b703f6cee14b9b4b6833b86b32d86"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/HDMixer.sh",
+      "bytes": 1971,
+      "sha256": "7cdfd30b396ee569fba3eef4e7f2257ef59234f4255cd99cfba019cea91e130c"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/Informer.sh",
+      "bytes": 1558,
+      "sha256": "d5c6a62e6719d50ae5e9c33640b616931967db290a6fc43dc64692f36974217e"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/iTransformer.sh",
+      "bytes": 1757,
+      "sha256": "d45d1ebfc4be71631d7d76e54132cbf7cf6a06801276ebfc459bcdef6c426ccc"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/MICN.sh",
+      "bytes": 1783,
+      "sha256": "6ea970912f292ae28fe98fd84862380d9deb28966c8c645fe8f50529474da90d"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/NLinear.sh",
+      "bytes": 1619,
+      "sha256": "e511a0851506cbc5ae6e8fbdbe804578396f12d6ea10da2b92480b63430380fe"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/Nonstationary_Transformer.sh",
+      "bytes": 2021,
+      "sha256": "4cfe94603a65f03d549a70a3de3d35f9939ee6d951490fa24edae8ddf0a36652"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/PatchMLP.sh",
+      "bytes": 1931,
+      "sha256": "a15d4d1da0278711a4b1a56d9face11b5deb70c921db9bd9508a298366735578"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/PatchTST.sh",
+      "bytes": 1626,
+      "sha256": "5be36884c6ed4252c8dacb48cf11a813f429bff4dbae2bf47d6cd6e87f8083ab"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/Pathformer.sh",
+      "bytes": 1974,
+      "sha256": "115c06c38ea65f9be5fc4f7e3388527fcd45d05d3d3cc6b2952c9a6567a3e279"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/PDF.sh",
+      "bytes": 2194,
+      "sha256": "c61472ee9a53fa6d852777798769a3e465d861e425d5338a3635dee7f80f212f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/RegressionModel.sh",
+      "bytes": 1350,
+      "sha256": "0052c413a2d8ca93b349cc6a036043292682f07914cb8b4f0ec40d17dfe2f3b4"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/RNNModel.sh",
+      "bytes": 1351,
+      "sha256": "7475d581255cd9e03a79dd466d70a7d0cbf64193c45c55d4e055fdefd49a52af"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/SparseTSF.sh",
+      "bytes": 1674,
+      "sha256": "448fe097f33abc92cd2028ff9c2b75f8757f94ac8bce69ea6a863d8fb21354b5"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/TCNModel.sh",
+      "bytes": 1422,
+      "sha256": "90e440b2c48e8300a81f14f2f9198bf8d7e43764c6bb817dda7680c0afe8e1d3"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/TimeKAN.sh",
+      "bytes": 1970,
+      "sha256": "db842f64147d328da83fdab251b552e61db6a91197dc0b66b3de703f6a19f0d0"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/TimeMixer.sh",
+      "bytes": 2228,
+      "sha256": "b8dc75d436b6434a28f2f577928ad534d932ccd216e76d880d20b21457c7410f"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/TimesNet.sh",
+      "bytes": 1656,
+      "sha256": "4ff814ec16f35e8d3f9fa8535854132dcc97e52717283cefb0810fde4e8dd9ae"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/Triformer.sh",
+      "bytes": 1559,
+      "sha256": "d12135a5da455555398975e941451b3c2eaeeab547a8b125ad8053b0fc8cb85a"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/VAR_model.sh",
+      "bytes": 277,
+      "sha256": "1b72ca7f2683c778e38d338b77e83a815164fcce3aa7466e0d72d993952466e8"
+    },
+    {
+      "path": "scripts/multivariate_forecast/ZafNoo_script/xPatch.sh",
+      "bytes": 1614,
+      "sha256": "59eca7092a7909ce4c220c4d71e8a30ca6bde07c7d4b8c76166477fdcdf78448"
+    },
+    {
+      "path": "scripts/run_benchmark.py",
+      "bytes": 10588,
+      "sha256": "1122d53b221070da7553d43fdc74ef92ec4c8ea9ca7eade755c31c852c620b56"
+    },
+    {
+      "path": "ts_benchmark/__init__.py",
+      "bytes": 24,
+      "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+    },
+    {
+      "path": "ts_benchmark/baselines/__init__.py",
+      "bytes": 450,
+      "sha256": "90281d85719c9c99925c5958474aa70933cfde24e6ba7e5f2ef65d5679a5eeef"
+    },
+    {
+      "path": "ts_benchmark/baselines/amplifier/__init__.py",
+      "bytes": 90,
+      "sha256": "70523b4baa62790acdba215befee07ce7bc3e41e229ace83490a52bafc6cfd01"
+    },
+    {
+      "path": "ts_benchmark/baselines/amplifier/amplifier.py",
+      "bytes": 2429,
+      "sha256": "ac8d11a72617d97344fd3bac314b79e123c78231ff8c922705fb92aab6e5208e"
+    },
+    {
+      "path": "ts_benchmark/baselines/amplifier/layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/amplifier/layers/RevIN.py",
+      "bytes": 2054,
+      "sha256": "2c464b5272c45a9c9dbfcc2dd3454300588aed7d813adec526e79b1fe7945dde"
+    },
+    {
+      "path": "ts_benchmark/baselines/amplifier/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/amplifier/models/amplifier_model.py",
+      "bytes": 4707,
+      "sha256": "f51b60d2aec8f106fcde92642d938a9fd49bb84c67e0155227d63d1b32401532"
+    },
+    {
+      "path": "ts_benchmark/baselines/cmos/__init__.py",
+      "bytes": 70,
+      "sha256": "95ca83a40604581635c3c742286d156ef7298bf2fc69204664339dafb5671dda"
+    },
+    {
+      "path": "ts_benchmark/baselines/cmos/cmos.py",
+      "bytes": 1518,
+      "sha256": "00964a2e10bcff9bd9eb82ca467948fd80451488f9a7f5aa7861c77e7e96f582"
+    },
+    {
+      "path": "ts_benchmark/baselines/cmos/model/cmos_model.py",
+      "bytes": 2935,
+      "sha256": "671fb3afd23e5d4934bb40f5451e7eb6d9f767d46b205e3a7a24ac1933f565f6"
+    },
+    {
+      "path": "ts_benchmark/baselines/crosslinear/__init__.py",
+      "bytes": 98,
+      "sha256": "25d36cc8418d2a1ff7be2b778f488141b97a0debd6185d2d8727aeeb346647cf"
+    },
+    {
+      "path": "ts_benchmark/baselines/crosslinear/crosslinear.py",
+      "bytes": 1519,
+      "sha256": "f45c15baf0fe7a70434da4e7de2340098d59a0f05fed347d7b5f0c755712c8e5"
+    },
+    {
+      "path": "ts_benchmark/baselines/crosslinear/model/crosslinear_model.py",
+      "bytes": 3680,
+      "sha256": "3e1c01e3f544c13e648d9e9920f6f088f646fefa5d904af4f338b32ef917ff0b"
+    },
+    {
+      "path": "ts_benchmark/baselines/darts/__init__.py",
+      "bytes": 3307,
+      "sha256": "7efcd56b8238552029f74d8c27b5878e01a874c5d6e5c6111f91f343f59602b8"
+    },
+    {
+      "path": "ts_benchmark/baselines/darts/darts_models.py",
+      "bytes": 16299,
+      "sha256": "8ad3b9521a41bdf5da96e7885ff38664bfd82c21737e3e4afd32bdd5d0a4b6b4"
+    },
+    {
+      "path": "ts_benchmark/baselines/deep_forecasting_model_base.py",
+      "bytes": 29080,
+      "sha256": "045b82957e9b6ccada3d2c00e7e2660e743f9afcb88e51c55b5b9600e2742e1d"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/__init__.py",
+      "bytes": 94,
+      "sha256": "9f6b9e806fc62cb68820f8c50e0a6de264ac3bcdfd3f1639fc292948510e5181"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/dtaf.py",
+      "bytes": 3533,
+      "sha256": "09095251051f6f85d66d78853d363a4617049d240a3a72eead43dca2c5ab6ba7"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/layer/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/layer/Autoformer_EncDec.py",
+      "bytes": 7069,
+      "sha256": "9d3e7fb449c0025df297de3371bf88dd7551cf4b3d9a156a5a8f1abb85df025a"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/layer/Embed.py",
+      "bytes": 7086,
+      "sha256": "2aeb70c372c54611d9f1dbb1fc4132fb5b6cd2ab9a66087cdb86ae5e3101ce12"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/layer/kan.py",
+      "bytes": 10265,
+      "sha256": "9824ae4abe6107c16039edff2a91ca24df3e129c81a3f87aa4251116ecce8117"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/layer/Linear_extractor.py",
+      "bytes": 3229,
+      "sha256": "f02614d7b071b41fc07f93b67905a300dba9a2415539a0bdbc98881bf9fdf7e0"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/model/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/model/DTAF_model.py",
+      "bytes": 6610,
+      "sha256": "6d433e9fd5f62da4157b747114b0c9a90ef4cb61f676890a11606a885ba083d5"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/utils/timefeatures.py",
+      "bytes": 4369,
+      "sha256": "700dd1de06943d3225ffd3c10352fc49b8ecd1a029c931fb8cf2bab45a6067f3"
+    },
+    {
+      "path": "ts_benchmark/baselines/dtaf/utils/tools.py",
+      "bytes": 3356,
+      "sha256": "3f0b89a47e4a4d1277aed278b529e41fb50d6354215525b589f37b778a531ab2"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/__init__.py",
+      "bytes": 70,
+      "sha256": "c43ec25f878da9ac296a9a14be464328c202f60df1e0c8366eba6676c1ab1959"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/duet.py",
+      "bytes": 1789,
+      "sha256": "fc26a8d6d4b53d342219b33face13c551115aada57611fdbbfac7b582fc9b46b"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/layers/Autoformer_EncDec.py",
+      "bytes": 7065,
+      "sha256": "f3cda7c36b43e4a959f9f6c6a69487aaa7338e6d4dd8ce7045484ab67adc84a6"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/layers/distributional_router_encoder.py",
+      "bytes": 604,
+      "sha256": "4c07daaf45ece7df1e007c224513df7d6a5eba455b59dd49a1a5caa0c5bcd76c"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/layers/Embed.py",
+      "bytes": 7087,
+      "sha256": "7e49caeb63ceabcbd7ca6b8122cf59553bb5f18e54f771b846db9ac5a44274a3"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/layers/linear_extractor_cluster.py",
+      "bytes": 12493,
+      "sha256": "46ec8d4986e5579ce93066a205f4986ec2bfbc90a7fc221cd6a29ef0726754e1"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/layers/linear_pattern_extractor.py",
+      "bytes": 3204,
+      "sha256": "558becad06d912ebe8012f71b348b58e677c0acfcd0856ff48fdb42025fa3f0e"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/layers/RevIN.py",
+      "bytes": 2145,
+      "sha256": "965a2dab1a9d8f36009073800030276022633d0b89c2aa201c18444d24b8ec49"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/layers/SelfAttention_Family.py",
+      "bytes": 12348,
+      "sha256": "cb1266e7aadee3da2040966029f08e5fe30d391d09f06600480e11e3938172db"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/layers/Transformer_EncDec.py",
+      "bytes": 4930,
+      "sha256": "cb24a9a94eadff626d826463b28e3a89aa37aba1b724a3f460526c263118b336"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/models/duet_model.py",
+      "bytes": 2770,
+      "sha256": "840690b13fecdd08fdc4a602f3d700ede940731a29ad0fe1de7830b7bb9b22b7"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/utils/losses.py",
+      "bytes": 3598,
+      "sha256": "6e455268b25c90d6b1b9f763d991c7e67775e306caa26f7ef3eb1a9ae5d74f62"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/utils/masked_attention.py",
+      "bytes": 7143,
+      "sha256": "edc17a01d813f6847d847b21ac53c9cb090af99e0b4d35c530d588f182bdb57c"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/utils/masking.py",
+      "bytes": 840,
+      "sha256": "c734bc424298367bc3fcf187b4a73476317ffc06411e9ae103d0a77a91d1b386"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/utils/timefeatures.py",
+      "bytes": 4369,
+      "sha256": "700dd1de06943d3225ffd3c10352fc49b8ecd1a029c931fb8cf2bab45a6067f3"
+    },
+    {
+      "path": "ts_benchmark/baselines/duet/utils/tools.py",
+      "bytes": 809,
+      "sha256": "6aefce4f1b80053cb4a4b72520800ede25f585efe93f4aef0f90bf2bc69fe285"
+    },
+    {
+      "path": "ts_benchmark/baselines/fits/__init__.py",
+      "bytes": 102,
+      "sha256": "bb6cab0598fc945352226b64dba86939f35e007fd285a4c1a34e027b23b494ff"
+    },
+    {
+      "path": "ts_benchmark/baselines/fits/fits.py",
+      "bytes": 1497,
+      "sha256": "92a1ee689100ced06a3cf9cc19a8b57a997863538501b7bef8695461bf9913a3"
+    },
+    {
+      "path": "ts_benchmark/baselines/fits/fits_model.py",
+      "bytes": 3097,
+      "sha256": "300299770ad2eba76aa00fa63bd6a9cb74ea025bcc29a88fc710cab4958d6478"
+    },
+    {
+      "path": "ts_benchmark/baselines/hdmixer/__init__.py",
+      "bytes": 82,
+      "sha256": "d6b8ae34e54473afcca8d9329bcc0b2937199bbed989f49a7a2bf3ce4c7a9d0c"
+    },
+    {
+      "path": "ts_benchmark/baselines/hdmixer/hdmixer.py",
+      "bytes": 2386,
+      "sha256": "3341d4a81eeae81f2cc1c31d95cf19c962278dbd99cc0bdc9889932a5cecae9f"
+    },
+    {
+      "path": "ts_benchmark/baselines/hdmixer/layers/box_coder1D.py",
+      "bytes": 4484,
+      "sha256": "0cda4df0f8bb85b5d633aa0e9499491e5ea018570ee9c9acce6d2b14370d1bc9"
+    },
+    {
+      "path": "ts_benchmark/baselines/hdmixer/layers/PatchTST_layers.py",
+      "bytes": 5017,
+      "sha256": "6147418e358dccd74be04ec25a75a68a3e0f831ac80c6c9ff1b487c97dbc3ce4"
+    },
+    {
+      "path": "ts_benchmark/baselines/hdmixer/layers/RevIN.py",
+      "bytes": 2054,
+      "sha256": "2c464b5272c45a9c9dbfcc2dd3454300588aed7d813adec526e79b1fe7945dde"
+    },
+    {
+      "path": "ts_benchmark/baselines/hdmixer/models/HDMixer.py",
+      "bytes": 18631,
+      "sha256": "91f4f864fda1687c3ac66806e7b42663ac49c2fbc0b3e12eae0bfdc2a6ad1213"
+    },
+    {
+      "path": "ts_benchmark/baselines/merlion/__init__.py",
+      "bytes": 1559,
+      "sha256": "46b6c119be103aa8bf78e62ec90ada752b585ba9bcab4e76c30efb72205a3487"
+    },
+    {
+      "path": "ts_benchmark/baselines/merlion/merlion_models.py",
+      "bytes": 7409,
+      "sha256": "929aa682084e2a406c755429abef4c933b4bad6f8a714987122f2ae86359e420"
+    },
+    {
+      "path": "ts_benchmark/baselines/moderntcn/__init__.py",
+      "bytes": 98,
+      "sha256": "dc7d69baa1c7051663c2b6f53f5e6f7e8a1a6ad3737167b63a263c3eb5f74b48"
+    },
+    {
+      "path": "ts_benchmark/baselines/moderntcn/layers/RevIN.py",
+      "bytes": 2011,
+      "sha256": "1e08d0b3679f4ef79ac7f98a7f719f8d7f8a04595022ed34f702c7d70c0c4d90"
+    },
+    {
+      "path": "ts_benchmark/baselines/moderntcn/models/ModernTCN.py",
+      "bytes": 18129,
+      "sha256": "0c4a754bf00a1ce14ef4a47175c47e62c17357069ba945c0bfbee81766dfb99f"
+    },
+    {
+      "path": "ts_benchmark/baselines/moderntcn/models/ModernTCN_Layer.py",
+      "bytes": 2729,
+      "sha256": "28e539f3c0eb8f9829d08c0299df92c13244eb6a72290c9c86d920423e194a9d"
+    },
+    {
+      "path": "ts_benchmark/baselines/moderntcn/moderntcn.py",
+      "bytes": 5313,
+      "sha256": "e85b677cfcf9d2f624d57c2c01827d9dc93a7c2abb2aa2864b129fbd0481f43b"
+    },
+    {
+      "path": "ts_benchmark/baselines/patchmlp/__init__.py",
+      "bytes": 86,
+      "sha256": "7722ed05ac21e9354a8591a762c37feedec8b14b7c536a98371bd607cb432c77"
+    },
+    {
+      "path": "ts_benchmark/baselines/patchmlp/layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/patchmlp/layers/Embed.py",
+      "bytes": 6756,
+      "sha256": "9ed34a9f29d99bf0e1ec9b7897664d160e335e469516b7cb0fcfaf53db359d9f"
+    },
+    {
+      "path": "ts_benchmark/baselines/patchmlp/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/patchmlp/models/patchmlp_model.py",
+      "bytes": 3867,
+      "sha256": "9e2ebba9cdd880fb7148f4e5244f30ca53b69bb55fb15844ff4fb5e2e43bfd6d"
+    },
+    {
+      "path": "ts_benchmark/baselines/patchmlp/patchmlp.py",
+      "bytes": 2461,
+      "sha256": "eb6650add8d45dcd331a4a42c694b64ebb8b2bddccb27e6a19b2f89c6770c80f"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/__init__.py",
+      "bytes": 126,
+      "sha256": "c20f792c95a58d5a3843da94854e608c3ea921962694d12a12e7d51b06342d10"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/layers/AMS.py",
+      "bytes": 6399,
+      "sha256": "15a42978e8eb485b4445b7e21c760fa5312fd7a4bba0509df0861ff7ec965efc"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/layers/Embedding.py",
+      "bytes": 8209,
+      "sha256": "d6aa6ba87b6f01a7cb658b6ada8cce6bc8cf8c5aa0de58404c25d865e74bed8a"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/layers/Layer.py",
+      "bytes": 17011,
+      "sha256": "636265ea5b3ac794f121e2dbce9891ad1bf5fee461d19f39db0492d855d4b11d"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/layers/RevIN.py",
+      "bytes": 2054,
+      "sha256": "2c464b5272c45a9c9dbfcc2dd3454300588aed7d813adec526e79b1fe7945dde"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/models/pathformer_model.py",
+      "bytes": 2908,
+      "sha256": "aeb4dc3b5bc67266062186a4086dec9b79d6214ae04b6715b816280bc4a9ad56"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/pathformer.py",
+      "bytes": 3107,
+      "sha256": "f7f518ee52a9a5084c5443a650d8e677ef69e6e5983aebe7a758a14439b81d5f"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/utils/decomposition.py",
+      "bytes": 1560,
+      "sha256": "d83e22607588e1d3d64ef8512d70c027bf52770794bd3ce342eda4d9e8385c2f"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/utils/masking.py",
+      "bytes": 840,
+      "sha256": "c734bc424298367bc3fcf187b4a73476317ffc06411e9ae103d0a77a91d1b386"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/utils/metrics.py",
+      "bytes": 967,
+      "sha256": "6ca89d6bebcd22ac933123a690f94db8a63bdd883361c938c73d3712bf499a16"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/utils/Other.py",
+      "bytes": 7702,
+      "sha256": "48fb786839fe31b4ca97fffc277583749d6788304d12c76aea3ae640577a519a"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/utils/timefeatures.py",
+      "bytes": 3743,
+      "sha256": "911bf0cc708f843e20f6478706766cbab83c0dd3cf9af551c50128ee7c0a403b"
+    },
+    {
+      "path": "ts_benchmark/baselines/pathformer/utils/tools.py",
+      "bytes": 1529,
+      "sha256": "a2bd8f38ec42b62cdb6c2717065c3d2f25ebc6a90ebd520187ffb504aa8e59e5"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/__init__.py",
+      "bytes": 156,
+      "sha256": "b2f5861cc63b88a27a4d9b667769a1ed2001bbd553cefc2b6f3d8f8bf14fdf0a"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/layers/__init__.py",
+      "bytes": 81,
+      "sha256": "8a9e908b2c75f32b5b4bc1c195bad1289d6c2a3f4f0797295f15b349faacc92d"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/layers/PDF_backbone.py",
+      "bytes": 23524,
+      "sha256": "43a90474eabebcdf1b392157374db20f5723a5e9183628b820dbd64e7c668955"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/layers/PDF_layers.py",
+      "bytes": 5017,
+      "sha256": "6147418e358dccd74be04ec25a75a68a3e0f831ac80c6c9ff1b487c97dbc3ce4"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/layers/RevIN.py",
+      "bytes": 2145,
+      "sha256": "965a2dab1a9d8f36009073800030276022633d0b89c2aa201c18444d24b8ec49"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/models/__init__.py",
+      "bytes": 81,
+      "sha256": "8a9e908b2c75f32b5b4bc1c195bad1289d6c2a3f4f0797295f15b349faacc92d"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/models/PDF.py",
+      "bytes": 3302,
+      "sha256": "af8444b5b8da87307cc72e61af44e20e4a957297d51ec13852ece026a5d72a64"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/PDF.py",
+      "bytes": 3121,
+      "sha256": "010aeac6b8a754061fb1ecb9777b8d62c7fc6dc9b211e8bd32e3d3ff8b2a81aa"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/utils/decomposition.py",
+      "bytes": 1560,
+      "sha256": "d83e22607588e1d3d64ef8512d70c027bf52770794bd3ce342eda4d9e8385c2f"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/utils/masking.py",
+      "bytes": 840,
+      "sha256": "c734bc424298367bc3fcf187b4a73476317ffc06411e9ae103d0a77a91d1b386"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/utils/metrics.py",
+      "bytes": 967,
+      "sha256": "6ca89d6bebcd22ac933123a690f94db8a63bdd883361c938c73d3712bf499a16"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/utils/Other.py",
+      "bytes": 7702,
+      "sha256": "48fb786839fe31b4ca97fffc277583749d6788304d12c76aea3ae640577a519a"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/utils/timefeatures.py",
+      "bytes": 3743,
+      "sha256": "911bf0cc708f843e20f6478706766cbab83c0dd3cf9af551c50128ee7c0a403b"
+    },
+    {
+      "path": "ts_benchmark/baselines/pdf/utils/tools.py",
+      "bytes": 1393,
+      "sha256": "c0340cb24dd2f9e9a4e52abc4e96dd839fdd82c37a0e54f9da5a6882e0a5d5ad"
+    },
+    {
+      "path": "ts_benchmark/baselines/self_impl/__init__.py",
+      "bytes": 96,
+      "sha256": "7658d0f7faafe786d22e8ce0352d45598bba3398d1a80cb9883bddd3aed8b4ee"
+    },
+    {
+      "path": "ts_benchmark/baselines/self_impl/VAR/VAR.py",
+      "bytes": 2341,
+      "sha256": "8523d69d83b701b83c56f7f10772a8b6ef560c46c84351c319d82ce71b4c5a61"
+    },
+    {
+      "path": "ts_benchmark/baselines/sparsetsf/__init__.py",
+      "bytes": 97,
+      "sha256": "d36318f7e2107aabefc8abe9daa9d5e330fbe42a2c5308f0800cc65e034cb079"
+    },
+    {
+      "path": "ts_benchmark/baselines/sparsetsf/layers/Embed.py",
+      "bytes": 6572,
+      "sha256": "3743a14dd505f9caafb512727b10bec2d4a84d84cacc6f8936f33a5071e2a0a2"
+    },
+    {
+      "path": "ts_benchmark/baselines/sparsetsf/models/sparsetsf_model.py",
+      "bytes": 2074,
+      "sha256": "05985ff6625f174a931ba52dea963234db2582a126f0de2c80df64be5f40227a"
+    },
+    {
+      "path": "ts_benchmark/baselines/sparsetsf/sparsetsf.py",
+      "bytes": 1276,
+      "sha256": "ae77b936809682c0a6590c9aad8edb68363b311fe95bc7b32d92af20eedc211e"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/__init__.py",
+      "bytes": 165,
+      "sha256": "82b7a853aa80eeb562652884248e4395d7b0dd78dd17dbb15c7e1284dd737dec"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/layers/RevIN.py",
+      "bytes": 2093,
+      "sha256": "0faa1c0dc53b8dc470572babc3540d8c98622370de773c29437702702332ae96"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/layers/SRS.py",
+      "bytes": 6042,
+      "sha256": "5a178b2f1964de5f74eef769926aabc0c3f3bbb02f7d09fb2a5021779fa85a80"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/models/__init__.py",
+      "bytes": 81,
+      "sha256": "176604069cb5a8a84c053f27fc63d564e82718edb18cfa28dae5ea74a9ee54e0"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/models/srsnet_model.py",
+      "bytes": 2631,
+      "sha256": "5736f4323b70e2ae4d79162fd2174a9d7b61aaa1a028502c777d6e4c25731275"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/srsnet.py",
+      "bytes": 1406,
+      "sha256": "c040e296c5c16f1a378caded0e28cb952950e02c72d57f0bdd68afda841ada99"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/utils/losses.py",
+      "bytes": 3459,
+      "sha256": "d7f924f9abdf9dbbf097b60329a25ad727b163111014954ebf5856370a1aa116"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/utils/masking.py",
+      "bytes": 832,
+      "sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/utils/timefeatures.py",
+      "bytes": 4369,
+      "sha256": "319b3da2ef15ccae95162b1b4f4a9a0b0da63fa0062a7f6006a06dd567258d85"
+    },
+    {
+      "path": "ts_benchmark/baselines/srsnet/utils/tools.py",
+      "bytes": 3590,
+      "sha256": "0af25b070a77d8cdd1c2d16a31333a359ecd7463de6f217158887358a2aeb914"
+    },
+    {
+      "path": "ts_benchmark/baselines/tag_csv/darts_tag.csv",
+      "bytes": 636,
+      "sha256": "2eee192b1e812f7d4e7a8deb96e4a2906d7fd875fc60e2668eca00a082abd1b8"
+    },
+    {
+      "path": "ts_benchmark/baselines/tag_csv/other_methods_tag.csv",
+      "bytes": 44,
+      "sha256": "a26dc7427baeb9006b267c9f9f6e76c7d8b8c99bcd8977349a1369b6dd703ba0"
+    },
+    {
+      "path": "ts_benchmark/baselines/tag_csv/tslib_tag.csv",
+      "bytes": 327,
+      "sha256": "6848e0cce1777c789a7410f1a41d8dd6358c4c4b194571bf0893d78584fa81d0"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/__init__.py",
+      "bytes": 2121,
+      "sha256": "62590bf755148c38dd3b05444278058477c464ab41160ed419a7818c2ae740eb"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/adapters_for_transformers.py",
+      "bytes": 3839,
+      "sha256": "516aee371c99bffb902fe0ea86e7ad51ac73720bc4de1809ab99ea4d84bedd26"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/AutoCorrelation.py",
+      "bytes": 6831,
+      "sha256": "0491f29e5a6cc70f25d3fd53e28e039868a2302395c16144db9e550a24144e96"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/Autoformer_EncDec.py",
+      "bytes": 7069,
+      "sha256": "9d3e7fb449c0025df297de3371bf88dd7551cf4b3d9a156a5a8f1abb85df025a"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/Conv_Blocks.py",
+      "bytes": 2655,
+      "sha256": "e7b13cb38557718338e041b535deafc6a4e870f23f3a599a895d2ae26c99e7de"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/Crossformer_EncDec.py",
+      "bytes": 4589,
+      "sha256": "c57cc68d8aa3b4910e8e511c6c4345630e2b3a9da2e45b98407ec87d4c54996c"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/Embed.py",
+      "bytes": 7087,
+      "sha256": "7e49caeb63ceabcbd7ca6b8122cf59553bb5f18e54f771b846db9ac5a44274a3"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/ETSformer_EncDec.py",
+      "bytes": 11571,
+      "sha256": "d8c189515226413e371db399aadb00aa379c2b5d93db5cb0fbcf68003b76f4e1"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/FourierCorrelation.py",
+      "bytes": 8236,
+      "sha256": "62e920667402eb0fe23d9c42c19214dc91b7fe58641e98fe2f757bfbc6bf7c87"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/MultiWaveletCorrelation.py",
+      "bytes": 24381,
+      "sha256": "d16680006abe1ddda2ed3186968ad6ec6eca84680b9c533b3d98567e721cd090"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/Pyraformer_EncDec.py",
+      "bytes": 7818,
+      "sha256": "1b7603e1ffbee7277ba2cbe30e045ed263a469d4639b7b58841e2f06e058f141"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/SelfAttention_Family.py",
+      "bytes": 12378,
+      "sha256": "aa7ecc50c907ff12265c420d9bac2db2c7002129125910de638d997d1bac04af"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/StandardNorm.py",
+      "bytes": 2261,
+      "sha256": "ab4ac8ab190f4c920c1416d5de268fafc2ad44a77f54eb7d618aabbc183b4a84"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/layers/Transformer_EncDec.py",
+      "bytes": 4930,
+      "sha256": "cb24a9a94eadff626d826463b28e3a89aa37aba1b724a3f460526c263118b336"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/Autoformer.py",
+      "bytes": 7446,
+      "sha256": "b2be3b094537beb7ef74cd2ddf546a716dcc006d98ebee606423464ea43397d8"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/Crossformer.py",
+      "bytes": 7342,
+      "sha256": "bdb699e8dbc70f072357367f2f105df6977779facaea3ba6bdb22711d82f7ad9"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/DLinear.py",
+      "bytes": 4726,
+      "sha256": "9b5cade2b638346c398991b49cbd4a0a7f84fe0b39cf2725ef33d959aa7958fa"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/ETSformer.py",
+      "bytes": 5041,
+      "sha256": "0689de5fb2984207241a2b51b8da9186865a06d6471366cf5c8b0cc93824e59f"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/FEDformer.py",
+      "bytes": 8218,
+      "sha256": "cd2ce6d7864bb681f42d3c4d96a6aeb7942bd5a00fbf76da361b9585ba06eb94"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/FiLM.py",
+      "bytes": 12212,
+      "sha256": "efa75f380bab17e707e928df78e0d9814ec8357cb15a4ec0f21de3413478247a"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/FreTS.py",
+      "bytes": 4780,
+      "sha256": "eecfbc156bc9a7df0d97b9f2794174bc7d17c6add4f41df94e145ba5e701d3e9"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/Informer.py",
+      "bytes": 7133,
+      "sha256": "e4d9ddff37c549de415cd06521d5c41fa69e51b2cb58b3be1bf387accb54fea1"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/iTransformer.py",
+      "bytes": 6146,
+      "sha256": "27f0e509152fdbb8e2b4d2236a82deab4e29052731ddd21bcf9c641518fa4ab6"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/Koopa.py",
+      "bytes": 13731,
+      "sha256": "b24e0eb202aa28ab7961310c2abf4cd9a8abdf2c4a491b588a9f7be8ff604778"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/LightTS.py",
+      "bytes": 5519,
+      "sha256": "cc756ac30d283c6839fbc4fdfae513be152caaf8eae51c1b04ed8bef0f277236"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/MICN.py",
+      "bytes": 10817,
+      "sha256": "4089b85169c6d651375a634650af3b175df43c749171c63b169fbcb7c76c9a01"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/Nonstationary_Transformer.py",
+      "bytes": 10893,
+      "sha256": "0ceba484602a40a0b6e8156d2d53eaa9e5a2145c4aa6c238e56bfc1204f89d9f"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/PatchTST.py",
+      "bytes": 9020,
+      "sha256": "c6b3247a8ac0584218c367629bc391d3bb5cc972aed29287f48f8734ed9612ca"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/Pyraformer.py",
+      "bytes": 4297,
+      "sha256": "050222339617ca355cc3f8f65933849d50a0f2a579a932643fbb95a51324227f"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/Reformer.py",
+      "bytes": 5302,
+      "sha256": "3cf00b4375b81d5bf07be0d2f4af956beb59c222fe377637ad05b54177ff140c"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/SegRNN.py",
+      "bytes": 4495,
+      "sha256": "9fe71e22611bf34c93169dc16a64e582fb0251cfd4f686865d9f465da8c468ab"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/TemporalFusionTransformer.py",
+      "bytes": 15416,
+      "sha256": "94d53e43b5545e443ffff4e77da0e7ffede8b814c9c4e6eadfae79c43d446281"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/TiDE.py",
+      "bytes": 9292,
+      "sha256": "e90c1b95094be2b4d38e89fd66af8f3deb49ba82740b98b25e3220179031939d"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/TimeMixer.py",
+      "bytes": 20519,
+      "sha256": "374f3f6443509ae07bd12cb89cd5b9204f9fceaea5d43b92d81516be9663edfa"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/TimesNet.py",
+      "bytes": 8656,
+      "sha256": "d13f132a4bb0782bdc78b3ab42a14adb31e5582121bc0c2719b0ef6dbe99e6e6"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/Transformer.py",
+      "bytes": 6381,
+      "sha256": "b23b111d857273cc2e5d0c01d598e751cc7c8914dcd0870f0430fc2aaf816b22"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/models/TSMixer.py",
+      "bytes": 1821,
+      "sha256": "88b859c09e56495c03dba84b366df8b43574ac0e2430c8609e650232b48e8288"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/patchs/Linear.py",
+      "bytes": 2854,
+      "sha256": "f860e53ab52069d788b742ed2511e21f8d410276d826afdf6a773e13dfb9a31c"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/patchs/NLinear.py",
+      "bytes": 2946,
+      "sha256": "d1be9098965503b2249ab3396f3f95526eb865b2c10a297587a803aed8b7b208"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/patchs/Triformer.py",
+      "bytes": 11234,
+      "sha256": "fb314cf2573be23a765b4dc4bccc1fbae5feff0b91b9a6b1a9172db0e44376f7"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/utils/losses.py",
+      "bytes": 3600,
+      "sha256": "0a6acaed2583dd99684f114a0bb5a7a52c49fe4933096b5d97a316433813be0f"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/utils/masking.py",
+      "bytes": 840,
+      "sha256": "c734bc424298367bc3fcf187b4a73476317ffc06411e9ae103d0a77a91d1b386"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/utils/timefeatures.py",
+      "bytes": 4369,
+      "sha256": "700dd1de06943d3225ffd3c10352fc49b8ecd1a029c931fb8cf2bab45a6067f3"
+    },
+    {
+      "path": "ts_benchmark/baselines/time_series_library/utils/tools.py",
+      "bytes": 3356,
+      "sha256": "3f0b89a47e4a4d1277aed278b529e41fb50d6354215525b589f37b778a531ab2"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebase/__init__.py",
+      "bytes": 86,
+      "sha256": "9495340980e985173afca45ce7b84a6541ca45d5e72afb3f042e2ab32eea0d34"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebase/model/timebase.py",
+      "bytes": 4735,
+      "sha256": "6030ba66f7a01492dc834ca757a2bc502bcc434d4fa517f273ef6987d2b2cf51"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebase/timebase.py",
+      "bytes": 1844,
+      "sha256": "f03a21da82bfc2ab2f9ff2206911e8cf51554d440d1086d3cdc20afb96a093e9"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebridge/__init__.py",
+      "bytes": 102,
+      "sha256": "d3d8a8a36fdf034407e6e1a06cc67bf4b40de1bfe7ca6b93ece2a895674f00dc"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebridge/layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebridge/layers/Embed.py",
+      "bytes": 7062,
+      "sha256": "ca5b1221b4364577a75bb4794014dc6320849a70ad59fa8355c39fcc3eb6f7d2"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebridge/layers/SelfAttention_Family.py",
+      "bytes": 6964,
+      "sha256": "eed87a3285080fad32f9468e15b2989f50188ed2bd39fea5bfbba37e2c4acba9"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebridge/layers/Transformer_EncDec.py",
+      "bytes": 5963,
+      "sha256": "8c60fde6e9e5ff47f9524cb7d7ce2cbc80f6f4f706b9fc32bfd56d9120b49dc7"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebridge/layers/utils.py",
+      "bytes": 13496,
+      "sha256": "25f516891eb0537a828689b895205e303ed1ffe40428c682b44d3bf587bda866"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebridge/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebridge/models/TimeBridge.py",
+      "bytes": 3061,
+      "sha256": "e48be8cbd46445a6b2dc6066f292a3232eda843746a87b619098082d98f36fb3"
+    },
+    {
+      "path": "ts_benchmark/baselines/timebridge/TimeBridge.py",
+      "bytes": 3104,
+      "sha256": "8de5a478f56ba359a1065415530a3b45bbe9260058f54e20278e77bb87a652b2"
+    },
+    {
+      "path": "ts_benchmark/baselines/timefilter/__init__.py",
+      "bytes": 102,
+      "sha256": "80c17969c0ddbc0f0ef3303f666dd85b27d63b92f2fddcfab4da105d788590eb"
+    },
+    {
+      "path": "ts_benchmark/baselines/timefilter/layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/timefilter/layers/Embed.py",
+      "bytes": 7012,
+      "sha256": "17e7c3577324c41a0da427a199c955b782fde905aabb1f7cbc3c4e15ebd4ae35"
+    },
+    {
+      "path": "ts_benchmark/baselines/timefilter/layers/StandardNorm.py",
+      "bytes": 2184,
+      "sha256": "3f690dc5fc0e395d4f1ffe6396717548d18bd04f4518258308bbe5f392703f5f"
+    },
+    {
+      "path": "ts_benchmark/baselines/timefilter/layers/TimeFilter_layers.py",
+      "bytes": 10213,
+      "sha256": "e2faa7e1a99ad0f7c91c074e57cf5eb5f982dc17fafa4eeac5b15a93daad3891"
+    },
+    {
+      "path": "ts_benchmark/baselines/timefilter/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/timefilter/models/TimeFilter.py",
+      "bytes": 2843,
+      "sha256": "ff7fa392281717c13ab238fbdd81ae95ce33792640fd360bbcce31ada2a6dc01"
+    },
+    {
+      "path": "ts_benchmark/baselines/timefilter/timefilter.py",
+      "bytes": 4886,
+      "sha256": "12a10f01c5147120a1c87f36aa48ae380c62cfd5057d45d7d2cb2ce781bd6648"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/__init__.py",
+      "bytes": 82,
+      "sha256": "554aeaee423422a6be800e09a03c2fed5fa00fc44940721b667479c0d1eb54bf"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/layers/Autoformer_EncDec.py",
+      "bytes": 7069,
+      "sha256": "9d3e7fb449c0025df297de3371bf88dd7551cf4b3d9a156a5a8f1abb85df025a"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/layers/ChebyKANLayer.py",
+      "bytes": 1952,
+      "sha256": "801501991050aac8a4a18c64ce646dbcf3ce581b8b4a7f9c18bb3b5631e352e5"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/layers/Embed.py",
+      "bytes": 8965,
+      "sha256": "b02403e62ebecce8eb691db36292353ad6828f641d8356b39f2184373784f267"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/layers/StandardNorm.py",
+      "bytes": 2261,
+      "sha256": "ab4ac8ab190f4c920c1416d5de268fafc2ad44a77f54eb7d618aabbc183b4a84"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/models/timekan_model.py",
+      "bytes": 9944,
+      "sha256": "0c182dcc148142777a164db2ef8d60b683fc42050639b753f0061da2fca9d2d3"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/timekan.py",
+      "bytes": 2030,
+      "sha256": "bc55727d50da504eaa1ae73483a9420b7813ca147955ca226a829def0d5f0386"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/utils/masking.py",
+      "bytes": 840,
+      "sha256": "c734bc424298367bc3fcf187b4a73476317ffc06411e9ae103d0a77a91d1b386"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/utils/metrics.py",
+      "bytes": 935,
+      "sha256": "1b3e57f39efab3bc5c671bb378cd0af2a48ca5baa4df8b115cbede3b2ce7c83b"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/utils/timefeatures.py",
+      "bytes": 3743,
+      "sha256": "911bf0cc708f843e20f6478706766cbab83c0dd3cf9af551c50128ee7c0a403b"
+    },
+    {
+      "path": "ts_benchmark/baselines/timekan/utils/tools.py",
+      "bytes": 4060,
+      "sha256": "a0fd30a013010af2cafd658a936c9298067d332ca1ab0a7e90f25579dd289ef6"
+    },
+    {
+      "path": "ts_benchmark/baselines/timeperceiver/__init__.py",
+      "bytes": 106,
+      "sha256": "ebdb36e6dee9ffb86283d919cd19931de03f76e01966b9eef252df8bd9c04c8d"
+    },
+    {
+      "path": "ts_benchmark/baselines/timeperceiver/model/timeperceiver_model.py",
+      "bytes": 8897,
+      "sha256": "356be285cd8fb33337c654240d147a15dddc381b1aa50843f2214fae5bfe502d"
+    },
+    {
+      "path": "ts_benchmark/baselines/timeperceiver/timeperceiver.py",
+      "bytes": 1655,
+      "sha256": "14adeff4e7a875a0e362b60200eb1e33219e5e073045ca0cec5646047009ce3e"
+    },
+    {
+      "path": "ts_benchmark/baselines/utils.py",
+      "bytes": 12502,
+      "sha256": "f1f6a8f957797db64be11fdc7cde2083b21cb4b40d09c63c1f231d4702b50b46"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/__init__.py",
+      "bytes": 78,
+      "sha256": "0fdcb8ea5a855c4b1f7db068ac0bbdda779abe6e1b674b63af09a4072aed04d1"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/layers/decomp.py",
+      "bytes": 520,
+      "sha256": "d4accfda080c686c9d14ab28da4fa1b6f02d55a4b8a5b97b204a5259aa66a2c2"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/layers/dema.py",
+      "bytes": 1031,
+      "sha256": "25c0f664d626161c8fbfa2968fa3db7fa27c4214f145164ea3132f0e03baccc6"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/layers/ema.py",
+      "bytes": 1395,
+      "sha256": "8d4ff9bc29a6171ccbbd1353d5367298ce23e19a5fb13fab11a527ca88724715"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/layers/network.py",
+      "bytes": 3853,
+      "sha256": "1003531371c1bad9311c2235df01a9b9368e2fb011cd05d27c6d08e23eda1bde"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/layers/network_cnn.py",
+      "bytes": 2891,
+      "sha256": "1c17edd2b515cb1f54960125fc50ffaead39564bc241b2d7b059ad24de5eb95c"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/layers/network_mlp.py",
+      "bytes": 1351,
+      "sha256": "f7f9e79c58cff4b97dc4ac59954ac6e1c987811a559365d150b6e4793d9271cf"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/layers/revin.py",
+      "bytes": 2053,
+      "sha256": "5c41332e9975c6ec4d2d6ab0492322e278c2db855462ad5a404fc4393ef916b6"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/models/xPatch.py",
+      "bytes": 2236,
+      "sha256": "d32ce88b7742bdf1413e9869df29dc194ef7796a9191d026754de7594d8cbd7f"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/utils/metrics.py",
+      "bytes": 999,
+      "sha256": "cf212398c1f001f4ef411b48e3b2da447155cfb8684065e87eb31b8cbd958112"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/utils/timefeatures.py",
+      "bytes": 3743,
+      "sha256": "911bf0cc708f843e20f6478706766cbab83c0dd3cf9af551c50128ee7c0a403b"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/utils/tools.py",
+      "bytes": 3497,
+      "sha256": "fe034e4f5f949dd28e93df934d23beb8d5d3fef2b15f55b75bda9c275245a141"
+    },
+    {
+      "path": "ts_benchmark/baselines/xpatch/xpatch.py",
+      "bytes": 2010,
+      "sha256": "4f4cee7837a5525bb3786453da110dda03a90a30165b35d7c210a91835a2794c"
+    },
+    {
+      "path": "ts_benchmark/common/__init__.py",
+      "bytes": 24,
+      "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+    },
+    {
+      "path": "ts_benchmark/common/constant.py",
+      "bytes": 452,
+      "sha256": "27d7ed6ebc5ee7cfc5b6bdc59ec5f9e6443e5418f07e9439bcc39252cb88be37"
+    },
+    {
+      "path": "ts_benchmark/data/__init__.py",
+      "bytes": 81,
+      "sha256": "1b4d686e9c14670264eb5d586a93fc8e6e93cb0a936af2af6df24995b7d310a9"
+    },
+    {
+      "path": "ts_benchmark/data/data_pool.py",
+      "bytes": 637,
+      "sha256": "dc642478ae90489374502aaf20cb9c670e341432f5ca647c3e2549933f47dc08"
+    },
+    {
+      "path": "ts_benchmark/data/data_pool_impl_base.py",
+      "bytes": 1237,
+      "sha256": "207e2687ca7253302229fae30a9cd756743b83de55f5d3da0f95fcbe12b9893f"
+    },
+    {
+      "path": "ts_benchmark/data/data_server_base.py",
+      "bytes": 461,
+      "sha256": "12aab29d3a941bdacc9e91f542e4362ac791a15025d97a1965c6a81f74f8cae4"
+    },
+    {
+      "path": "ts_benchmark/data/data_source.py",
+      "bytes": 5582,
+      "sha256": "ce770916b3d49f50ab56b8adc132ddb85620dfadcf62fd4048d68a09456167c8"
+    },
+    {
+      "path": "ts_benchmark/data/dataset.py",
+      "bytes": 5550,
+      "sha256": "67cf0f52fa4f6226f88b27bfc226a0c023561916757258cc1292a961721963dd"
+    },
+    {
+      "path": "ts_benchmark/data/suites/__init__.py",
+      "bytes": 80,
+      "sha256": "b44fb5a2e3c102802f2fcc20630a603aa7e908bf075c6127183ca940fd50d69f"
+    },
+    {
+      "path": "ts_benchmark/data/suites/global_storage.py",
+      "bytes": 4361,
+      "sha256": "851d866df60cbc5938a5b8db9b2d31ab94cc4319eee6d1d214b9b1ff7e0d7387"
+    },
+    {
+      "path": "ts_benchmark/data/utils.py",
+      "bytes": 5678,
+      "sha256": "92e077fd069f812a6ae75adc39c91ea721eedd6f54b3ded99af8b831bdb9dad5"
+    },
+    {
+      "path": "ts_benchmark/evaluation/__init__.py",
+      "bytes": 24,
+      "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+    },
+    {
+      "path": "ts_benchmark/evaluation/evaluate_model.py",
+      "bytes": 6413,
+      "sha256": "113def002af7939e379ede525a0992caaad33de3e4831bd0c95c649fcd10344c"
+    },
+    {
+      "path": "ts_benchmark/evaluation/evaluator.py",
+      "bytes": 3389,
+      "sha256": "b2e09acf5197b24b584b54b8ca544af997969680a894e20877a73d1df6e98523"
+    },
+    {
+      "path": "ts_benchmark/evaluation/metrics/__init__.py",
+      "bytes": 227,
+      "sha256": "b1e1b0964e05d1dce68867e52f7076ca2ddd7b6cfec6f044457ad07252a75a12"
+    },
+    {
+      "path": "ts_benchmark/evaluation/metrics/regression_metrics.py",
+      "bytes": 7048,
+      "sha256": "05a94a3852eb9a160a08fafd5f0acfe74558e3fa6d2533c906b21362f99a9405"
+    },
+    {
+      "path": "ts_benchmark/evaluation/metrics/utils.py",
+      "bytes": 1692,
+      "sha256": "2964baadad2d3a94b034d95fcdac6bbe3beb088ccc0f2583cd28eb69796f5d21"
+    },
+    {
+      "path": "ts_benchmark/evaluation/strategy/__init__.py",
+      "bytes": 270,
+      "sha256": "f6011743e535552776088f339099bb0ca72ec0d59feaa911fb594f65e6685f23"
+    },
+    {
+      "path": "ts_benchmark/evaluation/strategy/constants.py",
+      "bytes": 742,
+      "sha256": "794906824977b57d9a3bcc874b9f7ff0aff230747a1488230e715f5b31500211"
+    },
+    {
+      "path": "ts_benchmark/evaluation/strategy/fixed_forecast.py",
+      "bytes": 4531,
+      "sha256": "182483ffa3367c0742914ceaddeeab5929549e0adbd18ffb970dc5dac00c9718"
+    },
+    {
+      "path": "ts_benchmark/evaluation/strategy/forecasting.py",
+      "bytes": 3571,
+      "sha256": "cb8e165bdeee49713f485c452ccb4a1cd8d600f5e5b6a31d9338a1c1bb1823cd"
+    },
+    {
+      "path": "ts_benchmark/evaluation/strategy/rolling_forecast.py",
+      "bytes": 16941,
+      "sha256": "f3aedcf3bc890c710500391b4990346c638ba6677ff286d59809f1a9a99459b0"
+    },
+    {
+      "path": "ts_benchmark/evaluation/strategy/strategy.py",
+      "bytes": 9020,
+      "sha256": "3b4f9c43907b91edebda49db6b8329e3134716325846346decf6bd4a266e0ff0"
+    },
+    {
+      "path": "ts_benchmark/models/__init__.py",
+      "bytes": 218,
+      "sha256": "939ff75bf1dd11bfdfa73a0028d9e5a2ce1497b3e71f5a6ee48f181628efe124"
+    },
+    {
+      "path": "ts_benchmark/models/model_base.py",
+      "bytes": 3138,
+      "sha256": "c97b5d0f5f1d894c7ad3e9321b812fcc5fbd7b39824b8823ad00b58496747e9d"
+    },
+    {
+      "path": "ts_benchmark/models/model_loader.py",
+      "bytes": 9920,
+      "sha256": "933882a9d9ed93c64433714be635bb09560c5d7532083972eea55e791d0ace66"
+    },
+    {
+      "path": "ts_benchmark/pipeline.py",
+      "bytes": 5712,
+      "sha256": "7faa76b852005fee431940749626c8c24b961ace899f999b7dd0f7c24adf3d88"
+    },
+    {
+      "path": "ts_benchmark/recording.py",
+      "bytes": 5572,
+      "sha256": "b2a6bd86b66ff9d1912bf894be386af0d2c1fd0b5756088efa35ccfb9e683aa6"
+    },
+    {
+      "path": "ts_benchmark/report/__init__.py",
+      "bytes": 417,
+      "sha256": "95b8b2b4b9acb4069b3e320f551881ea3f02c8b14c18b645182420bfc74a91c7"
+    },
+    {
+      "path": "ts_benchmark/report/report_csv.py",
+      "bytes": 2855,
+      "sha256": "9fc1d8ce8ba98845ab09fc0051c43453486cc03b489c1e7082260e415d909261"
+    },
+    {
+      "path": "ts_benchmark/report/report_dash/__init__.py",
+      "bytes": 142,
+      "sha256": "43e1f225106466b744df7c08027e5b94be8bd64f93756082464a0ce364f35b5c"
+    },
+    {
+      "path": "ts_benchmark/report/report_dash/app.py",
+      "bytes": 2114,
+      "sha256": "4bcf53da07388c6e0d81f9827bc7a2ba57a1a6c3184853ae7f2158734f3dfea4"
+    },
+    {
+      "path": "ts_benchmark/report/report_dash/layout.py",
+      "bytes": 1871,
+      "sha256": "08ef1ed22283c3993c21ffe8267542dab18eaa949fb33bcc37e15722d0ff427f"
+    },
+    {
+      "path": "ts_benchmark/report/report_dash/memory.py",
+      "bytes": 176,
+      "sha256": "3ef2af551cc0d05ed9effb01968f4217635eb50be3798a644360e844ad197855"
+    },
+    {
+      "path": "ts_benchmark/report/report_dash/pages/leaderboard.py",
+      "bytes": 950,
+      "sha256": "2c7e6f2a727bf2b1a5f4e6b1cfad64849e3611bb4b14200171c51a40e750e40f"
+    },
+    {
+      "path": "ts_benchmark/report/report_dash/pages/query.py",
+      "bytes": 2443,
+      "sha256": "ccc8c3427061991810e4ab0ccc3e56ae79b5a2734298af5a4609261e86bb6391"
+    },
+    {
+      "path": "ts_benchmark/report/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ts_benchmark/report/utils/leaderboard.py",
+      "bytes": 6588,
+      "sha256": "822023f0c30d23f983ab5e9314dac0f68fe13a181ad968f12c83e8a818452533"
+    },
+    {
+      "path": "ts_benchmark/utils/__init__.py",
+      "bytes": 24,
+      "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+    },
+    {
+      "path": "ts_benchmark/utils/compress.py",
+      "bytes": 2743,
+      "sha256": "f89b3bc6388aa750b0b0a82a360fd46a953b5324ee2d3f07c686da6c7789e745"
+    },
+    {
+      "path": "ts_benchmark/utils/data_processing.py",
+      "bytes": 5129,
+      "sha256": "40dbf699abb6fc513c9f3bcd2ca34577aa675cb49d5f4ef5a2fca1dde3738577"
+    },
+    {
+      "path": "ts_benchmark/utils/design_pattern.py",
+      "bytes": 371,
+      "sha256": "a0be9df05c79680e480685a8b6f5629a88be9db94f0b284421b5b3cbae3449ff"
+    },
+    {
+      "path": "ts_benchmark/utils/get_device.py",
+      "bytes": 678,
+      "sha256": "c651b3d7295aa82d3c0eebd868530998d04a0e3361fe76617d1addd26b4680f5"
+    },
+    {
+      "path": "ts_benchmark/utils/get_file_name.py",
+      "bytes": 948,
+      "sha256": "f91b6e7bdf83f0bd3640aed99ab9c41cd64725e98956aec8cfb956eba6823248"
+    },
+    {
+      "path": "ts_benchmark/utils/parallel/__init__.py",
+      "bytes": 2474,
+      "sha256": "52d53cd4f3ece729bdfef434dd08f5700bbbf2d35117764092625b0daf4b955e"
+    },
+    {
+      "path": "ts_benchmark/utils/parallel/base.py",
+      "bytes": 726,
+      "sha256": "e8dd80a62de8ff695f8cb9d398292a6dc407b1f2fdcfc8de5405fd2c1e7e8c1f"
+    },
+    {
+      "path": "ts_benchmark/utils/parallel/ray_backend.py",
+      "bytes": 17639,
+      "sha256": "b3206a3015e1086cf333e94ba29519774f140ec67c7549ff4333aaf070b85655"
+    },
+    {
+      "path": "ts_benchmark/utils/parallel/sequential_backend.py",
+      "bytes": 1882,
+      "sha256": "07aa802d3085e466e73df427bf82547f01c74146a316203302b62ff3fb243748"
+    },
+    {
+      "path": "ts_benchmark/utils/random_utils.py",
+      "bytes": 692,
+      "sha256": "0afeedb0cafc23385d00c41bbe2db9cf1d3aa37e34de77a8732da68580493a75"
+    }
+  ]
+}

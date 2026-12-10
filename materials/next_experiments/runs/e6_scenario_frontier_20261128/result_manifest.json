@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "rows": 480,
+  "scenarios": 22,
+  "backbones": [
+    "msgnet",
+    "timexer"
+  ],
+  "methods": [
+    "完全本地回退",
+    "固定残差",
+    "压力固定权重",
+    "动态调权"
+  ],
+  "note": "Bands are min-max over training seeds and perturbation seeds at each severity level."
+}

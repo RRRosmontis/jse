@@ -1,0 +1,92 @@
+{
+  "created_utc": "2026-11-25T05:59:48.282292+00:00",
+  "protocol_path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/next_experiments/protocols/e1_strong_baselines_v1.json",
+  "protocol_sha256": "e147eaaa9b73d4a4bf7bad37d82958d33e8613d12c3f3e473b436e5c7811987a",
+  "script_path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/next_experiments/src/e1_strong_baselines.py",
+  "script_sha256": "d8613823f93495185f70222a2838011d83cb8b5cb24e85c7cda313f2d0a27065",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/tmp/ci_venv/bin/python",
+  "platform": "Linux-6.8.0-49-generic-x86_64-with-glibc2.39",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.3",
+  "input_receipts": {
+    "per_seed_predictions": {
+      "path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/final_2024_results/predictions_per_seed_frozen.csv",
+      "sha256": "ea0be7e111ce0441434b7846f6e628d1231f78508985832e771d17de86314967",
+      "bytes": 256833
+    },
+    "labels": {
+      "path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/实验交接_20261120/核查资料/econ.csv",
+      "sha256": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923",
+      "bytes": 4693603
+    },
+    "stack_training": {
+      "path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/cdr_fusion/replay_v1_all_units/data/dev/msgnet__natural__validation.csv",
+      "sha256": "62bf4fe0c2747b8ff26816da4587fd7a72479adcceca6ba98063677080c46077",
+      "bytes": 10161260
+    },
+    "prior_scores": {
+      "path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/final_2024_results/scores_2024.json",
+      "sha256": "dffd81aeb87dfe7d371d77252d7fb27746013eaef804a7b05299155a6c2e432e",
+      "bytes": 17383
+    },
+    "prior_baseline_results": {
+      "path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/final_2024_secondary_results/frozen/baseline_intervals_secondary_2024.csv",
+      "sha256": "06c00a4ba04c316206aab78fd78fc6ec1a74cd360af8ba96931212bcc2c8856f",
+      "bytes": 14647
+    }
+  },
+  "outputs": {
+    "country_contributions_e1.csv": {
+      "sha256": "5075cf143d9ee8ef8f9c898086f4bdbb1ecafa5711cfebf20d4e84502173960d",
+      "bytes": 951
+    },
+    "country_family_e1.csv": {
+      "sha256": "cef3d7f3f707082172563672c8ed32bc7013668990b01710ad25e94dbeaf41f0",
+      "bytes": 1224
+    },
+    "daily_differences_e1.csv": {
+      "sha256": "367ea6193f35397f9953fa32c601386091adeafd5bdd00be1e5aa90301827bd5",
+      "bytes": 107005
+    },
+    "errors_per_seed_e1.csv": {
+      "sha256": "b91a8f3f9ef9cc4209480cd4f55f41a502e4f922acf9d341b85424b57ab0d398",
+      "bytes": 1365580
+    },
+    "errors_seed_averaged_e1.csv": {
+      "sha256": "14f303c1e668c8b8eaa5107dfec539223bad91ec1dac9f15ec05ff11b911901f",
+      "bytes": 431745
+    },
+    "main_family_e1.csv": {
+      "sha256": "e1d9a56b134c635183e9a718c235b3aa747bb1c78567797bf06becf04347f62f",
+      "bytes": 649
+    },
+    "metrics_e1_by_country.csv": {
+      "sha256": "4fd88766b932c5a62d8d7f32095af9ce7265df497a075dfcf085d9ed4924d9d8",
+      "bytes": 3961
+    },
+    "predictions_e1_2024.csv": {
+      "sha256": "4218bd0babba5283a6ceb20bab780308151dd1dd2b002260b439d80c3ebaeb0a",
+      "bytes": 455901
+    },
+    "sensitivity_e1.json": {
+      "sha256": "08c18224e9e8768ee2bdbece48afdb8b8fdd25634522f93b7fb4369313a8a663",
+      "bytes": 2673
+    },
+    "stack_coefficients_e1.json": {
+      "sha256": "0d24e126b862da8cffef75ebcb4a4a8610d466743f816ba659e8bc38d5deac44",
+      "bytes": 3350
+    },
+    "stack_secondary_e1.csv": {
+      "sha256": "de0fc3798e28a7ba3a8b01d8d2d9c1d986e4d94c521d175b87c2f879b3a04323",
+      "bytes": 254
+    },
+    "verification_e1.json": {
+      "sha256": "cbf85c897bc0c024ac0539096f7123fa61859491ca3e3e2d3223cbbc62e7417f",
+      "bytes": 3388
+    }
+  },
+  "evidence_role": "retrospective_supplementary",
+  "labels_already_read": true
+}

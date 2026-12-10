@@ -1,0 +1,38 @@
+{
+  "real": [
+    {
+      "country": "FRA",
+      "n_days": 366,
+      "local_mean": 28.539070887322403,
+      "max_abs_corr": 0.6460870273305342,
+      "mean_abs_corr": 0.3395662113385322,
+      "max_abs_corr_feature": "ci_BEL",
+      "max_abs_corr_value": 0.6460870273305342,
+      "neighbor_ci_vif_max": 2.452925920454569,
+      "all_input_condition_number": 6786.560343931968
+    },
+    {
+      "country": "DEU",
+      "n_days": 366,
+      "local_mean": 271.97460441857925,
+      "max_abs_corr": 0.8374756378542622,
+      "mean_abs_corr": 0.33061812097469695,
+      "max_abs_corr_feature": "ci_NLD",
+      "max_abs_corr_value": 0.8374756378542622,
+      "neighbor_ci_vif_max": 7.781748157392942,
+      "all_input_condition_number": 75171.9004050541
+    },
+    {
+      "country": "BEL",
+      "n_days": 366,
+      "local_mean": 100.31821786868854,
+      "max_abs_corr": 0.7742946061623472,
+      "mean_abs_corr": 0.5821971006210073,
+      "max_abs_corr_feature": "ci_NLD",
+      "max_abs_corr_value": 0.7742946061623472,
+      "neighbor_ci_vif_max": 3.451937240255862,
+      "all_input_condition_number": 9097.291309657165
+    }
+  ],
+  "simulation_rows": 6
+}

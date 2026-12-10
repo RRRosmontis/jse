@@ -1,0 +1,540 @@
+{
+  "repository": "https://github.com/thuml/iTransformer",
+  "commit": "c2426e68ca13f74aaec08045c5c724d8ad328124",
+  "commit_date": "2025-07-17T15:53:47Z",
+  "retrieved_at_utc": "2026-11-18T09:38:09.126005+00:00",
+  "archive_url": "https://codeload.github.com/thuml/iTransformer/zip/c2426e68ca13f74aaec08045c5c724d8ad328124",
+  "archive_sha256": "9ce8898fbc1a8ab88f7d9c1c7650caa223b3ad2a362e7441cc636049551ab6e1",
+  "archive_file": "iTransformer_c2426e68ca13f74aaec08045c5c724d8ad328124.zip",
+  "author_files_modified": false,
+  "license_files": [
+    "LICENSE"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 1811,
+      "sha256": "fec335ba90d350ec541a8ae69c2c8f4fbdc179ad0dd442a748f8d673b2c11603"
+    },
+    {
+      "path": "data_provider/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data_provider/data_factory.py",
+      "bytes": 1499,
+      "sha256": "767842dd13738391e0b850dc4b6d869350946fe8f0382ccf04bf472889c8b6e5"
+    },
+    {
+      "path": "data_provider/data_loader.py",
+      "bytes": 19443,
+      "sha256": "8e68d2d9ed29f74a7645a96cebe6aee20d53722f4ca993a8f1e6d4b5a997193c"
+    },
+    {
+      "path": "experiments/exp_basic.py",
+      "bytes": 1430,
+      "sha256": "950c9433fc5efa1561107f078c6f4abd1b72e6ffe3dfec61d73c4d2a182bb0e2"
+    },
+    {
+      "path": "experiments/exp_long_term_forecasting.py",
+      "bytes": 14423,
+      "sha256": "53fe88ddeb4bb0c438928a560dbd7870c7c7c9f74ae9dd8075f971efc51e4103"
+    },
+    {
+      "path": "experiments/exp_long_term_forecasting_partial.py",
+      "bytes": 19216,
+      "sha256": "2b246fe1820a2db47739ccd272d20d5a4f571fc2d15f1dd546f23b17a326712e"
+    },
+    {
+      "path": "figures/ablations.png",
+      "bytes": 476813,
+      "sha256": "924e4649e220dc64ab9db9b1726be4f98dcf4ee30480a06c812a422382576728"
+    },
+    {
+      "path": "figures/algorithm.png",
+      "bytes": 309043,
+      "sha256": "647803f5397ae0829d6658ecc6d518842bdbf0bbcd8a85ef68fabe4c28f206a6"
+    },
+    {
+      "path": "figures/analysis.png",
+      "bytes": 1362144,
+      "sha256": "862a816140fb168ed116b1a651d26b64050ae3ff09362ed7007038d666bd23ee"
+    },
+    {
+      "path": "figures/architecture.png",
+      "bytes": 377616,
+      "sha256": "2d392ca758bce9e21663bdaf498db6bfa048d36a1369daab301611b7d3a708db"
+    },
+    {
+      "path": "figures/boosting.png",
+      "bytes": 759551,
+      "sha256": "72edbb1fce09d8eb222cead9c2921d850d871b089eb3d537ee54c0fc7b532feb"
+    },
+    {
+      "path": "figures/boosting_trm.png",
+      "bytes": 123438,
+      "sha256": "d66ef8075a8a1c94e1cae7be0b3e4cf08d239f3f9ddc600bc9ab7578009de1eb"
+    },
+    {
+      "path": "figures/datasets.png",
+      "bytes": 233011,
+      "sha256": "41c7ae5bfaf54b3a7cadb8a5d2be7a619da4b3b701db474ded5fcf2ad02fcf7d"
+    },
+    {
+      "path": "figures/datasets_mtsf.png",
+      "bytes": 156397,
+      "sha256": "6d90bc8531521bd6aaab69c4cb945ff81e90aa592faf5920bc0cef3bb24f0a60"
+    },
+    {
+      "path": "figures/efficiency.png",
+      "bytes": 265950,
+      "sha256": "cf00f7ac29d94f1922ac599efbc2735c075d37639408764934aadf37cfbd2895"
+    },
+    {
+      "path": "figures/efficient.png",
+      "bytes": 133543,
+      "sha256": "76624a1f764be673f4d015b6eec47762cba94f6d88cc01fe941476958dc21eb2"
+    },
+    {
+      "path": "figures/formulations.png",
+      "bytes": 52624,
+      "sha256": "e48e88d3053e21a6ada24b871dd20877c92949bb0b342ac887540388aacbcdfa"
+    },
+    {
+      "path": "figures/generability.png",
+      "bytes": 128539,
+      "sha256": "ae8c13dace8dd7438ea3dda79548636ef5f5409a192b89e8e1fb1c684002aa0e"
+    },
+    {
+      "path": "figures/groups.png",
+      "bytes": 246569,
+      "sha256": "2a86c45c6d0a05ef247f85a6485116be6d04a1c14d54032e81e9b15d949bcb26"
+    },
+    {
+      "path": "figures/increase_lookback.png",
+      "bytes": 395617,
+      "sha256": "4b89999c4cb1872e2b40568dc2e1dfc030cd5b9ee8a4fcb057a42d2054fcdbf3"
+    },
+    {
+      "path": "figures/layernorm.png",
+      "bytes": 36235,
+      "sha256": "30677c18c82aab98c47c13d1b25572f273cade18b1f465e6b53cbe932864f461"
+    },
+    {
+      "path": "figures/main_results.png",
+      "bytes": 167630,
+      "sha256": "0ef7e22f0b4bea6deeb2187fb565c9b51b68ac152cf3e2a776a360a50796cd0b"
+    },
+    {
+      "path": "figures/main_results_alipay.png",
+      "bytes": 395830,
+      "sha256": "7f468c7f17f1f1e34588d75f7d99fb5d03635c14fcf6aaf266e07f36c81cc8fe"
+    },
+    {
+      "path": "figures/motivation.png",
+      "bytes": 270316,
+      "sha256": "46bb604dcc8f71f0f082a7cf2bf3c5b22873e82debc06816a1423107be8683c4"
+    },
+    {
+      "path": "figures/pi.png",
+      "bytes": 36893,
+      "sha256": "5970c5470dd70e7cd4254d5b1eed98fb35e89d59a2c72459f16f1c84507f8e37"
+    },
+    {
+      "path": "figures/pt.png",
+      "bytes": 77491,
+      "sha256": "946fe77f1160c12fe3eb885f7e67c83c54a17bdd2e897c5df55c84ecf117ce1b"
+    },
+    {
+      "path": "figures/radar.png",
+      "bytes": 417060,
+      "sha256": "b40040f0557a5ab33a2c317857042f3207da9fecb83d4cc3c7368a4757db7b9e"
+    },
+    {
+      "path": "layers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "layers/Embed.py",
+      "bytes": 5124,
+      "sha256": "2de7e5049a696d320a23a8bdb6e08e823cf7fa3f246a0a49555fcd729c5c8398"
+    },
+    {
+      "path": "layers/SelfAttention_Family.py",
+      "bytes": 12849,
+      "sha256": "38ac67428d528b8e145e4944ca059b40629a8446c891142602d5aaadc38dfd9e"
+    },
+    {
+      "path": "layers/Transformer_EncDec.py",
+      "bytes": 4916,
+      "sha256": "985c31f4ae187b08afaa9663dc960a40544b2ec33ab55389ceab3930edc1ce02"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1084,
+      "sha256": "29d2a4c09fa577780522219dc248466977f77cd420354c5e9a0e86550be2b849"
+    },
+    {
+      "path": "model/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "model/Flashformer.py",
+      "bytes": 3230,
+      "sha256": "27cab2bbe35900d458a47e54b36f9e1bdbc4cdda0efab3f3f406b7c7a9e1f889"
+    },
+    {
+      "path": "model/Flowformer.py",
+      "bytes": 3379,
+      "sha256": "7f9f6e2b6cb74ebcb469fcc85be10267b7872eebf3c5785bd5dad5acbae4553f"
+    },
+    {
+      "path": "model/iFlashformer.py",
+      "bytes": 2767,
+      "sha256": "980919b44b0c64b23c2e198543df0a2a6527b91cbc97d480a48fd92c1d62aea3"
+    },
+    {
+      "path": "model/iFlowformer.py",
+      "bytes": 2661,
+      "sha256": "d7521d96cf3479e51ab36d9e7907ed910ea74ba1dc2efd00f51936935bfe6028"
+    },
+    {
+      "path": "model/iInformer.py",
+      "bytes": 2765,
+      "sha256": "495335a637ad96cda567a24948ec6e49c361c99f6f0791bd69afcf633df2de12"
+    },
+    {
+      "path": "model/Informer.py",
+      "bytes": 3545,
+      "sha256": "6808923ba3ca9d3ca5a590644785da01058e72a17aaf53f74f16b00be36ebf38"
+    },
+    {
+      "path": "model/iReformer.py",
+      "bytes": 2634,
+      "sha256": "2a07fe30d661cc8f8d543636e86da30a5756513575307986f2e5c4e83cba2b9b"
+    },
+    {
+      "path": "model/iTransformer.py",
+      "bytes": 3419,
+      "sha256": "6f34777a5a12c253a293f79e7e1fd5b6f79ac100b443951e051e269e7e2542db"
+    },
+    {
+      "path": "model/Reformer.py",
+      "bytes": 2405,
+      "sha256": "c347277cc52913c45a5140e5d126398ad543ceb443d54c3b6c50645fd2a58a8a"
+    },
+    {
+      "path": "model/Transformer.py",
+      "bytes": 3466,
+      "sha256": "7a816cc3971b99ee21d87479f25cc15498607d34539c95e5d53889588653ff4b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7150,
+      "sha256": "7a9ce06030a87852774537b08196785f88391506687476725e89bffd59d5e5a8"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 103,
+      "sha256": "c537d7154b0e27442d695788439482a1f4768722762e8504e980374a8b7929c1"
+    },
+    {
+      "path": "run.py",
+      "bytes": 9153,
+      "sha256": "650873cfd6fee1f0415d4e8fd69943ad736fd1bab6495b640aa27b1a769f59f9"
+    },
+    {
+      "path": "scripts/boost_performance/ECL/iFlowformer.sh",
+      "bytes": 1376,
+      "sha256": "25c44d06b45965ba1e032ccbf59c7eb05b5e193fd4af2edd5df974fa133fd09d"
+    },
+    {
+      "path": "scripts/boost_performance/ECL/iInformer.sh",
+      "bytes": 1372,
+      "sha256": "bb878cd1ae3e774b8f8d08c9f46fcae7591e72c51f6c3a2eb1c21768c0ea0531"
+    },
+    {
+      "path": "scripts/boost_performance/ECL/iReformer.sh",
+      "bytes": 1372,
+      "sha256": "7f83a410ffd4c0bdec08d00d7da247c70be655e126b1cbd34c1667862aadb5f7"
+    },
+    {
+      "path": "scripts/boost_performance/ECL/iTransformer.sh",
+      "bytes": 1378,
+      "sha256": "b7ebe8e88ac47ccb1a54f2440ddf0702e591e7ace3e734a0cfb7a2f0faca74a3"
+    },
+    {
+      "path": "scripts/boost_performance/README.md",
+      "bytes": 1344,
+      "sha256": "96371e0a7918d21cbc25082ce75fcf57b108874ce46b9e1d465f2e8a346c4ac8"
+    },
+    {
+      "path": "scripts/boost_performance/Traffic/iFlowformer.sh",
+      "bytes": 1444,
+      "sha256": "5aa1ce7a0cc6a5cdd1d665fc1b8fa740ad8942f4a09cf12adf94161d66b7419f"
+    },
+    {
+      "path": "scripts/boost_performance/Traffic/iInformer.sh",
+      "bytes": 1440,
+      "sha256": "4ae51bade1640611d49c4688a9e871bdc4e3ba2349d93562569f478520590628"
+    },
+    {
+      "path": "scripts/boost_performance/Traffic/iReformer.sh",
+      "bytes": 1440,
+      "sha256": "b0b18f946c49477a57fc2f83af241b860df1a355a69c798b99d4c1591bdaae97"
+    },
+    {
+      "path": "scripts/boost_performance/Traffic/iTransformer.sh",
+      "bytes": 1445,
+      "sha256": "0184d7e11b3616a2aa7624930c5fdcbe727723cc1ff251a1cb0dfc99006824b2"
+    },
+    {
+      "path": "scripts/boost_performance/Weather/iFlowformer.sh",
+      "bytes": 1453,
+      "sha256": "0ed537a30b067f183c30444a476a6e503fb7eebfc23b53148a3d3642fbd4e668"
+    },
+    {
+      "path": "scripts/boost_performance/Weather/iInformer.sh",
+      "bytes": 1448,
+      "sha256": "c5620081cedc5448c3af1040d694a15d8b2172591ee4568edabee19810ca8e49"
+    },
+    {
+      "path": "scripts/boost_performance/Weather/iReformer.sh",
+      "bytes": 1448,
+      "sha256": "02378ee86bfff0b0b886d0873884c6a4d29e109e2599d43bae7c10435105f513"
+    },
+    {
+      "path": "scripts/boost_performance/Weather/iTransformer.sh",
+      "bytes": 1454,
+      "sha256": "1fd87ba14c6198c34ba9f5ead102bd9510f839a72cdedcc22182d18bd1997bcf"
+    },
+    {
+      "path": "scripts/increasing_lookback/ECL/iFlowformer.sh",
+      "bytes": 2097,
+      "sha256": "7dd2a8f712fe6f05d9ee0338b603233873c5924fb70e8c8afaf932e7fb1397c3"
+    },
+    {
+      "path": "scripts/increasing_lookback/ECL/iInformer.sh",
+      "bytes": 2095,
+      "sha256": "38e069805e6fe179a72f83443fb264cb3c65d080a9084c3f088e5b4e92e1eccd"
+    },
+    {
+      "path": "scripts/increasing_lookback/ECL/iReformer.sh",
+      "bytes": 2095,
+      "sha256": "1847e312d475d136ededbe4da4a8a76c697c686481cef770659cfeb7f39692c9"
+    },
+    {
+      "path": "scripts/increasing_lookback/ECL/iTransformer.sh",
+      "bytes": 2101,
+      "sha256": "63cfd926d2bf4b864b8d66b11c955e4258742dcc06bc95cba1d7a4b4d21647ce"
+    },
+    {
+      "path": "scripts/increasing_lookback/README.md",
+      "bytes": 905,
+      "sha256": "a9e02914116ed6d0d79c14ae9f9a08b597b0085ad61d0de5cfeef514f13062cb"
+    },
+    {
+      "path": "scripts/increasing_lookback/Traffic/iFlowformer.sh",
+      "bytes": 2074,
+      "sha256": "419db02b87930ea5d701b824fdb21c46e36114919e9ea1358a4c9eb2beea9a2c"
+    },
+    {
+      "path": "scripts/increasing_lookback/Traffic/iInformer.sh",
+      "bytes": 2070,
+      "sha256": "137ca954d061d4525bcee79cc61b3d9cfa2f549b91860156cafd98ed69ff68ed"
+    },
+    {
+      "path": "scripts/increasing_lookback/Traffic/iReformer.sh",
+      "bytes": 2069,
+      "sha256": "6f67b5c9a5476e548b342fba9e55afde3cfea3946d89b72eb33e659120dc5f92"
+    },
+    {
+      "path": "scripts/increasing_lookback/Traffic/iTransformer.sh",
+      "bytes": 2074,
+      "sha256": "13b3a9fb7256d65140ef29bb374de9ee0da2bdbb5b3c3b7833031b1f1393a79c"
+    },
+    {
+      "path": "scripts/model_efficiency/ECL/iFlashTransformer.sh",
+      "bytes": 3083,
+      "sha256": "89ef7c12ff2435c52b58be5778aef74f541fe4eaf72af16ec65373aa3076d597"
+    },
+    {
+      "path": "scripts/model_efficiency/README.md",
+      "bytes": 2761,
+      "sha256": "caea3969d34a3e53adf553206b993ea80a538451af39640c76ec9958bdc39de1"
+    },
+    {
+      "path": "scripts/model_efficiency/Traffic/iFlashTransformer.sh",
+      "bytes": 3219,
+      "sha256": "d83a74d240fa21a35648f72c4d0a2a52c56340a43b3b859b2d56899076d4ca09"
+    },
+    {
+      "path": "scripts/model_efficiency/Weather/iFlashTransformer.sh",
+      "bytes": 3236,
+      "sha256": "92725fbf9d5e080a747616cd8723dea3703868f4c9677d2b9bd0b2cfb08c14eb"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/ECL/iTransformer.sh",
+      "bytes": 1674,
+      "sha256": "44c695c21a4ac03d440e09ddcd6e39cb7cb0c09095df085f423281461a983014"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/ETT/iTransformer_ETTh1.sh",
+      "bytes": 1432,
+      "sha256": "81f8409cff60b754b45ed2e76133c7e3b6e585a50c8361f04fa3daf3b6997cc0"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/ETT/iTransformer_ETTh2.sh",
+      "bytes": 1432,
+      "sha256": "6d26d84d36a737e9f39b383c9a59a77c2c7b807f300f7f1334026089b032e7e4"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/ETT/iTransformer_ETTm1.sh",
+      "bytes": 1432,
+      "sha256": "780c7b173021d2dc9706c079002cb39663b87ea866c06a8bceb99b2809eca6d6"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/ETT/iTransformer_ETTm2.sh",
+      "bytes": 1432,
+      "sha256": "1604b09672c627dc769cad3416cde5aba828c15604a19fe1efa8a04a212fd800"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/Exchange/iTransformer.sh",
+      "bytes": 1517,
+      "sha256": "834aa1a46dcd67fc7aae98c97b441ede0e311a7b848ca3d6e1a66ac0476204d8"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/PEMS/iTransformer_03.sh",
+      "bytes": 1540,
+      "sha256": "46f686d51d3464329bb54e79db26ac55fe62fe8482ac4f9eb7f24f9bcc1a5b40"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/PEMS/iTransformer_04.sh",
+      "bytes": 1619,
+      "sha256": "f9b8db5187ab3447df961bad4bdeee469bea109fd2e5f647236947371090b631"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/PEMS/iTransformer_07.sh",
+      "bytes": 1645,
+      "sha256": "fea0a52c2f331ca34d75e1176eeba1138aba87c68f20e8cd899e6405e39c7d61"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/PEMS/iTransformer_08.sh",
+      "bytes": 1593,
+      "sha256": "4df92a0bed70fd389c32a8329e2601fb19bece0841bccbe2f5ab061b7b944e2f"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/README.md",
+      "bytes": 2114,
+      "sha256": "7613bf89b9d52386a79333c01b09d3eaf2c55e6aaa78b78b46dd59d230ce9471"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/SolarEnergy/iTransformer.sh",
+      "bytes": 1561,
+      "sha256": "9aaaa3fc1424aa496b7f883bf0c8e2691af8d6db8ed3607c05eeeeaafd93c564"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/Traffic/iTransformer.sh",
+      "bytes": 1649,
+      "sha256": "a99bb693993918480eecb3e04a9bcee127cf4188d814a6ae6c8238267cb4ab97"
+    },
+    {
+      "path": "scripts/multivariate_forecasting/Weather/iTransformer.sh",
+      "bytes": 1451,
+      "sha256": "7cbdad479bb1a000b5c5bab82635a4bb5b700fd3e1efe922b265309b9331d054"
+    },
+    {
+      "path": "scripts/variate_generalization/ECL/iFlowformer.sh",
+      "bytes": 1747,
+      "sha256": "1d11c0046a139ead9cfdfe3f5de48de4f4e53e916f22b03f1dc8b8fef6696244"
+    },
+    {
+      "path": "scripts/variate_generalization/ECL/iInformer.sh",
+      "bytes": 1742,
+      "sha256": "c7160839d6820d164dd97ca50dbb91b375d685953c56b9e145b34bd21d4b8feb"
+    },
+    {
+      "path": "scripts/variate_generalization/ECL/iReformer.sh",
+      "bytes": 1742,
+      "sha256": "321f1cac550edab1b69900dca39e1c2bbb36acdb3c3e3eb091f09c901bb63239"
+    },
+    {
+      "path": "scripts/variate_generalization/ECL/iTransformer.sh",
+      "bytes": 1794,
+      "sha256": "388ba011eca01e6017015e76d012671631543bbd79efceea7961f4b1153c7944"
+    },
+    {
+      "path": "scripts/variate_generalization/README.md",
+      "bytes": 1985,
+      "sha256": "67b1e1dc171ca694fdf332d56289e08300e1e40425f28603044b8e7e6ec4dbd3"
+    },
+    {
+      "path": "scripts/variate_generalization/SolarEnergy/iFlowformer.sh",
+      "bytes": 1824,
+      "sha256": "98dae3a3232ab5964ae9d341fcf9a4629ddfdcb4d3bf82106686cd7807749150"
+    },
+    {
+      "path": "scripts/variate_generalization/SolarEnergy/iInformer.sh",
+      "bytes": 1820,
+      "sha256": "147d11aecd2f7a632a01f23af3f0b500e604f18acc773c792f988a5bd5be2be8"
+    },
+    {
+      "path": "scripts/variate_generalization/SolarEnergy/iReformer.sh",
+      "bytes": 1818,
+      "sha256": "f7f65caa3155b85290eec8c29df5e9741e08eccd4465892f70f0b405cc7e8965"
+    },
+    {
+      "path": "scripts/variate_generalization/SolarEnergy/iTransformer.sh",
+      "bytes": 1869,
+      "sha256": "519da0d6e700917d7abb3705dc30b8ee0275f2069f2cdeee9ba0fd2db46c95f4"
+    },
+    {
+      "path": "scripts/variate_generalization/Traffic/iFlowformer.sh",
+      "bytes": 1737,
+      "sha256": "fb11ee580fe04dbce23dea9553b27dd5fbc70b9a7c6163bd9a2c7bb496605491"
+    },
+    {
+      "path": "scripts/variate_generalization/Traffic/iInformer.sh",
+      "bytes": 1733,
+      "sha256": "712a925471b19ef50335798c855acdb63bd9951cd465914c950d1bc2b6098a69"
+    },
+    {
+      "path": "scripts/variate_generalization/Traffic/iReformer.sh",
+      "bytes": 1732,
+      "sha256": "bc5f8bcb60c26f0742c7877c5c44054359c0ed79224a496a8d741411af28a4d4"
+    },
+    {
+      "path": "scripts/variate_generalization/Traffic/iTransformer.sh",
+      "bytes": 1786,
+      "sha256": "2e9fa010b90319b9c3e6cc7e533f36d4205cc0e17b53c3ca66ade09681f4287e"
+    },
+    {
+      "path": "utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "utils/masking.py",
+      "bytes": 832,
+      "sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef"
+    },
+    {
+      "path": "utils/metrics.py",
+      "bytes": 866,
+      "sha256": "743a63a7d2661c994027bdbf5bffe8a2892e5ca381b9b319d5e0fb2715cf53ff"
+    },
+    {
+      "path": "utils/timefeatures.py",
+      "bytes": 4369,
+      "sha256": "319b3da2ef15ccae95162b1b4f4a9a0b0da63fa0062a7f6006a06dd567258d85"
+    },
+    {
+      "path": "utils/tools.py",
+      "bytes": 3396,
+      "sha256": "0beca0c862392b5d58d19912daf287e1da9df16b4d5c30f1fcd681ac77befed2"
+    }
+  ]
+}

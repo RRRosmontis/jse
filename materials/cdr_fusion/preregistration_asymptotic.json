@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0-development-synthetic-only",
+  "date": "2026-11-22",
+  "method": "CDR-CMB / raw signed-max circular moving-block bootstrap",
+  "status": "reviewed_for_synthetic_core_and_smoke_only_no_real_replay_or_new_period",
+  "guarantee": "fixed-terminal asymptotic only; distribution_free=false; finite_sample=false; anytime=false",
+  "exact_branch_evidence": "v1/v2 all-zero, adversarial inconclusive and stop_for_infeasibility results remain unchanged",
+  "daily_arrays": {
+    "axes": ["date", "layer", "dose"],
+    "layers": 12,
+    "dose_grid": [0.0, 0.25, 0.5, 0.75, 1.0],
+    "positive_cells": 48,
+    "rows_per_complete_date": 198,
+    "row_weight": "1/(3*22*3)",
+    "X": "zero-filled per-seed paired absolute-error difference; never absolute error of seed-mean prediction",
+    "R": "q/cap envelope for audit only, never an SE",
+    "row_count": "support audit only, not independent sample size",
+    "active_weight": "q>0 and abs(direction)>1e-12",
+    "missing_rows": "reject; never renormalize within a date",
+    "resampling": "whole date vectors with X/R/support/active and all layers/doses shared"
+  },
+  "main_method": {
+    "name": "raw signed-max CMB",
+    "block_length_days": 14,
+    "B_real": 9999,
+    "B_debug": 199,
+    "seed_primary": 20261125,
+    "seed_secondary_stability": 20261126,
+    "chunk_size": 128,
+    "centering": "observed sample mean",
+    "q_safe": "95% signed-max of mean-mean_star across all 48 positive-dose cells",
+    "q_harm": "95% signed-max of mean_star-mean across all 48 positive-dose cells",
+    "UCB": "mean+q_safe (raw contribution units)",
+    "LCB": "mean-q_harm (raw contribution units)",
+    "quantile_rank": "ceil((B+1)*0.95) 1-based order statistic",
+    "dose_zero": "structurally excluded from max and deterministic zero",
+    "sequence": "reuse cdr_v2 fixed_sequence_decisions; safe low-to-high, harm high-to-low, first failure stop",
+    "safe_rule": "UCB<=0; non-inferiority, not strict improvement",
+    "harm_rule": "LCB>0",
+    "joint_claim": "asymptotic safe and harm each at most 5% family error; joint at least 90%, not exact",
+    "argmax_baseline": "allowed only with the same full-48 simultaneous bounds"
+  },
+  "degeneracy": {
+    "diagnostic_only": "Newey-West HAC with Bartlett weights and M=14; not a denominator in raw main",
+    "absolute_lrv_tolerance": 1e-12,
+    "relative_lrv_tolerance": "1e-8*max(gamma0,1e-12)",
+    "zero_or_near_zero_coordinate": "no safe/harm rejection at that coordinate; stop the relevant sequence; do not delete it from raw max",
+    "constant_nonzero_coordinate": "no claim despite nonzero mean",
+    "structural_zero_occupancy": "zero deviation remains in full-48 max; layer cannot claim",
+    "all_coordinates_degenerate": "whole branch no-decision",
+    "nonfinite_bootstrap_or_q": "whole unit numerically_unstable/local",
+    "missing_NA": "never structural zero"
+  },
+  "numerical_stability": {
+    "two_seeds_required_for_real": true,
+    "criterion": "both q relative differences<=0.02 using denominator max(1e-6,abs(q_primary)), and identical layer doses/reasons",
+    "failure": "numerically_unstable/local; no increasing B or changing seed until significant"
+  },
+  "studentized_ablation": {
+    "role": "secondary only; never used to rescue main non-significance",
+    "method": "CMB14 with Newey-West M=14 recomputed inside every bootstrap",
+    "original_any_SE_zero": "whole studentized full-48 run no-decision",
+    "any_bootstrap_SE_star_zero_for_original_positive_SE": "whole studentized run no-decision/q=infinity",
+    "forbidden": ["set 0/0 to zero", "drop replicates", "epsilon SE floor", "dynamic coordinate removal"],
+    "sensitivities": ["CMB block length 7/28", "stationary bootstrap mean length14", "HAC-Gaussian", "vector residual AR-sieve"]
+  },
+  "simulation_gate": {
+    "smoke": "20 outer, B=99; implementation checks only, no coverage claim",
+    "screening": "1000 outer, B_sim=199 on all preregistered conditions",
+    "key_boundary_repetitions": 10000,
+    "key_boundary_conditions": ["null_boundary", "all_safe", "all_unsafe", "AR_0.85"],
+    "n_days": 350,
+    "full_dimension": 48,
+    "fwer_acceptance": "under valid iid/AR<=.6: safe and harm Wilson upper<=.08, joint Wilson upper<=.15",
+    "strong_effect": "exact absolute layer-conditional paired MAE risk at lambda_min>=0.5 kgCO2/MWh in the designated strong DGP; zero-filled contribution equals occupancy times this risk",
+    "strong_power_acceptance": "predefined safe/harm non-vacuity power Wilson lower>=.80",
+    "zero_effect": "active coverage=0 and no harm claims",
+    "non_vacuity_required": true,
+    "invalid_conditions": "long memory, drift, informative missing and repeated looks are reported as failures/boundaries, not used for selection"
+  },
+  "real_replay_gate": {
+    "requires_simulation_GO": true,
+    "2023": "development only; all 363 days plus same-350-day exact-comparability audit",
+    "2024": "retrospective development only",
+    "minimum_2023_active_coverage": 0.10,
+    "minimum_countries_with_nonzero_active": 2,
+    "minimum_2024_fixed_gain_retention_point": 0.25,
+    "retention_denominator": "G_fixed>1e-6 else NA; always report absolute gain and paired CI",
+    "failure": "stop; no new period and no retuning of block length/B/cap/model"
+  },
+  "new_period": {
+    "requires_real_replay_gate": true,
+    "calibration": "2025 complete available year, one label read after all predictions/features/manifest hashes",
+    "test": "2026-01-01 through 2026-10-31 fixed disjoint period; no full-calendar-year claim and no later tail under same certificate",
+    "model_generation": "one actual trained artifact generation using labels only through 2024 for both 2025 and 2026; weights/scaler/gates/config/cutoff/seeds hashed",
+    "test_protocol": "freeze 2025 certificate then complete 2026 pre-label predictions/manifest and one test-label read; no recalibration/model selection",
+    "historical_blindness": "hash receipts alone do not prove untouched historical data; disclose actual access"
+  },
+  "required_real_baselines": ["local", "direct_C", "fixed_R_02", "pressure_fixed_alpha", "mono", "online_hedge", "binary_LTT", "global", "v1_CDR_H", "v2_Bentkus"],
+  "required_ablations": ["raw_unstudentized_vs_studentized_if_valid", "per_cell_asymptotic", "block_7_28", "nonoverlapping_macroblock", "missing_only", "recency_only", "q_none", "safe_only", "invalid_no_center", "invalid_no_max", "invalid_row_bootstrap"],
+  "outputs": ["daily_arrays.npz+hashes", "cmb_certificate.json", "cmb_cells.csv", "bootstrap_signed_max.npz", "predictions", "scores/contrasts/daily_errors", "receipts", "environment/input/output hashes"]
+}

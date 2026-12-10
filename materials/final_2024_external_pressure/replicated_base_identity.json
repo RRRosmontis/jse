@@ -1,0 +1,27 @@
+{
+  "base_model_identity": "replicated_base_strict",
+  "original_frozen_C_reproduced": false,
+  "natural_predictions_are_original_frozen": false,
+  "tasks": 9,
+  "total_rows": 3294,
+  "overall_max_abs": 78.62527910106371,
+  "overall_mean_abs": 1.234478599074778,
+  "strict_failure": {
+    "rows": 366,
+    "max_abs": 6.940396164062513,
+    "mean_abs": 0.8557862248440358,
+    "max_tol": 0.001,
+    "mean_tol": 0.0001,
+    "passed": false
+  },
+  "legacy_failure": {
+    "max_abs": 3.812522534247133,
+    "mean_abs": 0.3864925568055408,
+    "max_tolerance": 0.001,
+    "mean_tolerance": 0.0001,
+    "passed": false,
+    "old_prediction_sha256": "d3551d6806a6382f1cf19d9ea27832a9b5d50747b03451495c44e145cd86f4db",
+    "new_prediction_sha256": "0cc9a3049f64756e51cba6c1992b3b209d0eab318f4bdb52f2cedbbc913e6529"
+  },
+  "labels_read": false
+}

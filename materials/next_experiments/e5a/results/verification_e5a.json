@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "input_hashes": {
+    "materials/final_2024_completion_candidate/completion_provenance.csv": "58f5d9a5eb9477d2c9577842db82097bfe6f86cbec2a38bff1fe2bd35076eeb3",
+    "materials/final_2024_completion_candidate/daily_local_inputs_2024_candidate.csv": "ad4192e63796e90358178c7739b6d037207c5f9aff8cd6edf57c5d871732c4cb",
+    "materials/final_2024_inputs/daily_incoming_flow_utc_mwh_2024.csv": "08b9647736780f50deaed74dc837d301afc4b8b9f204375b1b6ec7475f0092fa",
+    "materials/final_2024_inputs/daily_local_inputs_2024.csv": "8dca17b0d379a8f2bf6feca12df79b17c658ef98f45d4d353be5095a0fcb4f94",
+    "materials/final_2024_inputs/manifest_2024.json": "683d99b604e183ad214a0f440de9817323f1d9c5cd4e78fb547322f3dc423537",
+    "materials/实验交接_20261120/研究实施/创新实验工程/data_readiness/20261109/prepared_v1/daily_incoming_flow_utc_mwh.csv": "5ff7ee68b67765c0de4ea65581fc1e46e6cc929950cd376dc07e32e5c88d98ae",
+    "materials/实验交接_20261120/研究实施/创新实验工程/data_readiness/20261109/prepared_v1/daily_local_inputs.csv": "d7cdb146fd41a56fa6a6ce3f72ab7f9513b0e9d6f614db6072a589a9d20c5a36",
+    "materials/实验交接_20261120/研究实施/创新实验工程/data_readiness/20261109/prepared_v1/features_clean.csv": "e864b35d72fd437756d8c3eec0534c8acd90f60b5c4345a45283b5b1eb5acebd"
+  },
+  "coverage_hash": "f9120ff2cfaee1981f5f62317f1895e05a931448595b7b8bb6ad0dcec2908012",
+  "local_rows_history_2024": [
+    5478,
+    1098
+  ],
+  "flow_rows_history_2024": [
+    1826,
+    366
+  ],
+  "features_rows": 5355,
+  "completion_filled_total": 869,
+  "provenance_rows": 869,
+  "quality_rows": 573,
+  "flow_quality_rows": 108,
+  "sync_rows": 18,
+  "publication_first_release_available": false,
+  "role": "final_archive_quality_audit_not_realtime"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "protocol_sha256": "0e17c2dd9f5304cbb43bc4af24f6bd2a5b75b1d524441a1ed1b376df2d1233cc",
+  "script_sha256": "3a96f26ca1fc4362ff8b4595d32d0c3db692229f8ef9150b522ea5b162cde160",
+  "verification_sha256": "08a30cbacb6c40141d7b02c55ed743693c3859ba421c0a25ed0a78f65020fc99",
+  "evidence_role": "retrospective_strong_baselines_2024",
+  "output_hashes": {
+    "e1b_absolute_mae.csv": "8ad62deffc92373cf6163e09e667b6a3305f517e059e80d97537bde1da0273fe",
+    "e1b_contrasts.csv": "ca4ec12c0208e722c9dc0995f96063da6e2dda8cb3fabcaedf724e08393e1d60",
+    "e1b_model_selection.json": "98d3d3281489fa7707011895e0308efb6deb428303a8e66f4aafcacd8d63b7c4",
+    "input_hashes.json": "a3fd88ab7fab2e73e7935d7ad47e0a086cc3646a51a32bce7932f1520ff6a5ba",
+    "timexer_absolute_context.csv": "1f6f01c8e68f0021431f92928066c47794a78ce119e324e9b5ff454f14ec0a70",
+    "verification_e1b.json": "08a30cbacb6c40141d7b02c55ed743693c3859ba421c0a25ed0a78f65020fc99"
+  }
+}

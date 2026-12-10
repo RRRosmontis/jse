@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-07",
+ "e15_verdict": "partial_unstable",
+ "evidence": {
+  "timexer_2023_norm": [
+   -0.1527,
+   -0.33,
+   -0.0132
+  ],
+  "timexer_2024_norm": [
+   -0.0172,
+   -0.0265,
+   -0.0063
+  ],
+  "msgnet_2023_norm": [
+   -0.2609,
+   -0.376,
+   0.1735
+  ],
+  "msgnet_2024_norm": [
+   0.0092,
+   -0.0302,
+   0.0437
+  ],
+  "msgnet_2022_norm": [
+   -0.0145,
+   -0.3077,
+   0.2643
+  ],
+  "timexer_2022_norm": [
+   0.1583,
+   -0.0021,
+   0.3625
+  ]
+ },
+ "identification_limits": [
+  "FRA 2024: 0 days in hi1&lo3 cell -> contrast undefined",
+  "DEU 2024: 3 days in hi1&hi3 cell vs 101 in hi1&lo3",
+  "X1 non-stationary across years (DEU 0.09->0.16, BEL 0.14->0.30, FRA 0.04->0.02)"
+ ],
+ "decisions": {
+  "E16_gating": "NOT pursued: state->gain mapping unstable across backbone/year and key cells unidentified; a gating rule would repeat the post-hoc selection the paper criticizes",
+  "E17_synthetic": "proceed: mechanism illustration independent of 3-country identification",
+  "E18_external": "proceed as falsification check: do X1/X3 align with E14 label-level gains"
+ }
+}

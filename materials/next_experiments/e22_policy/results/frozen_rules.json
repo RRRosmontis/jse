@@ -1,0 +1,84 @@
+{
+  "rules": {
+    "msgnet__natural__0": {
+      "backbone": "msgnet",
+      "training": "natural",
+      "cost": 0,
+      "recency_lt": 29,
+      "missing_lt": 1.01,
+      "coverage": 1.0,
+      "objective": 54.072724034922445
+    },
+    "msgnet__natural__0.1": {
+      "backbone": "msgnet",
+      "training": "natural",
+      "cost": 0.1,
+      "recency_lt": 29,
+      "missing_lt": 1.01,
+      "coverage": 1.0,
+      "objective": 54.17272403492245
+    },
+    "msgnet__augmented__0": {
+      "backbone": "msgnet",
+      "training": "augmented",
+      "cost": 0,
+      "recency_lt": 29,
+      "missing_lt": 1.01,
+      "coverage": 1.0,
+      "objective": 54.337322500197295
+    },
+    "msgnet__augmented__0.1": {
+      "backbone": "msgnet",
+      "training": "augmented",
+      "cost": 0.1,
+      "recency_lt": 29,
+      "missing_lt": 1.01,
+      "coverage": 1.0,
+      "objective": 54.43732250019729
+    },
+    "timexer__natural__0": {
+      "backbone": "timexer",
+      "training": "natural",
+      "cost": 0,
+      "recency_lt": 0,
+      "missing_lt": 0,
+      "coverage": 0.0,
+      "objective": 51.70159568947388
+    },
+    "timexer__natural__0.1": {
+      "backbone": "timexer",
+      "training": "natural",
+      "cost": 0.1,
+      "recency_lt": 0,
+      "missing_lt": 0,
+      "coverage": 0.0,
+      "objective": 51.70159568947388
+    },
+    "timexer__augmented__0": {
+      "backbone": "timexer",
+      "training": "augmented",
+      "cost": 0,
+      "recency_lt": 29,
+      "missing_lt": 1.01,
+      "coverage": 1.0,
+      "objective": 51.54124240049398
+    },
+    "timexer__augmented__0.1": {
+      "backbone": "timexer",
+      "training": "augmented",
+      "cost": 0.1,
+      "recency_lt": 3,
+      "missing_lt": 1.01,
+      "coverage": 0.908005676600718,
+      "objective": 51.6407430768036
+    }
+  },
+  "fit_year": 2023,
+  "evaluation_year": 2024,
+  "estimand": "22 fixed scenarios equally weighted, equal country and seed; primary cost zero",
+  "bootstrap": {
+    "block": 14,
+    "draws": 2000,
+    "seed": 20261105
+  }
+}

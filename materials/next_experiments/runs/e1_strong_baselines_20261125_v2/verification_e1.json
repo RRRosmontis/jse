@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "checks": {
+    "protocol_frozen": true,
+    "input_hashes": {
+      "per_seed_predictions": {
+        "path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/final_2024_results/predictions_per_seed_frozen.csv",
+        "sha256": "ea0be7e111ce0441434b7846f6e628d1231f78508985832e771d17de86314967",
+        "bytes": 256833
+      },
+      "labels": {
+        "path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/实验交接_20261120/核查资料/econ.csv",
+        "sha256": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923",
+        "bytes": 4693603
+      },
+      "stack_training": {
+        "path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/cdr_fusion/replay_v1_all_units/data/dev/msgnet__natural__validation.csv",
+        "sha256": "62bf4fe0c2747b8ff26816da4587fd7a72479adcceca6ba98063677080c46077",
+        "bytes": 10161260
+      },
+      "prior_scores": {
+        "path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/final_2024_results/scores_2024.json",
+        "sha256": "dffd81aeb87dfe7d371d77252d7fb27746013eaef804a7b05299155a6c2e432e",
+        "bytes": 17383
+      },
+      "prior_baseline_results": {
+        "path": "/mnt/A/documents/edu/papers/9_系统工程学报/materials/final_2024_secondary_results/frozen/baseline_intervals_secondary_2024.csv",
+        "sha256": "06c00a4ba04c316206aab78fd78fc6ec1a74cd360af8ba96931212bcc2c8856f",
+        "bytes": 14647
+      }
+    },
+    "prediction_rows": 3294,
+    "alpha_by_country": {
+      "BEL": 0.55,
+      "DEU": 0.45,
+      "FRA": 0.45
+    },
+    "alpha_constant_within_country": true,
+    "country_date_rows": 1098,
+    "stack_fit_rows": {
+      "FRA": 1083,
+      "DEU": 1083,
+      "BEL": 1083
+    },
+    "prior_R_minus_L_reproduced": {
+      "difference": -0.9138932070333715,
+      "ci95": [
+        -1.484995471391316,
+        -0.3801705306640787
+      ]
+    },
+    "baseline_reproduction": {
+      "latest_equal_country_mae": 24.432396178479053,
+      "weekly_equal_country_mae": 29.419649261229505
+    },
+    "stack_box_not_binding": true,
+    "high_carbon_training_p90_all_empty": true,
+    "required_metrics_finite": true,
+    "family_names": [
+      "R-latest",
+      "R-weekly",
+      "R-equal"
+    ],
+    "family_holm": [
+      {
+        "candidate": "R",
+        "reference": "latest",
+        "difference": -1.8678652066059127,
+        "holm_adjusted_p": 0.1839080459770115,
+        "interpretation": "insufficient evidence"
+      },
+      {
+        "candidate": "R",
+        "reference": "weekly",
+        "difference": -6.855118289356368,
+        "holm_adjusted_p": 0.0014992503748125937,
+        "interpretation": "supports R improvement"
+      },
+      {
+        "candidate": "R",
+        "reference": "equal",
+        "difference": 0.015676727874369703,
+        "holm_adjusted_p": 0.5112443778110944,
+        "interpretation": "insufficient evidence"
+      }
+    ],
+    "stack_secondary": [
+      {
+        "candidate": "R",
+        "reference": "stack",
+        "country": "equal_country_mean",
+        "difference": -8.91069473397701,
+        "ci95_low": -11.82611102074705,
+        "ci95_high": -5.974323211579901,
+        "p_value_unadjusted": 0.0004997501249375312,
+        "inference_role": "secondary descriptive comparator; not in the Holm family"
+      }
+    ],
+    "label_flag_F_count": 1
+  }
+}

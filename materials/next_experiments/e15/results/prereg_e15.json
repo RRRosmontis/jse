@@ -1,0 +1,47 @@
+{
+  "frozen_on": "2023",
+  "indicators": {
+    "X1": "sum_e flow_{e->j,s} / load_{j,s}, s = target day D-2",
+    "X2": "sum_e flow_{e->j,s} * (CI_e,s - CI_j,s) / load_{j,s}",
+    "X3": "X2 - ridge(X2 ~ local CI lags 1/2/3/7/14/28); fit 2019-2021 for 2022 days, fit 2019-2022 for 2023-2024 days"
+  },
+  "terciles_2023_per_country": {
+    "FRA": {
+      "x1": [
+        0.028513168520398282,
+        0.04580045439233272
+      ],
+      "x3": [
+        -0.32667238864512754,
+        2.4584841908434356
+      ]
+    },
+    "DEU": {
+      "x1": [
+        0.10680915956803805,
+        0.17002055300584296
+      ],
+      "x3": [
+        -20.517250760426418,
+        -2.296781605706011
+      ]
+    },
+    "BEL": {
+      "x1": [
+        0.1712008302183003,
+        0.23915734045563317
+      ],
+      "x3": [
+        -10.081166456866237,
+        5.934790061343983
+      ]
+    }
+  },
+  "primary_contrast": "2024: mean cross | X1 high & X3 high  -  mean cross | X1 high & X3 low; cross = |R_cross-y|-|R_LL-y|; per-country then equal-weight; 14-day circular block bootstrap 2000; hypothesis: diff < 0",
+  "secondary": [
+    "X1 high vs low (main exposure effect)",
+    "3x3 grid cell means",
+    "leave-one-country-out",
+    "2022/2023 with frozen thresholds"
+  ]
+}

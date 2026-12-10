@@ -1,0 +1,96 @@
+{
+  "role": "sensitivity only; does not alter primary family",
+  "block_lengths": {
+    "7": [
+      {
+        "candidate": "R",
+        "reference": "latest",
+        "difference": -1.8678652066059127,
+        "ci95_low": -3.6547807035007507,
+        "ci95_high": 0.10555625702408544,
+        "p_value_unadjusted": 0.050974512743628186
+      },
+      {
+        "candidate": "R",
+        "reference": "weekly",
+        "difference": -6.855118289356368,
+        "ci95_low": -9.59601802046551,
+        "ci95_high": -4.5489018386477875,
+        "p_value_unadjusted": 0.0004997501249375312
+      },
+      {
+        "candidate": "R",
+        "reference": "equal",
+        "difference": 0.015676727874369703,
+        "ci95_low": -0.027876008728739746,
+        "ci95_high": 0.055809954028864066,
+        "p_value_unadjusted": 0.4802598700649675
+      }
+    ],
+    "28": [
+      {
+        "candidate": "R",
+        "reference": "latest",
+        "difference": -1.8678652066059127,
+        "ci95_low": -4.004747336759485,
+        "ci95_high": 0.48695137266388605,
+        "p_value_unadjusted": 0.11694152923538231
+      },
+      {
+        "candidate": "R",
+        "reference": "weekly",
+        "difference": -6.855118289356368,
+        "ci95_low": -10.006844311110498,
+        "ci95_high": -3.9026244015598297,
+        "p_value_unadjusted": 0.0004997501249375312
+      },
+      {
+        "candidate": "R",
+        "reference": "equal",
+        "difference": 0.015676727874369703,
+        "ci95_low": -0.03363739317572365,
+        "ci95_high": 0.07155403887167652,
+        "p_value_unadjusted": 0.5562218890554723
+      }
+    ]
+  },
+  "seed_mean_aggregation": {
+    "R-latest": {
+      "difference": -2.2676250117520707,
+      "ci95_low": -4.318089749964316,
+      "ci95_high": -0.11846152894284481
+    },
+    "R-weekly": {
+      "difference": -7.2548780945025255,
+      "ci95_low": -9.903910834607196,
+      "ci95_high": -4.687902566476832
+    },
+    "R-equal": {
+      "difference": 0.017491672846958867,
+      "ci95_low": -0.028517482145700473,
+      "ci95_high": 0.06873743702943752
+    }
+  },
+  "thresholds": {
+    "FRA": {
+      "training_2019_2023_p90": 109.58020367,
+      "within_2024_p90": 39.852370475,
+      "within_2024_top_decile_dates": 37
+    },
+    "DEU": {
+      "training_2019_2023_p90": 591.0171316,
+      "within_2024_p90": 361.60987845,
+      "within_2024_top_decile_dates": 37
+    },
+    "BEL": {
+      "training_2019_2023_p90": 303.10243979,
+      "within_2024_p90": 146.43704325,
+      "within_2024_top_decile_dates": 37
+    }
+  },
+  "mase_denominator_lag7": {
+    "FRA": 14.630089357792643,
+    "DEU": 115.6242107526756,
+    "BEL": 55.8176832939855
+  }
+}

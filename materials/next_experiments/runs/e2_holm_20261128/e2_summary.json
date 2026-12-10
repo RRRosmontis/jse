@@ -1,0 +1,21 @@
+{
+  "contrast": "normalized R_cross - R_LL_common",
+  "family": "3 countries, Holm m=3",
+  "pooled": {
+    "observed": -0.015535568007114092,
+    "p_raw": 0.0009995002498750624,
+    "note": "descriptive; not part of the 3-country Holm family"
+  },
+  "e2a_reconstruction_max_delta": 0.0,
+  "bootstrap": {
+    "block_days": 14,
+    "draws": 2000,
+    "seed": 20261105
+  },
+  "input_hashes": {
+    "next_experiments/runs/e1_strong_baselines_20261125_v2/errors_seed_averaged_e1.csv": "14f303c1e668c8b8eaa5107dfec539223bad91ec1dac9f15ec05ff11b911901f",
+    "next_experiments/e2a/inputs/predictions_per_seed_frozen.csv": "ea0be7e111ce0441434b7846f6e628d1231f78508985832e771d17de86314967"
+  },
+  "protocol_sha256": "a4f0aa87f6f68850944450342421452e6ca1f2878aa3e22d422ed6864fb07732",
+  "script_sha256": "1d818c23de19f625b79a21498c9e11eeb684ddae7916bd8a19c007474a4a399b"
+}

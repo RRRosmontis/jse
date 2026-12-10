@@ -1,0 +1,132 @@
+% 《系统工程学报》论文投稿稿（方法论纠偏重构版）
+% XeLaTeX + xeCJK；版式依据本刊模板移植
+\documentclass[10pt,onecolumn,twoside,a4paper]{article}
+\usepackage{xeCJK}
+% 字体守卫: 不同 TeX Live 环境可能缺 Fandol / tex-gyre, 缺失时回退到系统字体,
+% 避免 xelatex 在 nonstopmode 下继续运行而把 ASCII 字符落在空字体上.
+\IfFontExistsTF{FandolSong-Regular.otf}{%
+  \setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolHei-Regular.otf,ItalicFont=FandolKai-Regular.otf]
+  \setCJKfamilyfont{song}{FandolSong-Regular.otf}[BoldFont=FandolHei-Regular.otf]
+  \setCJKfamilyfont{hei}{FandolHei-Regular.otf}
+  \setCJKfamilyfont{kai}{FandolKai-Regular.otf}
+  \setCJKfamilyfont{fs}{FandolFang-Regular.otf}
+  \setCJKmonofont{FandolFang-Regular.otf}
+}{%
+  \setCJKmainfont{Noto Serif CJK SC}[BoldFont=Noto Sans CJK SC,ItalicFont=Noto Serif CJK SC]
+  \setCJKfamilyfont{song}{Noto Serif CJK SC}
+  \setCJKfamilyfont{hei}{Noto Sans CJK SC}
+  \setCJKfamilyfont{kai}{Noto Serif CJK SC}
+  \setCJKfamilyfont{fs}{Noto Serif CJK SC}
+  \setCJKmonofont{Noto Sans CJK SC}
+}
+\IfFontExistsTF{TeX Gyre Termes}{%
+  \setmainfont{TeX Gyre Termes}%
+}{%
+  \IfFontExistsTF{Latin Modern Roman}{\setmainfont{Latin Modern Roman}}{}%
+}
+\usepackage{fancyhdr}
+\usepackage{array,booktabs,tabularx,multirow,makecell}
+\usepackage{amsmath,amsfonts,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{indentfirst}
+\usepackage{amsthm}
+\usepackage{titlesec}
+\usepackage[font=small,labelfont=bf,labelsep=none]{caption}
+\usepackage[sort]{cite}
+\usepackage{url}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{positioning,fit,calc,arrows.meta,bending}
+
+% 出版信息由编辑部填写，投稿时保留占位符
+\def\Y{xxxx}\def\CM{xx}\def\EM{xxxx}
+\def\Vol{xx}\def\No{x}\def\ZNo{113}
+
+% 本刊版心、行距和标题层级
+\linespread{1.3}
+\setlength{\voffset}{0pt}\setlength{\topmargin}{0pt}\setlength{\headsep}{3mm}
+\setlength{\headheight}{26.25003pt}\addtolength{\topmargin}{-14.25003pt}
+\setlength{\textheight}{240mm}\setlength{\textwidth}{170mm}
+\setlength{\hoffset}{3pt}\setlength{\parskip}{1pt}
+\setlength{\columnsep}{7mm}\setlength{\arraycolsep}{1pt}
+\setlength{\parindent}{2em}
+\renewcommand{\baselinestretch}{1.25}
+\setlength{\emergencystretch}{2em}
+\setcounter{page}{1}
+
+\title{\huge{\CJKfamily{hei}外部信息增量还是集成幻觉？\\跨境电力碳强度预测的多层归因框架与实证检验}}
+% TODO: 投稿前由作者填写真实姓名、单位、基金与通信作者信息, 替换全部占位符
+\author{{\Large{\CJKfamily{song}ChatGPT\textsuperscript{1}, Kimi\textsuperscript{2}, DeepSeek\textsuperscript{3*}}}\\[4pt]
+{\small （1. OpenAI; 2. Moonshot; 3. DeepSeek）}}
+\date{}
+
+\fancypagestyle{plain}{\fancyhf{}
+\lhead{\small 第~\Vol~卷 第~\No~期\\{\Y~年~\CM~月}}
+\chead{\centering\small 系~~统~~工~~程~~学~~报\\\small JOURNAL OF SYSTEMS ENGINEERING}
+\rhead{\small Vol.~\Vol~No.~\No\\{\EM~\Y}}
+\lfoot{}\cfoot{}\rfoot{}
+\renewcommand{\headrule}{\hrule height0.4pt width\headwidth\vskip1.0pt\hrule height0.4pt width\headwidth\vskip-2pt}}
+\pagestyle{plain}\fancyhf{}
+\fancyhead[RE]{\small\CJKfamily{song}\vspace{3ex}第~\Vol~卷~~~}
+\fancyhead[CE]{\small\CJKfamily{song}系~~统~~工~~程~~学~~报}
+\fancyhead[LE,RO]{~~~\small\thepage~~~}
+\fancyhead[CO]{\small\CJKfamily{song}跨境电力碳强度预测的集成幻觉检验}
+\fancyhead[LO]{\small\CJKfamily{song}~~~第~\No~期}
+\lfoot{}\cfoot{}\rfoot{}
+
+\renewcommand{\figurename}{图}\renewcommand{\tablename}{表}
+\renewcommand{\refname}{\normalsize{\CJKfamily{hei}参考文献:}}
+\newtheoremstyle{mystyle}{3pt}{3pt}{}{\parindent}{\bfseries}{}{5mm}{}
+\theoremstyle{mystyle}
+\newtheorem{Thm}{\normalsize{\CJKfamily{hei}命题}}
+\newtheorem{Def}{\normalsize{\CJKfamily{hei}定义}}
+\newtheorem{Rem}{\normalsize{\CJKfamily{hei}注}}
+\newcommand{\supercite}[1]{\textsuperscript{\cite{#1}}}
+\newcommand{\bitabcaption}[2]{\caption{#1}\par\vspace{-2pt}\caption*{Table~\thetable~~#2}}
+\newcommand{\bitafigcaption}[2]{\caption{#1}\par\vspace{-2pt}\caption*{Figure~\thefigure~~#2}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\given}{\,|\,}
+\allowdisplaybreaks
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.92}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.85}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+
+\begin{document}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-3pt}{3pt}{\normalfont\large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-2pt}{2pt}{\normalfont\normalsize\bfseries}}
+\makeatother
+\setlength{\oddsidemargin}{-.5cm}\setlength{\evensidemargin}{-.5cm}
+\setlength{\textwidth}{17.00cm}
+\maketitle
+\begingroup
+\renewcommand\thefootnote{}
+\footnotetext{\footnotesize 收稿日期: ××××-××-××; 修回日期: ××××-××-××.\newline
+基金项目: ×××科学基金资助项目(××××××××).\newline
+通信作者: ×××, E-mail: ×××@×××.edu.cn.}
+\endgroup
+\input{sections_new/frontmatter}
+
+\vspace{2mm}
+\CJKfamily{song}
+\fontsize{10.5bp}{12.9bp}\selectfont
+
+\input{sections_new/introduction}
+\input{sections_new/related_work}
+\input{sections_new/framework}
+\input{sections_new/data}
+\input{sections_new/results}
+\input{sections_new/discussion}
+\input{sections_new/references}
+
+\vspace{2em}
+\noindent{\normalsize{\CJKfamily{hei}作者简介: }}
+{\CJKfamily{song}×××(19××—), 男, ××省××市人, 教授, 博士生导师, 研究方向为××××××, E-mail: ×××@×××.edu.cn; ×××(19××—), 男, ××省××市人, 博士研究生, 研究方向为××××××.}
+
+\input{sections_new/appendix}
+\clearpage
+\end{document}

@@ -1,0 +1,30 @@
+{
+  "protocol_sha256": "46836be8c2cf82b30b404e6d1362276451634756994de2eb79353fc0ae7d46de",
+  "script_sha256": "3f9a4037f265540892ccfa6344cd863fae36c4b5ad17a4bb0182c65f18d217fa",
+  "inputs": {
+    "file_hashes": {
+      "next_experiments/runs/e1_strong_baselines_20261125_v2/errors_seed_averaged_e1.csv": "14f303c1e668c8b8eaa5107dfec539223bad91ec1dac9f15ec05ff11b911901f",
+      "next_experiments/runs/e1_strong_baselines_20261125_v2/predictions_e1_2024.csv": "4218bd0babba5283a6ceb20bab780308151dd1dd2b002260b439d80c3ebaeb0a",
+      "实验交接_20261120/核查资料/econ.csv": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923",
+      "final_2024_inputs/daily_local_inputs_2024.csv": "8dca17b0d379a8f2bf6feca12df79b17c658ef98f45d4d353be5095a0fcb4f94",
+      "final_2024_inputs/daily_incoming_flow_utc_mwh_2024.csv": "08b9647736780f50deaed74dc837d301afc4b8b9f204375b1b6ec7475f0092fa",
+      "next_experiments/e2a/inputs/predictions_per_seed_frozen.csv": "ea0be7e111ce0441434b7846f6e628d1231f78508985832e771d17de86314967",
+      "next_experiments/inputs/remote_pressure_method_predictions_20261125.tar.gz": "662d32017431605120aa1724c0c9b4013a28bcf576c2758ec8d5efade23734ad"
+    },
+    "e2a_l2_manifest_sha256": "95a5d7abd106dce2f3b19779ae916bfb3bbe8b87c8e46b2c99a4e3842a063685",
+    "e2a_l2_file_count": 9
+  },
+  "e2a_reconstruction_max_abs_delta": 0.0,
+  "checks": {
+    "raw_mae_L": true,
+    "raw_mae_C": true,
+    "raw_mae_R": true,
+    "raw_R_minus_L": true,
+    "raw_local_mix": true,
+    "timexer_raw_mae": true,
+    "e2a_raw_cross_pooled": true,
+    "date_grid": true,
+    "strata_complete": true
+  },
+  "passed": true
+}

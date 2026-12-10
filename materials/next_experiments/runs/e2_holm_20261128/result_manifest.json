@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "verification_sha256": "21845cbec180305939bcbe6be5e0534ffe753b2735112e9691e9a3e7de7f30b8",
+  "output_hashes": {
+    "country_holm.csv": "e9bf4148b1e8e56b248baa1a09d43fc2de173ead2d9593f6151e7d05cb5f49ee",
+    "e2_summary.json": "5e8b65b472f4cbbaff63d97eb291dd27e72cff3730ce39e6d53b06ad043a198c",
+    "verification_e2.json": "21845cbec180305939bcbe6be5e0534ffe753b2735112e9691e9a3e7de7f30b8"
+  }
+}

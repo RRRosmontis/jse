@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "exact_set": true,
+  "stale_extra_rejected": true,
+  "input_files": 2849,
+  "input_manifest_sha256": "65f30d4c68098d51f32924b5205852efb0b122eb1c96d4d20798f7c1fccb03f5",
+  "category_counts": {
+    "augmentation": 18,
+    "augmentation_config": 18,
+    "augmentation_history": 18,
+    "dev_alpha_selection": 12,
+    "dev_base": 264,
+    "dev_beta_selection": 12,
+    "dev_config": 12,
+    "dev_gates": 12,
+    "dev_group": 12,
+    "dev_method": 264,
+    "dev_metrics": 12,
+    "dev_protocol": 1,
+    "econ": 1,
+    "ext_axis": 66,
+    "ext_base": 792,
+    "ext_base_sidecar": 792,
+    "ext_config": 12,
+    "ext_identity": 1,
+    "ext_prelabel": 1,
+    "ext_protocol": 1,
+    "ext_wide": 264,
+    "ext_wide_sidecar": 264
+  },
+  "implementation_sha256": {
+    "rq2_mechanism_diagnostics.py": "dce78fa7f638cd9c0bfdc473d01b1935070664df407770eaa4df0a455926a9b0",
+    "test_rq2_mechanism.py": "6dcc818beef1999a725f09c71023a953ee4bc0e0c131b91e965f52f8206c10e2"
+  },
+  "output_sha256": {
+    "paired_contrast_diagnostics.csv": "0c61aaaf8b94232e8747568d918c00f3d4ff00af031674343ab6e4974f2d5306",
+    "alpha_diagnostics.csv": "639279b63227d01611f4e3844d2614685ea24f92be466694d081fec00327290c",
+    "natural_background_by_period.csv": "eec25f7987b4fad21a64d8dfe17c04deff844d2f550aba017cf1dc3c61fd4445",
+    "selection_surface.csv": "f5b9b709d139af931da7ce38f36a5cf7c27a73e1835f5c40c94d3c58814528d2",
+    "selection_vs_external_perturbation.csv": "af35165e49a8216ca7b697f5165aac093b15d4656f1546f401396898f1725e9f",
+    "augmentation_diagnostics.csv": "4300e9ee352bff2bddc0c843ac2a13f09f2ec9198363c16b8a95e64977aa39ab",
+    "post_hoc_constant_alpha_envelope.csv": "292c9fe15ab119fdff2b6a380d9eeec38f320cb989cb8eaf42852383c6d86a82"
+  },
+  "zero_new_acceptance": {
+    "zero_new_tasks": 84,
+    "total_task_block": 108,
+    "per_scenario": {
+      "block1_p101": 12,
+      "block1_p202": 12,
+      "block1_p303": 8,
+      "block3_p101": 4,
+      "block3_p202": 12,
+      "block3_p303": 8,
+      "block7_p101": 12,
+      "block7_p202": 4,
+      "block7_p303": 12
+    },
+    "expected_total": 84,
+    "expected_per_scenario": {
+      "block1_p101": 12,
+      "block1_p202": 12,
+      "block1_p303": 8,
+      "block3_p101": 4,
+      "block3_p202": 12,
+      "block3_p303": 8,
+      "block7_p101": 12,
+      "block7_p202": 4,
+      "block7_p303": 12
+    }
+  },
+  "post_hoc_dimensions": {
+    "selections": 60,
+    "grid_scores": 1260
+  }
+}

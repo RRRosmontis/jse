@@ -1,0 +1,92 @@
+{
+  "version": "2.0.0-development-freeze",
+  "date": "2026-11-22",
+  "method": "CDR-Tri / CDR-Fusion v2",
+  "status": "frozen_for_development_simulation_only_no_new_period_certificate_yet",
+  "primary_unit": "timexer__natural",
+  "secondary_units": ["timexer__augmented", "msgnet__natural", "msgnet__augmented"],
+  "old_data_identity": {
+    "2022": "independent selection for frozen support weights and existing direction/cap",
+    "2023": "development only; never a new v2 confirmatory calibration",
+    "2024": "retrospective development replay only"
+  },
+  "direction": {
+    "inherit_v1": true,
+    "cap_quantile": 0.25,
+    "layers": "country x four reliability bins",
+    "lambda_min": 0.25,
+    "dose_grid": [0.0, 0.25, 0.5, 0.75, 1.0]
+  },
+  "bound": {
+    "name": "Bentkus binomial-tail inversion",
+    "alternative_or_min_after_calibration": false,
+    "common_scale": "C=max_b(upper_b-lower_b); Y_b=(X_b-lower_b)/C",
+    "floor_and_e_constant_required": true,
+    "harm_reflection": "W=-X has bounds -upper<=-X<=-lower; L_X=-U_(-X)"
+  },
+  "family": {
+    "selection_min_occupied_days": 30,
+    "selection_min_rows": 100,
+    "eligible_set_frozen_from_2022": true,
+    "layer_weights": "sqrt(selection_occupied_dates_h), normalized over frozen eligible set only; dates are design support, not asserted independent sample size",
+    "new_period_renormalization": false,
+    "new_period_min_rows": 100,
+    "new_period_min_occupied_blocks": 5,
+    "new_period_unqualified_layers": "local without reallocating their delta"
+  },
+  "safe_branch": {
+    "delta_total": 0.05,
+    "order": "ascending positive doses",
+    "stop": "first UCB>0; never skip a failed dose",
+    "deployment": "last continuously certified safe dose, otherwise zero",
+    "claim": "at least 95% no falsely deployed unsafe safe-prefix dose across layers under assumptions"
+  },
+  "harm_branch": {
+    "delta_total": 0.05,
+    "order": "descending positive doses",
+    "stop": "first LCB<=0; never skip a failed dose",
+    "certificate": "contiguous high-dose suffix with LCB>0",
+    "claim": "at least 95% no non-harmful dose included in certified harmful suffix across layers under assumptions"
+  },
+  "joint_claim": "P(no safe mis-certification and no harm mis-certification)>=0.90 by union bound; not 95% and not conditional on passing conflict audit",
+  "conflict": "overlap of safe prefix and harmful suffix causes audit failure and local fallback",
+  "diagnostic_curves": "for every newly qualified eligible layer compute all four doses; nominal pointwise only, not simultaneous and not gate-certified; never changes deployment",
+  "prospective_power": {
+    "role": "2022 empirical planning gate only; not a future power guarantee",
+    "resampling_unit": "entire 14-day selection macroblock with all dates/scenarios/seeds/weights",
+    "K_grid": [25, 50, 100, 130, 200, 400],
+    "feasible_K": 130,
+    "bootstrap_repetitions": 2000,
+    "seed": 20261123,
+    "success": "final deployed active-dose coverage>=0.10 with no audit conflict",
+    "power_estimate": "fraction of complete frozen-pipeline bootstrap replicates achieving success",
+    "gate": "lower Wilson 95% bound>=0.80",
+    "decisions": {
+      "now_fuse": "some K<=130 passes the gate; freeze one final K before the single new-calibration look",
+      "continue_collection": "no K<=130 passes but K=200 or 400 passes; planning/local-fallback only, not permission for repeated looks on accumulated calibration data",
+      "stop_for_infeasibility": "no K through 400 passes; this is low-power infeasibility, not evidence of harm"
+    },
+    "feasible_horizon": "K=130 is 1820 days/about five years, not a single 2025 year",
+    "alternative": "conditional plug-in empirical joint block distribution after the already selected direction/cap; no unconditional future-power claim",
+    "single_final_look": true,
+    "warning": "K beyond unique 2022 blocks creates no new empirical information; pooled bootstrap does not cover all independent non-identically distributed futures"
+  },
+  "practical_acceptance": {
+    "calibration_active_coverage": "mean over complete certified calibration dates of row-design-weighted I(effective dose>0 and q>0 and abs(direction)>0); incomplete calibration tail excluded",
+    "test_active_coverage": "same numerator on all scored test dates including a final incomplete calendar block; calibration and test reported separately with per-country coverage",
+    "new_calibration_active_coverage_min": 0.10,
+    "fixed_gain_definition": "G_fixed=MAE_local-MAE_fixed_R_02; G_v2=MAE_local-MAE_v2; retention=G_v2/G_fixed only if G_fixed>1e-6, otherwise NA",
+    "new_test_fixed_gain_retention_min": 0.25,
+    "retention_rule": "point-estimate utility threshold; always also report absolute G_v2 and its paired block interval; retention is not part of the 90% statistical theorem",
+    "note": "utility targets, not permissions for post-calibration tuning"
+  },
+  "decision_table": {
+    "now_fuse": "only a continuously certified safe prefix at or above lambda_min; high-dose harm can coexist and remains disabled",
+    "stop_exact_fusion": "per layer only when lambda_min=.25 belongs to the certified harmful suffix; never inferred from high-dose harm alone or low power; other layers unaffected",
+    "continue_collection": "insufficient evidence with a separately pre-budgeted future independent calibration; no repeated look under the current certificate",
+    "stop_for_infeasibility": "Kmax planning power remains insufficient; not a harm certificate",
+    "required_fields": ["safe_min", "harm_min", "max_safe_prefix", "min_harm_suffix", "active_coverage", "K", "Kmax", "reason_code"]
+  },
+  "new_period_protocol": "only after development/prospective gate: freeze spec/code/K -> read new calibration labels once -> freeze certificate/hash -> complete disjoint test predictions/pre-label manifest -> read test labels once",
+  "asymptotic_extension": "not part of this finite-sample preregistration; requires separate protocol and can never be called distribution-free"
+}

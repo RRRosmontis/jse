@@ -1,0 +1,37 @@
+{
+  "status": "exploratory",
+  "evidence_role": "semi_synthetic_policy_simulation_not_real_revocation",
+  "real_revocation": false,
+  "layer": "FRA|2",
+  "dose": 0.25,
+  "blocks": 25,
+  "reps": 5000,
+  "noise": "Uniform(-R,R)",
+  "pilot_v1": "archived Gaussian-noise pilot",
+  "files": {
+    "e6a_revocation_v1.json": {
+      "sha256": "58d3f661831580e2bf175bd35664917e66955f94d210a2e68bd6cf16227cb4cc",
+      "bytes": 2281
+    },
+    "e6a_revocation.py": {
+      "sha256": "2a0ed0f2a313bf7b20a89c1db3dc58f12cc3487095b8e67009c0abb284f7c2c6",
+      "bytes": 7700
+    },
+    "results/policy_summary.csv": {
+      "sha256": "cbb079ed83be900a12a728fa0c53d23ff932636a6f2ce7848f877b7560a375e2",
+      "bytes": 696
+    },
+    "results/block_stream_example.csv": {
+      "sha256": "e1931c0424262368baaabd8d2b97849f3e97a6cbb25e577db29ec5bd24c3a572",
+      "bytes": 1474
+    },
+    "results/verification_e6.json": {
+      "sha256": "560913a6425bd78132339c04f69bca6fe49ddf7f89c850f10d8bbb99171ebede",
+      "bytes": 553
+    },
+    "results/run_manifest.json": {
+      "sha256": "07934a365595e60cf5739c3ab760cd4c724cb8e120afa52fa3941c0e9b9b7912",
+      "bytes": 563
+    }
+  }
+}

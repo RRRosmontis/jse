@@ -1,0 +1,2752 @@
+{
+  "alpha_harm": {
+    "BEL|0": 0.004614975527739136,
+    "BEL|1": 0.004614975527739136,
+    "BEL|2": 0.00395401887744505,
+    "BEL|3": 0.004614975527739136,
+    "DEU|0": 0.004614975527739136,
+    "DEU|1": 0.004614975527739136,
+    "DEU|2": 0.001477463169388151,
+    "DEU|3": 0.004614975527739136,
+    "FRA|0": 0.004614975527739136,
+    "FRA|1": 0.004614975527739136,
+    "FRA|2": 0.0030337382035145783,
+    "FRA|3": 0.004614975527739136
+  },
+  "alpha_safe": {
+    "BEL|0": 0.004614975527739136,
+    "BEL|1": 0.004614975527739136,
+    "BEL|2": 0.00395401887744505,
+    "BEL|3": 0.004614975527739136,
+    "DEU|0": 0.004614975527739136,
+    "DEU|1": 0.004614975527739136,
+    "DEU|2": 0.001477463169388151,
+    "DEU|3": 0.004614975527739136,
+    "FRA|0": 0.004614975527739136,
+    "FRA|1": 0.004614975527739136,
+    "FRA|2": 0.0030337382035145783,
+    "FRA|3": 0.004614975527739136
+  },
+  "decision": {
+    "decision": "stop_for_infeasibility",
+    "frozen_K": null,
+    "not_a_harm_claim": true,
+    "planning_K": null,
+    "rule": "no candidate K has success Wilson lower bound>=0.80",
+    "stop_exact_used": false
+  },
+  "eligible_frozen": [
+    "BEL|0",
+    "BEL|1",
+    "BEL|2",
+    "BEL|3",
+    "DEU|0",
+    "DEU|1",
+    "DEU|2",
+    "DEU|3",
+    "FRA|0",
+    "FRA|1",
+    "FRA|2",
+    "FRA|3"
+  ],
+  "power_by_K": {
+    "100": {
+      "any_safe": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "conflict": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "layers": {
+        "BEL|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        }
+      },
+      "mean_active": {
+        "mcse": 0.0,
+        "mean": 0.0,
+        "repetitions": 2000
+      },
+      "shared_block_indices": true,
+      "stop_exact": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "success": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      }
+    },
+    "130": {
+      "any_safe": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "conflict": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "layers": {
+        "BEL|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        }
+      },
+      "mean_active": {
+        "mcse": 0.0,
+        "mean": 0.0,
+        "repetitions": 2000
+      },
+      "shared_block_indices": true,
+      "stop_exact": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "success": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      }
+    },
+    "200": {
+      "any_safe": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "conflict": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "layers": {
+        "BEL|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        }
+      },
+      "mean_active": {
+        "mcse": 0.0,
+        "mean": 0.0,
+        "repetitions": 2000
+      },
+      "shared_block_indices": true,
+      "stop_exact": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "success": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      }
+    },
+    "25": {
+      "any_safe": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "conflict": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "layers": {
+        "BEL|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|2": {
+          "qualified_new_period": {
+            "mcse": 0.010522333391410862,
+            "probability": 0.669,
+            "repetitions": 2000,
+            "successes": 1338,
+            "wilson95": [
+              0.6480698549657751,
+              0.6892821830531615
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        }
+      },
+      "mean_active": {
+        "mcse": 0.0,
+        "mean": 0.0,
+        "repetitions": 2000
+      },
+      "shared_block_indices": true,
+      "stop_exact": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "success": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      }
+    },
+    "400": {
+      "any_safe": {
+        "mcse": 0.009838540288071193,
+        "probability": 0.7375,
+        "repetitions": 2000,
+        "successes": 1475,
+        "wilson95": [
+          0.7177746294224202,
+          0.7563147731189847
+        ]
+      },
+      "conflict": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "layers": {
+        "BEL|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.009838540288071193,
+            "probability": 0.7375,
+            "repetitions": 2000,
+            "successes": 1475,
+            "wilson95": [
+              0.7177746294224202,
+              0.7563147731189847
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        }
+      },
+      "mean_active": {
+        "mcse": 0.0015709050216913688,
+        "mean": 0.11772459821428519,
+        "repetitions": 2000
+      },
+      "shared_block_indices": true,
+      "stop_exact": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "success": {
+        "mcse": 0.009838540288071193,
+        "probability": 0.7375,
+        "repetitions": 2000,
+        "successes": 1475,
+        "wilson95": [
+          0.7177746294224202,
+          0.7563147731189847
+        ]
+      }
+    },
+    "50": {
+      "any_safe": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "conflict": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "layers": {
+        "BEL|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "BEL|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "DEU|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|0": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|1": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|2": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        },
+        "FRA|3": {
+          "qualified_new_period": {
+            "mcse": 0.0,
+            "probability": 1.0,
+            "repetitions": 2000,
+            "successes": 2000,
+            "wilson95": [
+              0.9980829527187469,
+              0.9999999999999998
+            ]
+          },
+          "safe": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "probability": 0.0,
+            "repetitions": 2000,
+            "successes": 0,
+            "wilson95": [
+              1.0842021724855044e-19,
+              0.001917047281252934
+            ]
+          }
+        }
+      },
+      "mean_active": {
+        "mcse": 0.0,
+        "mean": 0.0,
+        "repetitions": 2000
+      },
+      "shared_block_indices": true,
+      "stop_exact": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      },
+      "success": {
+        "mcse": 0.0,
+        "probability": 0.0,
+        "repetitions": 2000,
+        "successes": 0,
+        "wilson95": [
+          1.0842021724855044e-19,
+          0.001917047281252934
+        ]
+      }
+    }
+  },
+  "protocol": {
+    "K130_approx_years": 4.982888432580425,
+    "K_candidates": [
+      25,
+      50,
+      100,
+      130,
+      200,
+      400
+    ],
+    "K_gt_25_new_empirical_information": false,
+    "active_coverage_target": 0.1,
+    "alpha_harm_allocated": 0.05000000000000001,
+    "alpha_reallocated_after_bootstrap": false,
+    "alpha_safe_allocated": 0.05000000000000001,
+    "bootstrap": "with replacement; one whole-block index matrix shared by all layers and doses",
+    "delta_harm": 0.05,
+    "delta_safe": 0.05,
+    "future_power_guarantee": false,
+    "new_period_min_blocks": 5,
+    "new_period_min_rows": 100,
+    "phase": "2022_selection_only_whole_block_plugin_power",
+    "power_target_wilson_lower": 0.8,
+    "repetitions": 2000,
+    "seed": 20261123
+  },
+  "provenance": {
+    "complete_blocks": 25,
+    "excluded_tail_days": 11,
+    "prepared_validation_sha256": "84d02f0ca66927c5e7aee9067dd98387a21e9d9844547c5378e4f18701076cce",
+    "scenarios": 22,
+    "seeds": 3,
+    "selected_cap_quantile": 0.25,
+    "selection_path": "/data/public/AgentX/paper-xb/研究实施/rq1_deep_models/runs/cdr_fusion_20261122/selection/msgnet__augmented/selection.json",
+    "selection_period": [
+      "2022-01-01",
+      "2022-12-27"
+    ],
+    "selection_sha256": "4c75a3d35abbacc77f2af33633a70e8882ab14cd2c23ea7529e1d2d099fa9fc6",
+    "used_days": 350
+  },
+  "repetitions": 2000,
+  "seed": 20261123,
+  "selection_design": {
+    "BEL|0": {
+      "occupied_days": 361,
+      "rows": 11604
+    },
+    "BEL|1": {
+      "occupied_days": 361,
+      "rows": 1803
+    },
+    "BEL|2": {
+      "occupied_days": 265,
+      "rows": 1413
+    },
+    "BEL|3": {
+      "occupied_days": 361,
+      "rows": 9006
+    },
+    "DEU|0": {
+      "occupied_days": 361,
+      "rows": 11091
+    },
+    "DEU|1": {
+      "occupied_days": 361,
+      "rows": 2457
+    },
+    "DEU|2": {
+      "occupied_days": 37,
+      "rows": 117
+    },
+    "DEU|3": {
+      "occupied_days": 361,
+      "rows": 10161
+    },
+    "FRA|0": {
+      "occupied_days": 361,
+      "rows": 11412
+    },
+    "FRA|1": {
+      "occupied_days": 361,
+      "rows": 2241
+    },
+    "FRA|2": {
+      "occupied_days": 156,
+      "rows": 651
+    },
+    "FRA|3": {
+      "occupied_days": 361,
+      "rows": 9522
+    }
+  },
+  "unit": "msgnet__augmented"
+}

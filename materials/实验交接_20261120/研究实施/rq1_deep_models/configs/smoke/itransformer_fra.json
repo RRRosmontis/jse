@@ -1,0 +1,49 @@
+{
+  "experiment": "itransformer_fra_smoke_v1",
+  "purpose": "Short training and pipeline verification, not formal model ranking",
+  "country": "FRA",
+  "information_sets": [
+    "L",
+    "C"
+  ],
+  "data_directory": "data/windows_28d_v1",
+  "quality": "all",
+  "seed": 11,
+  "device": "cpu",
+  "torch_threads": 4,
+  "batch_size": 32,
+  "max_epochs": 5,
+  "early_stopping_patience": 3,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "loss": "MAE on training-label-standardized target; raw MAE is proportional",
+  "development_max_samples": 30,
+  "native_model": {
+    "task_name": "short_term_forecast",
+    "features": "MS",
+    "seq_len": 28,
+    "pred_len": 2,
+    "use_norm": true,
+    "d_model": 32,
+    "d_ff": 64,
+    "n_heads": 4,
+    "e_layers": 1,
+    "factor": 3,
+    "dropout": 0.1,
+    "activation": "gelu",
+    "embed": "timeF",
+    "freq": "d",
+    "output_attention": false,
+    "class_strategy": "projection"
+  },
+  "adapter": {
+    "version": "itransformer_daily_gap2_calendar_v1",
+    "selected_native_step_zero_based": 1,
+    "shared_target_calendar_head": "Linear(6,1), weights and bias initialized to zero",
+    "input_recipe": "scaled non-target values + all availability masks + 6 history calendar values + local_ci last",
+    "calendar_predictors_known_before_issue": true,
+    "target_flags_are_predictors": false,
+    "selected_native_channel": "last input channel, local_ci"
+  }
+}

@@ -1,0 +1,6 @@
+country,variable,source,rule,filled_rows
+BEL,gen_B05_mwh,ENTSO-E ProductionAndGenerationUnits_r3.1 official unit registry,structural_zero_no_commissioned_unit_in_2024,366
+BEL,gen_B18_mwh,Elia opendata ods031 Offshore/Federal measured & upscaled PT15M,official_tso_complete_24h_daily_sum,132
+DEU,gen_B14_mwh,ENTSO-E ProductionAndGenerationUnits_r3.1 official unit registry,structural_zero_no_commissioned_unit_in_2024,366
+FRA,gen_B05_mwh,"ENTSO-E ActualGenerationOutputPerGenerationUnit_16.1.A_r3, summed over same-type units",same_entsoe_source_complete_24h_daily_sum,2
+FRA,gen_B18_mwh,"ENTSO-E ActualGenerationOutputPerGenerationUnit_16.1.A_r3, summed over same-type units",same_entsoe_source_complete_24h_daily_sum,3

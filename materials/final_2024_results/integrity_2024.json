@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-11-22T02:46:35.093228+00:00",
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "Some 2024 channels are entirely missing; frozen median placeholder + availability mask=0 applies",
+    "quality flag placeholders are not labels: BEL C; quality=all only",
+    "quality flag placeholders are not labels: BEL L; quality=all only",
+    "quality flag placeholders are not labels: DEU C; quality=all only",
+    "quality flag placeholders are not labels: DEU L; quality=all only",
+    "quality flag placeholders are not labels: FRA C; quality=all only",
+    "quality flag placeholders are not labels: FRA L; quality=all only"
+  ],
+  "checks": {
+    "input_files_hashed": 6,
+    "econ_sha256": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923",
+    "raw_files": 36,
+    "raw_hashes_match": true,
+    "label_free_2024_input_rows": 1098,
+    "windows_payload_files_hashed": 15,
+    "development_all_missing_channels": [
+      "BEL/C/gen_B05_mwh",
+      "BEL/L/gen_B05_mwh",
+      "DEU/C/gen_B14_mwh",
+      "DEU/L/gen_B14_mwh"
+    ],
+    "prediction_tasks_hashed_and_epoch_checked": 18,
+    "primary_R_minus_L": {
+      "difference": -0.913893207033372,
+      "ci95": [
+        -1.4849954713913176,
+        -0.38017053066407885
+      ],
+      "interpretation": "supports improvement"
+    },
+    "seed_summary_present": true
+  },
+  "implementation_sha256": {
+    "build_windows_2024.py": "dc8c0d872bb8e3cc7cd2efc56ccaf893b0ca9acd5d44865b36f73337119be5ae",
+    "formal_gpu/assemble_final_2024.py": "e5f89f1bddbb2fd87b0518f17cd9181706b2015433d8beb5bdad55fc8948ae7a",
+    "formal_gpu/final_2024_train.py": "c227320468b7114c0d0e972fef3701e96f11584a93be8d21037dccf5226a8503",
+    "formal_gpu/final_2024_aggregate.py": "00f7f8470c02497831af429d4cc10863c456dc0900e1417c136ac79c2455d0e7",
+    "formal_gpu/final_2024_pipeline.py": "90cf9aca18d0c55a67eb780c0e658628351a5f1da04c673bfd271d47c34df63f"
+  },
+  "note": "Median is a computational placeholder only; availability masks identify missing observations. 2024 arrays support quality=all, not N/common_N filtering."
+}

@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "B": 9999,
+    "cells": 48,
+    "core_sha256": "4f91321da698cd5f41fdf15e535a6efc35678dce2515de48bb49ab04a3857a75",
+    "coverage_claim": false,
+    "n": 350,
+    "synthetic_only": true,
+    "test_sha256": "1b772246647acd5673700192e6982793c8a8660811c5cb0142b95c008914c1d8"
+  },
+  "strong_safe": {
+    "active_coverage": 0.7999999999999999,
+    "doses": [
+      1.0
+    ],
+    "q_harm": 0.0033556951197252216,
+    "q_harm_relative_difference": 0.01852037340692514,
+    "q_safe": 0.0033443235456857012,
+    "q_safe_relative_difference": 0.0036201165341248035,
+    "reasons": [
+      "now_fuse"
+    ],
+    "stable": true,
+    "unit_local": false
+  },
+  "strong_unsafe": {
+    "active_coverage": 0.0,
+    "doses": [
+      0.0
+    ],
+    "q_harm": 0.0033556951197254437,
+    "q_harm_relative_difference": 0.018520373407056253,
+    "q_safe": 0.0033443235456856457,
+    "q_safe_relative_difference": 0.003620116534141462,
+    "reasons": [
+      "stop_exact_fusion"
+    ],
+    "stable": true,
+    "unit_local": true
+  }
+}

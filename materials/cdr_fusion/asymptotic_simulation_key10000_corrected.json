@@ -1,0 +1,4174 @@
+{
+  "assessments": {
+    "AR_0.85_unsafe": {
+      "checks": {},
+      "pass": null
+    },
+    "independent_safe": {
+      "checks": {
+        "harm_false_upper": true,
+        "joint_false_upper": true,
+        "safe_false_upper": true,
+        "strong_safe_power": true
+      },
+      "pass": true
+    },
+    "independent_unsafe": {
+      "checks": {
+        "harm_false_upper": true,
+        "joint_false_upper": true,
+        "safe_false_upper": true,
+        "strong_harm_power": true
+      },
+      "pass": true
+    },
+    "null_boundary": {
+      "checks": {
+        "harm_false_upper": true,
+        "joint_false_upper": true,
+        "safe_false_upper": true
+      },
+      "pass": true
+    }
+  },
+  "conditions": {
+    "AR_0.85_unsafe": {
+      "B": 199,
+      "condition": "AR_0.85_unsafe",
+      "exact_mu_cal": [
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ]
+      ],
+      "exact_mu_deploy": [
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ]
+      ],
+      "methods": {
+        "CDR-CMB": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.004575559419349726,
+            "n": 10000,
+            "rate": 0.7016,
+            "successes": 7016,
+            "wilson95": [
+              0.6925560420687956,
+              0.7104891297881476
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.004424976384117773,
+            "n": 10000,
+            "rate": 0.7328,
+            "successes": 7328,
+            "wilson95": [
+              0.7240390153685702,
+              0.7413821949900429
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "harm-only": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.004575559419349726,
+            "n": 10000,
+            "rate": 0.7016,
+            "successes": 7016,
+            "wilson95": [
+              0.6925560420687956,
+              0.7104891297881476
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.004424976384117773,
+            "n": 10000,
+            "rate": 0.7328,
+            "successes": 7328,
+            "wilson95": [
+              0.7240390153685702,
+              0.7413821949900429
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "per-cell-invalid": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.000765845284636525,
+            "n": 10000,
+            "rate": 0.0059,
+            "successes": 59,
+            "wilson95": [
+              0.004577046502138715,
+              0.007602420687763897
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "raw-argmax": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.004575559419349726,
+            "n": 10000,
+            "rate": 0.7016,
+            "successes": 7016,
+            "wilson95": [
+              0.6925560420687956,
+              0.7104891297881476
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "safe-only": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.004575559419349726,
+            "n": 10000,
+            "rate": 0.7016,
+            "successes": 7016,
+            "wilson95": [
+              0.6925560420687956,
+              0.7104891297881476
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        }
+      },
+      "repetitions": 10000
+    },
+    "independent_safe": {
+      "B": 199,
+      "condition": "independent_safe",
+      "exact_mu_cal": [
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ]
+      ],
+      "exact_mu_deploy": [
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ],
+        [
+          0.0,
+          -0.5,
+          -1.0,
+          -1.5,
+          -2.0
+        ]
+      ],
+      "methods": {
+        "CDR-CMB": {
+          "active_coverage": {
+            "mcse": 2.217529506917706e-18,
+            "mean": 0.8000000000000003,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 2.220557079880142e-18,
+            "mean": 0.8000000000000002,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 2.220557079880142e-18,
+            "mean": -1.9999999999999996,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 1.110278539940071e-18,
+            "mean": 0.9999999999999998,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.003116392144772541,
+            "n": 10000,
+            "rate": 0.891,
+            "successes": 8910,
+            "wilson95": [
+              0.8847411676786084,
+              0.8969585455955223
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "harm-only": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.003116392144772541,
+            "n": 10000,
+            "rate": 0.891,
+            "successes": 8910,
+            "wilson95": [
+              0.8847411676786084,
+              0.8969585455955223
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "per-cell-invalid": {
+          "active_coverage": {
+            "mcse": 2.217529506917706e-18,
+            "mean": 0.8000000000000003,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 2.220557079880142e-18,
+            "mean": 0.8000000000000002,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 2.220557079880142e-18,
+            "mean": -1.9999999999999996,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 1.110278539940071e-18,
+            "mean": 0.9999999999999998,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.00217531514958178,
+            "n": 10000,
+            "rate": 0.0498,
+            "successes": 498,
+            "wilson95": [
+              0.04570665130975951,
+              0.054239100823197675
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "raw-argmax": {
+          "active_coverage": {
+            "mcse": 2.217529506917706e-18,
+            "mean": 0.8000000000000003,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 2.220557079880142e-18,
+            "mean": 0.8000000000000002,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 2.220557079880142e-18,
+            "mean": -1.9999999999999996,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 1.110278539940071e-18,
+            "mean": 0.9999999999999998,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.003116392144772541,
+            "n": 10000,
+            "rate": 0.891,
+            "successes": 8910,
+            "wilson95": [
+              0.8847411676786084,
+              0.8969585455955223
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "safe-only": {
+          "active_coverage": {
+            "mcse": 2.217529506917706e-18,
+            "mean": 0.8000000000000003,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 2.220557079880142e-18,
+            "mean": 0.8000000000000002,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 2.220557079880142e-18,
+            "mean": -1.9999999999999996,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 1.110278539940071e-18,
+            "mean": 0.9999999999999998,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.003116392144772541,
+            "n": 10000,
+            "rate": 0.891,
+            "successes": 8910,
+            "wilson95": [
+              0.8847411676786084,
+              0.8969585455955223
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        }
+      },
+      "repetitions": 10000
+    },
+    "independent_unsafe": {
+      "B": 199,
+      "condition": "independent_unsafe",
+      "exact_mu_cal": [
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ]
+      ],
+      "exact_mu_deploy": [
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ]
+      ],
+      "methods": {
+        "CDR-CMB": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.0031126244553431113,
+            "n": 10000,
+            "rate": 0.8913,
+            "successes": 8913,
+            "wilson95": [
+              0.8850484305276174,
+              0.897251052347491
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "harm-only": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.0031126244553431113,
+            "n": 10000,
+            "rate": 0.8913,
+            "successes": 8913,
+            "wilson95": [
+              0.8850484305276174,
+              0.897251052347491
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "per-cell-invalid": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.0022482980229498045,
+            "n": 10000,
+            "rate": 0.0534,
+            "successes": 534,
+            "wilson95": [
+              0.0491624202232057,
+              0.057980567121482626
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "raw-argmax": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.0031126244553431113,
+            "n": 10000,
+            "rate": 0.8913,
+            "successes": 8913,
+            "wilson95": [
+              0.8850484305276174,
+              0.897251052347491
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "safe-only": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.0031126244553431113,
+            "n": 10000,
+            "rate": 0.8913,
+            "successes": 8913,
+            "wilson95": [
+              0.8850484305276174,
+              0.897251052347491
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        }
+      },
+      "repetitions": 10000
+    },
+    "null_boundary": {
+      "B": 199,
+      "condition": "null_boundary",
+      "exact_mu_cal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "exact_mu_deploy": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "methods": {
+        "CDR-CMB": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.002152401217245521,
+            "n": 10000,
+            "rate": 0.0487,
+            "successes": 487,
+            "wilson95": [
+              0.04465192097456977,
+              0.05309467595480291
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.002152401217245521,
+            "n": 10000,
+            "rate": 0.0487,
+            "successes": 487,
+            "wilson95": [
+              0.04465192097456977,
+              0.05309467595480291
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.00215240121724552,
+            "n": 10000,
+            "rate": 0.9513,
+            "successes": 9513,
+            "wilson95": [
+              0.9469053240451971,
+              0.9553480790254302
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.002152401217245521,
+            "n": 10000,
+            "rate": 0.0487,
+            "successes": 487,
+            "wilson95": [
+              0.04465192097456977,
+              0.05309467595480291
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.0031251545561779824,
+            "n": 10000,
+            "rate": 0.8903,
+            "successes": 8903,
+            "wilson95": [
+              0.8840242775194643,
+              0.8962759733523854
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "harm-only": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.002152401217245521,
+            "n": 10000,
+            "rate": 0.0487,
+            "successes": 487,
+            "wilson95": [
+              0.04465192097456977,
+              0.05309467595480291
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.002152401217245521,
+            "n": 10000,
+            "rate": 0.0487,
+            "successes": 487,
+            "wilson95": [
+              0.04465192097456977,
+              0.05309467595480291
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.00215240121724552,
+            "n": 10000,
+            "rate": 0.9513,
+            "successes": 9513,
+            "wilson95": [
+              0.9469053240451971,
+              0.9553480790254302
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.002152401217245521,
+            "n": 10000,
+            "rate": 0.0487,
+            "successes": 487,
+            "wilson95": [
+              0.04465192097456977,
+              0.05309467595480291
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.0031251545561779824,
+            "n": 10000,
+            "rate": 0.8903,
+            "successes": 8903,
+            "wilson95": [
+              0.8840242775194643,
+              0.8962759733523854
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        },
+        "per-cell-invalid": {
+          "active_coverage": {
+            "mcse": 0.0010080232061239422,
+            "mean": 0.04879759884559885,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.004630251721019064,
+            "n": 10000,
+            "rate": 0.3113,
+            "successes": 3113,
+            "wilson95": [
+              0.30229878713229325,
+              0.3204461338528
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.001008013928280736,
+            "mean": 0.04879733333333333,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.004630251721019064,
+            "n": 10000,
+            "rate": 0.3113,
+            "successes": 3113,
+            "wilson95": [
+              0.30229878713229325,
+              0.3204461338528
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.004857548249889033,
+            "n": 10000,
+            "rate": 0.3815,
+            "successes": 3815,
+            "wilson95": [
+              0.3720266035477061,
+              0.3910644040661442
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.004630251721019064,
+            "n": 10000,
+            "rate": 0.3113,
+            "successes": 3113,
+            "wilson95": [
+              0.30229878713229325,
+              0.3204461338528
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0005710079667267016,
+            "mean": 0.021325000000000004,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.003940293897668041,
+            "n": 10000,
+            "rate": 0.1922,
+            "successes": 1922,
+            "wilson95": [
+              0.18459593891023077,
+              0.20004045048675775
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.004691909632548351,
+            "n": 10000,
+            "rate": 0.3272,
+            "successes": 3272,
+            "wilson95": [
+              0.31807190736921487,
+              0.33646080246769083
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.0026013650262890825,
+            "n": 10000,
+            "rate": 0.073,
+            "successes": 730,
+            "wilson95": [
+              0.06806372819038156,
+              0.07826420641817625
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0014371774420717854,
+            "n": 10000,
+            "rate": 0.0211,
+            "successes": 211,
+            "wilson95": [
+              0.0184616240216039,
+              0.02410616961783014
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.004691909632548351,
+            "n": 10000,
+            "rate": 0.3272,
+            "successes": 3272,
+            "wilson95": [
+              0.31807190736921487,
+              0.33646080246769083
+            ]
+          }
+        },
+        "raw-argmax": {
+          "active_coverage": {
+            "mcse": 0.0003506107638931875,
+            "mean": 0.007832436363636366,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0003504828974802374,
+            "mean": 0.007831999999999999,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.002344982729147488,
+            "n": 10000,
+            "rate": 0.9416,
+            "successes": 9416,
+            "wilson95": [
+              0.936832099384902,
+              0.9460287532541163
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.00042559075964347936,
+            "mean": 0.009525,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.002264119254809693,
+            "n": 10000,
+            "rate": 0.0542,
+            "successes": 542,
+            "wilson95": [
+              0.049931145085800314,
+              0.05881122786149492
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.002344982729147488,
+            "n": 10000,
+            "rate": 0.0584,
+            "successes": 584,
+            "wilson95": [
+              0.05397124674588363,
+              0.06316790061509793
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.0031251545561779824,
+            "n": 10000,
+            "rate": 0.8903,
+            "successes": 8903,
+            "wilson95": [
+              0.8840242775194643,
+              0.8962759733523854
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.002344982729147488,
+            "n": 10000,
+            "rate": 0.0584,
+            "successes": 584,
+            "wilson95": [
+              0.05397124674588363,
+              0.06316790061509793
+            ]
+          }
+        },
+        "safe-only": {
+          "active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "any_harm": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "conflict": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "deployment_active_coverage": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_excess": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "expected_violation": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "first_exposed_block_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "harm_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "inconclusive": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 1.0,
+            "successes": 10000,
+            "wilson95": [
+              0.9996160016293234,
+              1.0
+            ]
+          },
+          "joint_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "mean_dose": {
+            "mcse": 0.0,
+            "mean": 0.0,
+            "n": 10000
+          },
+          "no_decision": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "nonvacuous_success": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "now_fuse": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "post_revocation_expected_excess": {
+            "mean": null,
+            "n": 0
+          },
+          "safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "simultaneous_coverage": {
+            "mcse": 0.0031251545561779824,
+            "n": 10000,
+            "rate": 0.8903,
+            "successes": 8903,
+            "wilson95": [
+              0.8840242775194643,
+              0.8962759733523854
+            ]
+          },
+          "stop_exact": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "stop_exact_all": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          },
+          "strict_safe_false": {
+            "mcse": 0.0,
+            "n": 10000,
+            "rate": 0.0,
+            "successes": 0,
+            "wilson95": [
+              0.0,
+              0.00038399837067659573
+            ]
+          }
+        }
+      },
+      "repetitions": 10000
+    }
+  },
+  "metadata": {
+    "asymptotic": true,
+    "bootstrap": 199,
+    "conditions": [
+      "independent_safe",
+      "independent_unsafe",
+      "null_boundary",
+      "AR_0.85_unsafe"
+    ],
+    "core_sha256": "4f91321da698cd5f41fdf15e535a6efc35678dce2515de48bb49ab04a3857a75",
+    "distribution_free": false,
+    "n_days": 350,
+    "positive_cells": 48,
+    "real_replay_unlocked": false,
+    "repetitions": 10000,
+    "screening_complete": false,
+    "screening_pass": false,
+    "seed": 20261128,
+    "simulation_sha256": "e70a904c4f005a85c8b81db4820ba632c50e525069d9045f29f811f48f2342e9",
+    "smoke_only": false,
+    "unlock_requires_reviewed_key_boundary_10000_receipt": true
+  }
+}

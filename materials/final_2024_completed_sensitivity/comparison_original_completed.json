@@ -1,0 +1,53 @@
+{
+  "original_frozen": {
+    "country_equal_mae": {
+      "C": 23.32566921898399,
+      "L": 23.47842417890651,
+      "R": 22.56453097187314
+    },
+    "primary_R_L": {
+      "candidate": "R",
+      "reference": "L",
+      "country": "equal_country_mean",
+      "dates": 366,
+      "candidate_mae": 22.56453097187314,
+      "reference_mae": 23.47842417890651,
+      "mae_difference": -0.913893207033372,
+      "relative_gain_vs_reference": 0.038924810288351125,
+      "ci95": [
+        -1.4849954713913176,
+        -0.38017053066407885
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    }
+  },
+  "completed_sensitivity": {
+    "country_equal_mae": {
+      "C": 23.30024210376521,
+      "L": 23.665468708344488,
+      "R": 22.64239834329011
+    },
+    "primary_R_L": {
+      "candidate": "R",
+      "reference": "L",
+      "country": "equal_country_mean",
+      "dates": 366,
+      "candidate_mae": 22.642398343290115,
+      "reference_mae": 23.665468708344484,
+      "mae_difference": -1.023070365054374,
+      "relative_gain_vs_reference": 0.04323051352427419,
+      "ci95": [
+        -1.586203731157553,
+        -0.4809346923555605
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105
+    }
+  },
+  "conclusion_changed": false
+}

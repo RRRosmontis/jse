@@ -1,0 +1,50 @@
+{
+  "FRA": {
+    "lambda_arx": 0.01,
+    "beta_lw": 1.0,
+    "beta_local": 0.4,
+    "beta_arx": 0.4,
+    "best_baseline_2022": "local_mix",
+    "baseline_mae_2022": {
+      "latest": 9.228062828116343,
+      "weekly": 17.10409953764543,
+      "equal": 9.680131489701674,
+      "latest_weekly_mix": 9.228062828116343,
+      "local_mix": 8.672853925012383,
+      "local_arx_mix": 9.016491587938898,
+      "arx": 9.514141472949238
+    }
+  },
+  "DEU": {
+    "lambda_arx": 100.0,
+    "beta_lw": 0.75,
+    "beta_local": 0.6000000000000001,
+    "beta_arx": 0.5,
+    "best_baseline_2022": "local_mix",
+    "baseline_mae_2022": {
+      "latest": 84.73396537285319,
+      "weekly": 107.29911462520778,
+      "equal": 77.02449564877044,
+      "latest_weekly_mix": 79.25201670851801,
+      "local_mix": 72.78544431290602,
+      "local_arx_mix": 75.17338742394502,
+      "arx": 79.98792462375681
+    }
+  },
+  "BEL": {
+    "lambda_arx": 0.01,
+    "beta_lw": 0.55,
+    "beta_local": 0.7000000000000001,
+    "beta_arx": 0.05,
+    "best_baseline_2022": "local_arx_mix",
+    "baseline_mae_2022": {
+      "latest": 54.01100286121883,
+      "weekly": 58.47138077094183,
+      "equal": 44.71214073995953,
+      "latest_weekly_mix": 47.7081818126579,
+      "local_mix": 44.470753232270496,
+      "local_arx_mix": 41.407314091520746,
+      "arx": 41.448545238076186
+    }
+  }
+}

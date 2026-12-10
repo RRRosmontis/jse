@@ -1,0 +1,29 @@
+{
+  "raw_2024_files": 36,
+  "all_present": true,
+  "all_sha256_match": true,
+  "raw_2023_12_files": [
+    {
+      "name": "2023_12_ActualTotalLoad_6.1.A_r3.csv",
+      "bytes": 627090,
+      "sha256": "6598be0ec787f20d2bb3d77d19057c68860d227f82860b0d31db123bd0797d93"
+    },
+    {
+      "name": "2023_12_AggregatedGenerationPerType_16.1.B_C_r3.csv",
+      "bytes": 5147111,
+      "sha256": "463327406da25b4326f981ce7466ed762e31188dbc9b248ca4e1b47c69f2723d"
+    },
+    {
+      "name": "2023_12_PhysicalFlows_12.1.G_r3.csv",
+      "bytes": 2680303,
+      "sha256": "4b2969fbe608dde9a9b82322a821c777c3d7caca73531668da545d9f09035fe0"
+    }
+  ],
+  "archive_sha256": "1169afd9103ec7b09972951c0ed42e1ebd51462a1c7b66ed056f62851adf7ad2",
+  "builder_files": [
+    "build_2024.py",
+    "build_2024_package.py",
+    "compare_202312.py",
+    "fms_download.py"
+  ]
+}

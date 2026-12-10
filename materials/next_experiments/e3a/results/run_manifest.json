@@ -1,0 +1,11 @@
+{
+  "protocol_sha256": "8429746ba65c7472fd64c83ee8a91891d22c2a0f6ea9f86059a26cbe7e1e7af1",
+  "created_utc": "2026-11-25 06:49:00.835954+00:00",
+  "outputs": {
+    "bridge_configs.csv": "f11bfd84d345203b71f96bcbcfd4ae6e78514ae3eee45d98794bad642c7c8c9f",
+    "factorial8.csv": "959b700a91660ab8bbe5e2ee6dd31c426b66e9400c3a7f81f51afa28c71b6eee",
+    "support_and_widths.csv": "6d7666e9a2da8601d726a238afc5e678f4dca59aa93b49a2f869706f2e7c197e",
+    "verification_e3a.json": "558d4b36b9d18838b2c87f9407da3aebd17aa33c41b0f64e3ce72cdbf511472b"
+  },
+  "role": "E3a retrospective bridge"
+}

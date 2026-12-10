@@ -1,0 +1,29 @@
+{
+  "tasks": [
+    {
+      "task": "2024frozen__msgnet__FRA__L__s11",
+      "sha256": "22d4c15f00f4cc8ce5f85da0dea8361b5fb2adff58b182d67eeac25e1ef68194"
+    },
+    {
+      "task": "2024frozen__msgnet__FRA__L__s22",
+      "sha256": "2e7d1d7d99aa6a6125296fab4400707fe8d5806342bd303c82ca38634220ab76"
+    },
+    {
+      "task": "2024frozen__msgnet__FRA__L__s33",
+      "sha256": "67d7dffe5d7cfd8e781b56b5e8503404f9423f4263e0c3a66205c2aeaee5f7b9"
+    },
+    {
+      "task": "2024frozen__msgnet__FRA__C__s11",
+      "sha256": "d3551d6806a6382f1cf19d9ea27832a9b5d50747b03451495c44e145cd86f4db"
+    },
+    {
+      "task": "2024frozen__msgnet__FRA__C__s22",
+      "sha256": "19b120287bed289f7f4da123b83beeb4160d4956de614d94f642c4c0d4f29d10"
+    },
+    {
+      "task": "2024frozen__msgnet__FRA__C__s33",
+      "sha256": "33ce1945f55e9feff2e5ad61ee220897446300419fc053a50a4b8bcb204836b8"
+    }
+  ],
+  "arrays_bitwise_identical": true
+}

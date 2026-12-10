@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "max_abs_R_cross_vs_frozen_R": 8.526512829121202e-14,
+  "alpha_C": {
+    "BEL": 0.55,
+    "DEU": 0.45,
+    "FRA": 0.45
+  },
+  "alpha_LL": {
+    "FRA": 0.5,
+    "DEU": 0.45,
+    "BEL": 0.5
+  },
+  "primary_interpretation": "no evidence beyond a local-only ensemble",
+  "primary_ci95": [
+    -0.3551979161645472,
+    0.31127851179480337
+  ],
+  "policy_ci95": [
+    -0.34297571624309564,
+    0.31163232086112286
+  ],
+  "alpha_bias_note": "common alpha_C is applied to both arms; the each-arm policy uses alpha_LL and is reported separately",
+  "rows_2022": {
+    "FRA": 1083,
+    "DEU": 1083,
+    "BEL": 1083
+  }
+}

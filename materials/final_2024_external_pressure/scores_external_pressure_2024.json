@@ -1,0 +1,1552 @@
+{
+  "created_at_utc": "2026-11-22T06:18:52.477790+00:00",
+  "split": "external_2024",
+  "labels_read": true,
+  "uses_2024_for_selection": false,
+  "pre_label_manifest_sha256": "1cb6bac4120d32f550b4c130afa0303a2c16ab728f1067d823ced76259e85be9",
+  "label_provenance": {
+    "source_path": "/data/public/AgentX/paper-xb/核查资料/econ.csv",
+    "source_sha256": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923",
+    "rows": 1098,
+    "flags": {
+      "N": 1097,
+      "F": 1
+    }
+  },
+  "primary_comparison": "mono_full-pressure_fixed_alpha",
+  "primary_units": "four backbone*training_mode cells; no backbone/mode pooling",
+  "scenario_weight": "22 scenarios equal",
+  "country_weight": "three countries equal",
+  "seed_aggregation": "paired AE per origin/seed, then mean three training seeds within country/date",
+  "bootstrap": {
+    "kind": "14-day circular block",
+    "draws": 2000,
+    "seed": 20261105,
+    "unit": "366 target dates; training/perturbation seeds are not bootstrap draws"
+  },
+  "dynamic_mlp_05_included": false,
+  "primary": [
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 22.735679780945713,
+      "reference_mae": 22.756171040409406,
+      "mae_difference": -0.020491259463691413,
+      "relative_gain_vs_reference": 0.0009004704450192406,
+      "ci95": [
+        -0.06480079909550375,
+        0.025141336240023758
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 22.76506888177079,
+      "reference_mae": 22.74605684629858,
+      "mae_difference": 0.019012035472207835,
+      "relative_gain_vs_reference": -0.0008358387390252929,
+      "ci95": [
+        -0.00648545320285281,
+        0.04517182602994193
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 21.62836148165769,
+      "reference_mae": 21.634610186237975,
+      "mae_difference": -0.006248704580284331,
+      "relative_gain_vs_reference": 0.0002888290811109323,
+      "ci95": [
+        -0.02217718228484498,
+        0.007817362143012124
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 21.54194533659008,
+      "reference_mae": 21.46112943391279,
+      "mae_difference": 0.08081590267728736,
+      "relative_gain_vs_reference": -0.0037656873057939993,
+      "ci95": [
+        0.037162085261906064,
+        0.1276544021730559
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    }
+  ],
+  "secondary_overall": [
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "local_alpha0",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 22.735679780945713,
+      "reference_mae": 23.478424178906508,
+      "mae_difference": -0.7427443979608019,
+      "relative_gain_vs_reference": 0.03163518949572853,
+      "ci95": [
+        -1.2171127827413866,
+        -0.2994296446115279
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "fixed_R_02",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 22.735679780945713,
+      "reference_mae": 22.721665671913875,
+      "mae_difference": 0.014014109031834443,
+      "relative_gain_vs_reference": -0.0006167729617268863,
+      "ci95": [
+        -0.05061404656941876,
+        0.0846457820881591
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "candidate": "grouped_alpha",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 22.772095582071262,
+      "reference_mae": 22.756171040409406,
+      "mae_difference": 0.015924541661861736,
+      "relative_gain_vs_reference": -0.0006997900320569588,
+      "ci95": [
+        -0.025797096291530933,
+        0.05710083602805444
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "candidate": "grouped_alpha",
+      "reference": "mono_full",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 22.772095582071262,
+      "reference_mae": 22.735679780945713,
+      "mae_difference": 0.036415801125553135,
+      "relative_gain_vs_reference": -0.0016017027630760546,
+      "ci95": [
+        0.004559092571589621,
+        0.07159964142230894
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "local_alpha0",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 22.76506888177079,
+      "reference_mae": 23.478424178906508,
+      "mae_difference": -0.7133552971357213,
+      "relative_gain_vs_reference": 0.030383440204501212,
+      "ci95": [
+        -1.1152579016475468,
+        -0.3564018470196052
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "fixed_R_02",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 22.76506888177079,
+      "reference_mae": 22.729966570474925,
+      "mae_difference": 0.03510231129586236,
+      "relative_gain_vs_reference": -0.0015443186503168236,
+      "ci95": [
+        -0.0345392799191908,
+        0.11226441716458961
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "candidate": "grouped_alpha",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 22.77798957054577,
+      "reference_mae": 22.74605684629858,
+      "mae_difference": 0.03193272424718398,
+      "relative_gain_vs_reference": -0.0014038795586840506,
+      "ci95": [
+        -0.0016988448473261946,
+        0.06460712523165335
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "candidate": "grouped_alpha",
+      "reference": "mono_full",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 22.77798957054577,
+      "reference_mae": 22.76506888177079,
+      "mae_difference": 0.012920688774976131,
+      "relative_gain_vs_reference": -0.000567566425653226,
+      "ci95": [
+        -0.01913883822873137,
+        0.04514554109104896
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "local_alpha0",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 21.62836148165769,
+      "reference_mae": 21.779924802536495,
+      "mae_difference": -0.15156332087879978,
+      "relative_gain_vs_reference": 0.006958854185811912,
+      "ci95": [
+        -0.2557875394506902,
+        -0.047729868030235656
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "fixed_R_02",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 21.62836148165769,
+      "reference_mae": 21.609379370572192,
+      "mae_difference": 0.018982111085497647,
+      "relative_gain_vs_reference": -0.0008784200027210232,
+      "ci95": [
+        -0.01159157063953057,
+        0.04834796851299194
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "candidate": "grouped_alpha",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 21.631789050326628,
+      "reference_mae": 21.634610186237975,
+      "mae_difference": -0.0028211359113444836,
+      "relative_gain_vs_reference": 0.00013039920234564895,
+      "ci95": [
+        -0.03059356448210714,
+        0.025164404453040152
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "candidate": "grouped_alpha",
+      "reference": "mono_full",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 21.631789050326628,
+      "reference_mae": 21.62836148165769,
+      "mae_difference": 0.0034275686689398425,
+      "relative_gain_vs_reference": -0.00015847565114198095,
+      "ci95": [
+        -0.01864537749027391,
+        0.025992575000249672
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "local_alpha0",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 21.54194533659008,
+      "reference_mae": 21.779924802536495,
+      "mae_difference": -0.23797946594640854,
+      "relative_gain_vs_reference": 0.010926551312917912,
+      "ci95": [
+        -0.33660952061513605,
+        -0.140906695930224
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "fixed_R_02",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 21.54194533659008,
+      "reference_mae": 21.542792420389034,
+      "mae_difference": -0.0008470837989510597,
+      "relative_gain_vs_reference": 3.9320984133391306e-05,
+      "ci95": [
+        -0.008481722318433988,
+        0.006524528924023427
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "candidate": "grouped_alpha",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 21.433959012863774,
+      "reference_mae": 21.46112943391279,
+      "mae_difference": -0.027170421049024954,
+      "relative_gain_vs_reference": 0.0012660294106465041,
+      "ci95": [
+        -0.053646315518064765,
+        -0.0037049947046665726
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "candidate": "grouped_alpha",
+      "reference": "mono_full",
+      "country": "equal_country_mean",
+      "scenario": "equal_scenario_mean",
+      "aggregation_level": "overall",
+      "dates": 366,
+      "candidate_mae": 21.433959012863774,
+      "reference_mae": 21.54194533659008,
+      "mae_difference": -0.1079863237263123,
+      "relative_gain_vs_reference": 0.005012839928754813,
+      "ci95": [
+        -0.17498635108198415,
+        -0.046838910529952434
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries"
+    }
+  ],
+  "worst_scenarios": [
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "random50_p202",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 22.893748827613646,
+      "reference_mae": 22.77692178254111,
+      "mae_difference": 0.11682704507253831,
+      "relative_gain_vs_reference": -0.005129184978897728,
+      "ci95": [
+        0.011985177052864742,
+        0.23379639884684864
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "local_alpha0",
+      "country": "equal_country_mean",
+      "scenario": "delay7",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 23.143729334995417,
+      "reference_mae": 23.478424178906508,
+      "mae_difference": -0.3346948439110965,
+      "relative_gain_vs_reference": 0.014255421972135298,
+      "ci95": [
+        -0.6036860056922172,
+        -0.050148067811689526
+      ],
+      "interpretation": "supports improvement",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "fixed_R_02",
+      "country": "equal_country_mean",
+      "scenario": "random50_p303",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 22.85434730661607,
+      "reference_mae": 22.65283528742207,
+      "mae_difference": 0.20151201919399744,
+      "relative_gain_vs_reference": -0.008895664345640939,
+      "ci95": [
+        -0.02865803535461905,
+        0.43313152055710297
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "candidate": "grouped_alpha",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "random10_p303",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 22.961808284376897,
+      "reference_mae": 22.722570727240274,
+      "mae_difference": 0.2392375571366217,
+      "relative_gain_vs_reference": -0.010528630761387351,
+      "ci95": [
+        0.06650337319092138,
+        0.47183481961130697
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "candidate": "grouped_alpha",
+      "reference": "mono_full",
+      "country": "equal_country_mean",
+      "scenario": "random10_p101",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 22.855863522725606,
+      "reference_mae": 22.576803368810445,
+      "mae_difference": 0.27906015391515854,
+      "relative_gain_vs_reference": -0.012360481214124247,
+      "ci95": [
+        0.13103173877880858,
+        0.44567758737974755
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "random50_p202",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 22.971950060321568,
+      "reference_mae": 22.64414688847295,
+      "mae_difference": 0.32780317184861635,
+      "relative_gain_vs_reference": -0.014476287115744035,
+      "ci95": [
+        0.15376644031977071,
+        0.5180187850502029
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "local_alpha0",
+      "country": "equal_country_mean",
+      "scenario": "delay3",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 23.225343306450394,
+      "reference_mae": 23.478424178906508,
+      "mae_difference": -0.2530808724561173,
+      "relative_gain_vs_reference": 0.010779295515219897,
+      "ci95": [
+        -0.761020257751217,
+        0.2859016640882275
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "fixed_R_02",
+      "country": "equal_country_mean",
+      "scenario": "random50_p303",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 22.95379352494051,
+      "reference_mae": 22.550565893125555,
+      "mae_difference": 0.40322763181495486,
+      "relative_gain_vs_reference": -0.017881042707574672,
+      "ci95": [
+        0.1308553683814317,
+        0.6913088507342812
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "candidate": "grouped_alpha",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "random10_p303",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 22.98172389514852,
+      "reference_mae": 22.63804596031322,
+      "mae_difference": 0.34367793483530007,
+      "relative_gain_vs_reference": -0.015181431093381565,
+      "ci95": [
+        0.11961145942791564,
+        0.6070210209521528
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "candidate": "grouped_alpha",
+      "reference": "mono_full",
+      "country": "equal_country_mean",
+      "scenario": "random10_p303",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 22.98172389514852,
+      "reference_mae": 22.62633465295591,
+      "mae_difference": 0.35538924219260476,
+      "relative_gain_vs_reference": -0.01570688525753669,
+      "ci95": [
+        0.12044007280964382,
+        0.6324119058368245
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "delay7",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 21.677754059966823,
+      "reference_mae": 21.597367749201887,
+      "mae_difference": 0.08038631076493324,
+      "relative_gain_vs_reference": -0.003722042042271742,
+      "ci95": [
+        -0.059814524204890716,
+        0.21534771715771403
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "local_alpha0",
+      "country": "equal_country_mean",
+      "scenario": "block7_p101",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 21.70611502836976,
+      "reference_mae": 21.779924802536495,
+      "mae_difference": -0.07380977416673068,
+      "relative_gain_vs_reference": 0.003388890220508694,
+      "ci95": [
+        -0.20542183149971982,
+        0.047312032708650635
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "candidate": "mono_full",
+      "reference": "fixed_R_02",
+      "country": "equal_country_mean",
+      "scenario": "delay7",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 21.677754059966823,
+      "reference_mae": 21.584712615309474,
+      "mae_difference": 0.09304144465734997,
+      "relative_gain_vs_reference": -0.004310525060748693,
+      "ci95": [
+        -0.10837651333372943,
+        0.2914246582406754
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "candidate": "grouped_alpha",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "random50_p202",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 21.64878530464393,
+      "reference_mae": 21.589200458967984,
+      "mae_difference": 0.05958484567594772,
+      "relative_gain_vs_reference": -0.002759937580328346,
+      "ci95": [
+        0.018429161079143212,
+        0.10470459457500067
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "candidate": "grouped_alpha",
+      "reference": "mono_full",
+      "country": "equal_country_mean",
+      "scenario": "random30_p101",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 21.64207447764587,
+      "reference_mae": 21.58025944142429,
+      "mae_difference": 0.06181503622157669,
+      "relative_gain_vs_reference": -0.0028644250728014843,
+      "ci95": [
+        0.018790827253109314,
+        0.10506828358752551
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "delay7",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 21.556810954424595,
+      "reference_mae": 21.416397031203058,
+      "mae_difference": 0.1404139232215407,
+      "relative_gain_vs_reference": -0.006556374679501961,
+      "ci95": [
+        0.07748713515658859,
+        0.20862794658904593
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "local_alpha0",
+      "country": "equal_country_mean",
+      "scenario": "block7_p101",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 21.637573029833224,
+      "reference_mae": 21.779924802536495,
+      "mae_difference": -0.14235177270326788,
+      "relative_gain_vs_reference": 0.006535916629367314,
+      "ci95": [
+        -0.27662327783905244,
+        0.002427585854133825
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "candidate": "mono_full",
+      "reference": "fixed_R_02",
+      "country": "equal_country_mean",
+      "scenario": "delay7",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 21.556810954424595,
+      "reference_mae": 21.4848946883321,
+      "mae_difference": 0.07191626609249625,
+      "relative_gain_vs_reference": -0.0033472943263506963,
+      "ci95": [
+        0.023276181741424994,
+        0.12397795917039635
+      ],
+      "interpretation": "supports worsening",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "candidate": "grouped_alpha",
+      "reference": "pressure_fixed_alpha",
+      "country": "equal_country_mean",
+      "scenario": "block3_p202",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 21.51595792974566,
+      "reference_mae": 21.496028747930996,
+      "mae_difference": 0.01992918181466706,
+      "relative_gain_vs_reference": -0.0009271099349727681,
+      "ci95": [
+        -0.035034818302341245,
+        0.086693617568701
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "candidate": "grouped_alpha",
+      "reference": "mono_full",
+      "country": "equal_country_mean",
+      "scenario": "block3_p202",
+      "aggregation_level": "by_scenario",
+      "dates": 366,
+      "candidate_mae": 21.51595792974566,
+      "reference_mae": 21.57719642691224,
+      "mae_difference": -0.061238497166576616,
+      "relative_gain_vs_reference": 0.0028381118637913804,
+      "ci95": [
+        -0.14312177625081798,
+        0.026342102976933297
+      ],
+      "interpretation": "insufficient evidence",
+      "block_days": 14,
+      "draws": 2000,
+      "bootstrap_seed": 20261105,
+      "aggregation": "per-origin/seed paired AE; mean seeds within country/date; equal scenarios/countries",
+      "worst_definition": "maximum candidate-minus-reference MAE difference; positive is worst"
+    }
+  ],
+  "perturbation_descriptives": [
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "kind": "random",
+      "level": 0.1,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.004904288380391913,
+      "min": -0.04800825625206266,
+      "max": -0.038240628553585385,
+      "range": 0.009767627698477277,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "kind": "random",
+      "level": 0.3,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.010774617550761876,
+      "min": 0.018409426192358733,
+      "max": 0.039739138942232445,
+      "range": 0.021329712749873712,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "kind": "random",
+      "level": 0.5,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.010076837030075995,
+      "min": 0.09897875629921139,
+      "max": 0.11682704507253831,
+      "range": 0.01784828877332692,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "kind": "block",
+      "level": 1,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.0051035907359304085,
+      "min": -0.08464610814475924,
+      "max": -0.07444463042068197,
+      "range": 0.01020147772407727,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "kind": "block",
+      "level": 3,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.005512420923382843,
+      "min": -0.07911792731407735,
+      "max": -0.06810436151780232,
+      "range": 0.011013565796275035,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "kind": "block",
+      "level": 7,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.001431686530663811,
+      "min": -0.07430596459578533,
+      "max": -0.07155504131094167,
+      "range": 0.002750923284843651,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "kind": "random",
+      "level": 0.1,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.00776809148147599,
+      "min": -0.011711307357304674,
+      "max": 0.0027480454287860333,
+      "range": 0.014459352786090708,
+      "signs": {
+        "101": "negative",
+        "202": "positive",
+        "303": "negative"
+      },
+      "all_negative": false,
+      "all_positive": false,
+      "mixed_or_zero": true
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "kind": "random",
+      "level": 0.3,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.03347937693727896,
+      "min": 0.10123448751287858,
+      "max": 0.15966585096396768,
+      "range": 0.0584313634510891,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "kind": "random",
+      "level": 0.5,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.01751684311949412,
+      "min": 0.29285022703960994,
+      "max": 0.3278031718486164,
+      "range": 0.03495294480900646,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "kind": "block",
+      "level": 1,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.004408589643709753,
+      "min": -0.07634922214760961,
+      "max": -0.06756990421349497,
+      "range": 0.008779317934114642,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "kind": "block",
+      "level": 3,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.0009092181897632231,
+      "min": -0.059549848896819725,
+      "max": -0.05773425910142664,
+      "range": 0.0018155897953930841,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "kind": "block",
+      "level": 7,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.011848991132048448,
+      "min": -0.07677118740787824,
+      "max": -0.05324414107296486,
+      "range": 0.023527046334913378,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "kind": "random",
+      "level": 0.1,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.003083555105129046,
+      "min": -0.03685105804676602,
+      "max": -0.030687262162736914,
+      "range": 0.0061637958840291066,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "kind": "random",
+      "level": 0.3,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.0036700004070816055,
+      "min": -0.011380365439050898,
+      "max": -0.0041915759990832045,
+      "range": 0.0071887894399676935,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "kind": "random",
+      "level": 0.5,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.01087345636212438,
+      "min": 0.008755169516320292,
+      "max": 0.030104316678800643,
+      "range": 0.02134914716248035,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "kind": "block",
+      "level": 1,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.00044105491628539936,
+      "min": -0.016799828278578087,
+      "max": -0.015933285378622545,
+      "range": 0.000866542899955542,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "kind": "block",
+      "level": 3,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.0007431997340976563,
+      "min": -0.014611726126792967,
+      "max": -0.01314233275397381,
+      "range": 0.0014693933728191569,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "kind": "block",
+      "level": 7,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.0038807177593681856,
+      "min": -0.013431915563409592,
+      "max": -0.0057629717279379265,
+      "range": 0.007668943835471666,
+      "signs": {
+        "101": "negative",
+        "202": "negative",
+        "303": "negative"
+      },
+      "all_negative": true,
+      "all_positive": false,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "kind": "random",
+      "level": 0.1,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.004623878970834216,
+      "min": 0.06549257846377948,
+      "max": 0.07393071183713877,
+      "range": 0.008438133373359288,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "kind": "random",
+      "level": 0.3,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.007931650810224443,
+      "min": 0.06730394016717522,
+      "max": 0.08272425326676466,
+      "range": 0.015420313099589439,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "kind": "random",
+      "level": 0.5,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.005601980062609532,
+      "min": 0.07151284839755341,
+      "max": 0.08211689348024091,
+      "range": 0.010604045082687502,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "kind": "block",
+      "level": 1,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.0032991649095729376,
+      "min": 0.07903727749297552,
+      "max": 0.08482076197961332,
+      "range": 0.005783484486637791,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "kind": "block",
+      "level": 3,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.000850305500921839,
+      "min": 0.07949056622911962,
+      "max": 0.08116767898124368,
+      "range": 0.001677112752124052,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "kind": "block",
+      "level": 7,
+      "perturbation_seeds": [
+        101,
+        202,
+        303
+      ],
+      "n": 3,
+      "scenario_difference_sd": 0.010098886020071404,
+      "min": 0.08314185635331953,
+      "max": 0.10083762435600951,
+      "range": 0.017695768002689988,
+      "signs": {
+        "101": "positive",
+        "202": "positive",
+        "303": "positive"
+      },
+      "all_negative": false,
+      "all_positive": true,
+      "mixed_or_zero": false
+    }
+  ]
+}

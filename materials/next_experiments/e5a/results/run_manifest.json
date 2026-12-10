@@ -1,0 +1,16 @@
+{
+  "protocol_sha256": "2bdf25e47c6fc8378da673c4a3cb2fc5f7ee06c4fa44d480f595d272f80b0b0a",
+  "script_sha256": "9490b0e231dd2944de5da6c31b44c000cc7cb23d1a0904e714830a29b3f46268",
+  "outputs": {
+    "archive_gaps_2024.csv": "efd8296e8db15ec196e27e0b6f6a00c562084030aec6704c115794f82116af77",
+    "completion_provenance_summary.csv": "f987c24f93f2da20e1940c302076771ec0ee293c47dbe8f6fd4e2e9701174b52",
+    "completion_summary.csv": "f2bf92ea000dc0c37f138f4f55f5ec3066d4a247f88c0856a18e062fb7be7eca",
+    "flow_quality_by_channel.csv": "fef10be7c26ea116f4434f26e1165fa581a63c25766ed65164eb03c3afebdc11",
+    "publication_audit.json": "e0f90641c8698ef4487993c41b759e7aa4b481cb3337317b00894996b19aaafb",
+    "quality_by_country_year_channel.csv": "05111d33f03f2dade2572a76c168166642e6ce2fcd4ab19597acc38938b7c103",
+    "synchronous_outages.csv": "f2c892e2c64591b4529e23ed30ccbff72aecf0b5eba5896cbe604cd21d151f58",
+    "verification_e5a.json": "d84b68317530d673db5db32a1e0e10104146e5001e9849c9ee8e57487354af20"
+  },
+  "created_utc": "2026-11-25 07:02:17.011765+00:00",
+  "role": "final_archive_quality_audit_not_realtime"
+}

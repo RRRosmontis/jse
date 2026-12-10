@@ -1,0 +1,41 @@
+{
+  "version": "rq1-28d-v1",
+  "history_days": 28,
+  "cutoff_days_before_target": 2,
+  "issue_hour_utc_on_previous_day": 18,
+  "countries": ["FRA", "DEU", "BEL"],
+  "source_day_start": "2019-01-01",
+  "source_day_end": "2023-12-31",
+  "splits": {
+    "train": ["2019-02-01", "2021-12-27"],
+    "validation": ["2022-01-01", "2022-12-27"],
+    "development": ["2023-01-01", "2023-12-29"]
+  },
+  "neighbors": {
+    "FRA": ["BEL", "CHE", "DEU", "ESP", "ITA"],
+    "DEU": ["AUT", "BEL", "CHE", "CZE", "DNK", "FRA", "NLD", "POL", "SWE", "NOR"],
+    "BEL": ["FRA", "NLD", "DEU"]
+  },
+  "iso2": {"AUT":"AT", "BEL":"BE", "CHE":"CH", "CZE":"CZ", "DEU":"DE", "DNK":"DK", "ESP":"ES", "FRA":"FR", "ITA":"IT", "NLD":"NL", "NOR":"NO", "POL":"PL", "SWE":"SE"},
+  "prepared_directory": "研究实施/创新实验工程/data_readiness/20261109/prepared_v1",
+  "econ_file": "核查资料/econ.csv",
+  "econ_sha256": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923",
+  "previous_delivery_manifest": "研究实施/创新实验工程/data_readiness/20261109/交付材料/最终交付文件清单.json",
+  "previous_area_config": "研究实施/创新实验工程/source_areas.json",
+  "information_sets": {
+    "L": ["local"], "N": ["local", "neighbor_ci"],
+    "F": ["local", "directional_flow"],
+    "C": ["local", "neighbor_ci", "directional_flow"]
+  },
+  "preprocessing": {
+    "fit_scope": "unique historical source days appearing in train windows, per country and feature",
+    "imputation": "training finite-value median; computational placeholder only",
+    "scaling": "training finite-value mean and population standard deviation; constant scale=1",
+    "label_scaling": "train labels only, mean and population standard deviation",
+    "raw_precision": "float64 with NaN preserved",
+    "model_precision": "float32",
+    "target_feature_position": "local_ci last",
+    "calendar": "historical and known target-day calendar stored separately",
+    "flag_policy": "retain official values; FLAG for audit and quality-selection masks only, never predictors"
+  }
+}

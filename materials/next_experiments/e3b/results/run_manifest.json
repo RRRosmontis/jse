@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "607551e7b4caa5b74a59e1615e2de6253250e98b0e7163c08ed224fd03c3f3bc",
+  "script_sha256": "98e70085a7269f33455279f401ddaa8dce035c3074bf9a6d73bd8561c7faefb5",
+  "result_manifest_sha256": "8beb1429703784c74f5df17ff12ccf788d485b2a73ff4626345e0c685ff131ee",
+  "output_hashes": {
+    "input_hashes.json": "2155f9bbd5238eb31d6e68fd4cbe13e76d84bdbc797ed4aa6aa498f8371be661",
+    "power_curve.csv": "d9d47829154675d9ffe8445093c69bd3a139071f2300b9bc7346bcfa0e70a33e",
+    "result_manifest.json": "8beb1429703784c74f5df17ff12ccf788d485b2a73ff4626345e0c685ff131ee",
+    "verification_e3b.json": "77763e8e0e04a0610cf2ad885e0adb70412d32701ebbc2fde93df97a11f98686",
+    "zero_reasons.csv": "3f002674265c67aa240e424d95b6f4f5f643ecf216857a5eca3f3c0c506ea004"
+  }
+}

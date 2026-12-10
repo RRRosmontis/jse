@@ -1,0 +1,2 @@
+candidate,reference,country,difference,ci95_low,ci95_high,p_value_unadjusted,inference_role
+R,stack,equal_country_mean,-8.91069473397701,-11.82611102074705,-5.974323211579901,0.0004997501249375312,secondary descriptive comparator; not in the Holm family

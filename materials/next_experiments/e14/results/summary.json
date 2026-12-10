@@ -1,0 +1,16 @@
+{
+  "countries": [
+    "NLD",
+    "ESP",
+    "POL"
+  ],
+  "lags": [
+    1,
+    2,
+    3,
+    7,
+    14,
+    28
+  ],
+  "note": "label-level ARX; L2 uses extra own-country lags to match cross feature count; no load/gen/flows"
+}

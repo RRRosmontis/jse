@@ -1,0 +1,810 @@
+{
+  "protocol_id": "rq1_2024_pressure_external_replicated_base_v1",
+  "base_model_identity": "replicated_base_strict",
+  "original_frozen_C_reproduced": false,
+  "natural_predictions_are_original_frozen": false,
+  "evaluation_role": "secondary_replicated_base_external_pressure",
+  "reproduction_evidence": {
+    "strict": {
+      "path": "/data/public/AgentX/paper-xb/研究实施/rq1_deep_models/runs/rq1_2024_pressure_external/msgnet_reproduction_smoke.json",
+      "sha256": "4580c11f68403236e4a29880abb78abc943822c31b08f2d63b20b0887c610dd3",
+      "max_abs": 6.940396164062513,
+      "mean_abs": 0.8557862248440358
+    },
+    "legacy": {
+      "path": "/data/public/AgentX/paper-xb/研究实施/rq1_deep_models/runs/rq1_2024_pressure_external/legacy_reproduction/tasks/2024base__msgnet__natural__FRA__C__s11/reload_verification.json",
+      "sha256": "9c4f83702d42d18ccd477bc6ee7cf0ecad9c143c10e3c15f0fdcb75881ee1b88",
+      "max_abs": 3.812522534247133,
+      "mean_abs": 0.3864925568055408
+    }
+  },
+  "split": "external_2024",
+  "uses_2024_for_selection": false,
+  "labels_read": false,
+  "smoke": false,
+  "countries": [
+    "FRA",
+    "DEU",
+    "BEL"
+  ],
+  "backbones": [
+    "msgnet",
+    "timexer"
+  ],
+  "training_modes": [
+    "natural",
+    "augmented"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "development_origins": 366,
+  "target_date_start": "2024-01-01",
+  "target_date_end": "2024-12-31",
+  "history_days": 28,
+  "cutoff_days_before_target": 2,
+  "quality": "all",
+  "data_directory": "data/windows_28d_2024",
+  "data_files": {
+    "build_summary.json": {
+      "sha256": "25aa25b228e0858de0e237fad4e96feb83f3b337dad9d42d9657e9f45f119a57",
+      "bytes": 341
+    },
+    "config_snapshot.json": {
+      "sha256": "04958fb722dc7f407c4d0f9a350148267232615151a8aed26ad1e62cddc55650",
+      "bytes": 1531
+    },
+    "payload_manifest.json": {
+      "sha256": "4974fddc819083050c1f5057f680035ac585f665f76f337802f9f6636ad878db",
+      "bytes": 2181
+    },
+    "sample_index.csv": {
+      "sha256": "cc6bbe3cc6a536f9152acf8fe4724fba38b0d4a6129404039150eb2d8405c5a3",
+      "bytes": 505625
+    },
+    "sample_index_FRA.csv": {
+      "sha256": "f3320dca3721d074bccccfdc59ddf3c6458580a9e92aa080ffc63a8efdfb3735",
+      "bytes": 168593
+    },
+    "sample_index_DEU.csv": {
+      "sha256": "072af3cc29f83494748dff38276c56990db00130ec6f420cf4148dcefa070647",
+      "bytes": 168593
+    },
+    "sample_index_BEL.csv": {
+      "sha256": "995b3ba73eaed7df581b9b93fc110383bc2cf425d1da100ca1b7de0232075d03",
+      "bytes": 168593
+    },
+    "arrays/FRA_L.npz": {
+      "sha256": "2417ba3cf00746a6a3fe933366a5f5e11cd3e6261f53cfa5de363b1ba4a83462",
+      "bytes": 387949
+    },
+    "arrays/FRA_C.npz": {
+      "sha256": "f108542cfcd0184d1fb38be62c55652866c27e7e2680d81f1cd6550c13048dc2",
+      "bytes": 665084
+    },
+    "arrays/DEU_L.npz": {
+      "sha256": "6d66044664ed9c8aaad878e7aae9ad20336a6000057ca64f18f0d11eba5c7ba8",
+      "bytes": 569498
+    },
+    "arrays/DEU_C.npz": {
+      "sha256": "de88c2a520c5e3f5e242446b845f8a75b7beafcf025cd4caad003b0ecfd3184a",
+      "bytes": 1139725
+    },
+    "arrays/BEL_L.npz": {
+      "sha256": "a1108062464c49bc83d8a20ccecaab92e4230a961d590eb9ed9e1f1d0c406da0",
+      "bytes": 434039
+    },
+    "arrays/BEL_C.npz": {
+      "sha256": "d6531f4d1ad915c9b94a9682ca531a1f4179299f397c9f38641ddce33a557a93",
+      "bytes": 606541
+    },
+    "preprocessing/FRA.json": {
+      "sha256": "78fa78651785b7722a95b9bbff91e1acb87d4799f5eca98a1a35b560d867f663",
+      "bytes": 3098
+    },
+    "preprocessing/DEU.json": {
+      "sha256": "d0bf05dfc0bdbc5be35bb5af5e7945cca669fc16088014e9eb83d11edb26251d",
+      "bytes": 5060
+    },
+    "preprocessing/BEL.json": {
+      "sha256": "6975c4e753f3623138d61262e1f6db3c66bbe3fe98b214089c8c6bf3ff339adf",
+      "bytes": 2609
+    }
+  },
+  "data_fingerprint_sha256": "95bd5bbd8da658f527e8e7a3d4b5666447b7329502fc624d16adc06e00c754b1",
+  "scalers": {
+    "FRA": {
+      "path": "data/windows_28d_2024/preprocessing/FRA.json",
+      "sha256": "78fa78651785b7722a95b9bbff91e1acb87d4799f5eca98a1a35b560d867f663",
+      "fit_source_start": "2019-01-03",
+      "fit_source_end": "2023-12-28",
+      "target_fit_count": 1794
+    },
+    "DEU": {
+      "path": "data/windows_28d_2024/preprocessing/DEU.json",
+      "sha256": "d0bf05dfc0bdbc5be35bb5af5e7945cca669fc16088014e9eb83d11edb26251d",
+      "fit_source_start": "2019-01-03",
+      "fit_source_end": "2023-12-28",
+      "target_fit_count": 1794
+    },
+    "BEL": {
+      "path": "data/windows_28d_2024/preprocessing/BEL.json",
+      "sha256": "6975c4e753f3623138d61262e1f6db3c66bbe3fe98b214089c8c6bf3ff339adf",
+      "fit_source_start": "2019-01-03",
+      "fit_source_end": "2023-12-28",
+      "target_fit_count": 1794
+    }
+  },
+  "code_sha256": {
+    "load_windows.py": "6ddbe002a14409a4ade9396dec48a1c47a42682a8d0605c9483207703afd5c32",
+    "formal_gpu/common.py": "625bb33456c84765668c2bf67393b88dd6dc6b3e25f1e005aa094438f928207f",
+    "formal_gpu/model_factory.py": "4e67f4db8e575891391a7764b05d3229141ab7341e2a29533f2dd21858c33bf6",
+    "formal_gpu/pressure_common.py": "e77d650b60a7663b24958de3fc8f95be4a082a86ebe0aaf31f1646c979dd230d",
+    "formal_gpu/pressure_external_common.py": "2d95da6fdd2aaa33d306695cfbb6d6f3c024b6003b498ebd803f01e5b5b9c2f0",
+    "formal_gpu/build_external_pressure_protocol.py": "891a81a532785f7e2a88b88c18555ffc635154067cf2f45744e6b26dd1371617",
+    "formal_gpu/external_pressure_predict.py": "9f91527ad23c53060220261474dbf9f0f21ea9bd39191bd431d30d60233f3f0c",
+    "formal_gpu/run_external_pressure.py": "c570e115df38e53255b4a9c8efd97d68cfc4efa205b735cc625341436b8554f2",
+    "formal_gpu/external_pressure_score.py": "2c0746825296bc06a1b460df98e32a444d11362b1c6bb334b605ecf8337884d4",
+    "formal_gpu/test_external_pressure_pipeline.py": "8194f632517adce3ba24903fb1b961f32c6ebf23fd8fc839f0aad0b850eecd22",
+    "msgnet_adapter.py": "3849c8cfff70c872d519de26af2b69434b3202c260a88ce294b16287bd37fcd2",
+    "msgnet_experiment.py": "8f4a8dc645312cfa9bd8e749c4bb0b387ce68e4b39832e17e3dff1316a0902e9",
+    "timexer_adapter.py": "7d018691a70fc5a63c73d05e3b0d21a6be9e6ac7937ff997af440e503a812b34",
+    "timexer_experiment.py": "4c217d78d8cd18d8e81792b1b46c3c9a27d0fc83e3241f648da70ae2487a8c6e"
+  },
+  "selected_gates": [
+    {
+      "backbone": "msgnet",
+      "country": "FRA",
+      "training_mode": "natural",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__FRA__natural/selected_gates.json",
+      "sha256": "b642f7a4a7edeb3de6c14bf83b90c47f67db2a20700f0cd34f75670f521cfb64",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "msgnet",
+      "country": "FRA",
+      "training_mode": "augmented",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__FRA__augmented/selected_gates.json",
+      "sha256": "4f219420502079d66763d31b10805789a7d93c96f77a0a9d871a28fe6bb82fa3",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "msgnet",
+      "country": "DEU",
+      "training_mode": "natural",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__DEU__natural/selected_gates.json",
+      "sha256": "d99de7c970c8e4472d066b7e9a451bb67051500a3a1caf56ddba48a9b806ef48",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "msgnet",
+      "country": "DEU",
+      "training_mode": "augmented",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__DEU__augmented/selected_gates.json",
+      "sha256": "61c9ca139add749efd945badca582ad2d082683ca4c7c5fbb30af4096a99504f",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "msgnet",
+      "country": "BEL",
+      "training_mode": "natural",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__BEL__natural/selected_gates.json",
+      "sha256": "2244cc9cd2a88bf3f95c860d749d6d2c52712f0bc60323e49e9660eb191f496a",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "msgnet",
+      "country": "BEL",
+      "training_mode": "augmented",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__BEL__augmented/selected_gates.json",
+      "sha256": "266c2f16aeb35873672e69029e1eb1638de9f26e5f7959a875d9e0c8111ac84a",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "timexer",
+      "country": "FRA",
+      "training_mode": "natural",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__FRA__natural/selected_gates.json",
+      "sha256": "3e8cbda3b44462f96ac6ad1e2a88e5649ebf4904b7902ce90539a45bd4070d70",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "timexer",
+      "country": "FRA",
+      "training_mode": "augmented",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__FRA__augmented/selected_gates.json",
+      "sha256": "98642ec73eb95080288f0f8604708031da6ab5066505dff8a1427d122946127e",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "timexer",
+      "country": "DEU",
+      "training_mode": "natural",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__DEU__natural/selected_gates.json",
+      "sha256": "ddb3a61803f46ae28cdde5c542763ac1be3234bd27f06fa18d1cec7a58cb3d70",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "timexer",
+      "country": "DEU",
+      "training_mode": "augmented",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__DEU__augmented/selected_gates.json",
+      "sha256": "d3448d5350b996e0a0de163af9ce6b1e9f27a53b62e0760c54aa4b8c13ee6106",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "timexer",
+      "country": "BEL",
+      "training_mode": "natural",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__BEL__natural/selected_gates.json",
+      "sha256": "67bd0f254f21822be97d007fc9be3284e3fbbea1019840a60f5f12f057c0a2d3",
+      "min_group_rows": 100
+    },
+    {
+      "backbone": "timexer",
+      "country": "BEL",
+      "training_mode": "augmented",
+      "path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__BEL__augmented/selected_gates.json",
+      "sha256": "e6ad27372bb01e263833136d1c1286c80068cd9ba4df266cf404f8701bea69a5",
+      "min_group_rows": 100
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "natural",
+      "kind": "natural",
+      "level": 0,
+      "perturb_seed": null
+    },
+    {
+      "scenario": "random10_p101",
+      "kind": "random",
+      "level": 0.1,
+      "perturb_seed": 101
+    },
+    {
+      "scenario": "random10_p202",
+      "kind": "random",
+      "level": 0.1,
+      "perturb_seed": 202
+    },
+    {
+      "scenario": "random10_p303",
+      "kind": "random",
+      "level": 0.1,
+      "perturb_seed": 303
+    },
+    {
+      "scenario": "random30_p101",
+      "kind": "random",
+      "level": 0.3,
+      "perturb_seed": 101
+    },
+    {
+      "scenario": "random30_p202",
+      "kind": "random",
+      "level": 0.3,
+      "perturb_seed": 202
+    },
+    {
+      "scenario": "random30_p303",
+      "kind": "random",
+      "level": 0.3,
+      "perturb_seed": 303
+    },
+    {
+      "scenario": "random50_p101",
+      "kind": "random",
+      "level": 0.5,
+      "perturb_seed": 101
+    },
+    {
+      "scenario": "random50_p202",
+      "kind": "random",
+      "level": 0.5,
+      "perturb_seed": 202
+    },
+    {
+      "scenario": "random50_p303",
+      "kind": "random",
+      "level": 0.5,
+      "perturb_seed": 303
+    },
+    {
+      "scenario": "block1_p101",
+      "kind": "block",
+      "level": 1,
+      "perturb_seed": 101
+    },
+    {
+      "scenario": "block1_p202",
+      "kind": "block",
+      "level": 1,
+      "perturb_seed": 202
+    },
+    {
+      "scenario": "block1_p303",
+      "kind": "block",
+      "level": 1,
+      "perturb_seed": 303
+    },
+    {
+      "scenario": "block3_p101",
+      "kind": "block",
+      "level": 3,
+      "perturb_seed": 101
+    },
+    {
+      "scenario": "block3_p202",
+      "kind": "block",
+      "level": 3,
+      "perturb_seed": 202
+    },
+    {
+      "scenario": "block3_p303",
+      "kind": "block",
+      "level": 3,
+      "perturb_seed": 303
+    },
+    {
+      "scenario": "block7_p101",
+      "kind": "block",
+      "level": 7,
+      "perturb_seed": 101
+    },
+    {
+      "scenario": "block7_p202",
+      "kind": "block",
+      "level": 7,
+      "perturb_seed": 202
+    },
+    {
+      "scenario": "block7_p303",
+      "kind": "block",
+      "level": 7,
+      "perturb_seed": 303
+    },
+    {
+      "scenario": "delay1",
+      "kind": "delay",
+      "level": 1,
+      "perturb_seed": null
+    },
+    {
+      "scenario": "delay3",
+      "kind": "delay",
+      "level": 3,
+      "perturb_seed": null
+    },
+    {
+      "scenario": "delay7",
+      "kind": "delay",
+      "level": 7,
+      "perturb_seed": null
+    }
+  ],
+  "methods": [
+    "local_alpha0",
+    "direct_C",
+    "fixed_R_02",
+    "pressure_fixed_alpha",
+    "mono_full",
+    "mono_missing_only",
+    "mono_recency_only",
+    "grouped_alpha"
+  ],
+  "excluded_methods": [
+    "dynamic_mlp_05"
+  ],
+  "external_block_axis": {
+    "start": "2024-01-01",
+    "end": "2024-12-29",
+    "length": 364,
+    "country_order": [
+      "FRA",
+      "DEU",
+      "BEL"
+    ],
+    "rng": "default_rng(p + 1000*country_index + d)",
+    "start_draw": "integers(0, len(axis)-d+1)",
+    "legal_start_counts": {
+      "1": 364,
+      "3": 362,
+      "7": 358
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "external__msgnet__FRA__natural",
+      "task_type": "external_pressure_2024",
+      "backbone": "msgnet",
+      "country": "FRA",
+      "training_mode": "natural",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__FRA__natural/selected_gates.json",
+      "selected_gates_sha256": "b642f7a4a7edeb3de6c14bf83b90c47f67db2a20700f0cd34f75670f521cfb64",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__FRA__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__FRA__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__FRA__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__natural__FRA__C__s11",
+        "22": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__natural__FRA__C__s22",
+        "33": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__natural__FRA__C__s33"
+      }
+    },
+    {
+      "task_id": "external__msgnet__FRA__augmented",
+      "task_type": "external_pressure_2024",
+      "backbone": "msgnet",
+      "country": "FRA",
+      "training_mode": "augmented",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__FRA__augmented/selected_gates.json",
+      "selected_gates_sha256": "4f219420502079d66763d31b10805789a7d93c96f77a0a9d871a28fe6bb82fa3",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__FRA__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__FRA__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__FRA__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__augmented__FRA__C__s11",
+        "22": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__augmented__FRA__C__s22",
+        "33": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__augmented__FRA__C__s33"
+      }
+    },
+    {
+      "task_id": "external__msgnet__DEU__natural",
+      "task_type": "external_pressure_2024",
+      "backbone": "msgnet",
+      "country": "DEU",
+      "training_mode": "natural",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__DEU__natural/selected_gates.json",
+      "selected_gates_sha256": "d99de7c970c8e4472d066b7e9a451bb67051500a3a1caf56ddba48a9b806ef48",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__DEU__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__DEU__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__DEU__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__natural__DEU__C__s11",
+        "22": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__natural__DEU__C__s22",
+        "33": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__natural__DEU__C__s33"
+      }
+    },
+    {
+      "task_id": "external__msgnet__DEU__augmented",
+      "task_type": "external_pressure_2024",
+      "backbone": "msgnet",
+      "country": "DEU",
+      "training_mode": "augmented",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__DEU__augmented/selected_gates.json",
+      "selected_gates_sha256": "61c9ca139add749efd945badca582ad2d082683ca4c7c5fbb30af4096a99504f",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__DEU__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__DEU__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__DEU__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__augmented__DEU__C__s11",
+        "22": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__augmented__DEU__C__s22",
+        "33": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__augmented__DEU__C__s33"
+      }
+    },
+    {
+      "task_id": "external__msgnet__BEL__natural",
+      "task_type": "external_pressure_2024",
+      "backbone": "msgnet",
+      "country": "BEL",
+      "training_mode": "natural",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__BEL__natural/selected_gates.json",
+      "selected_gates_sha256": "2244cc9cd2a88bf3f95c860d749d6d2c52712f0bc60323e49e9660eb191f496a",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__BEL__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__BEL__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__BEL__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__natural__BEL__C__s11",
+        "22": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__natural__BEL__C__s22",
+        "33": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__natural__BEL__C__s33"
+      }
+    },
+    {
+      "task_id": "external__msgnet__BEL__augmented",
+      "task_type": "external_pressure_2024",
+      "backbone": "msgnet",
+      "country": "BEL",
+      "training_mode": "augmented",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__msgnet__BEL__augmented/selected_gates.json",
+      "selected_gates_sha256": "266c2f16aeb35873672e69029e1eb1638de9f26e5f7959a875d9e0c8111ac84a",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__BEL__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__BEL__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_frozen/tasks/2024frozen__msgnet__BEL__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__augmented__BEL__C__s11",
+        "22": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__augmented__BEL__C__s22",
+        "33": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__msgnet__augmented__BEL__C__s33"
+      }
+    },
+    {
+      "task_id": "external__timexer__FRA__natural",
+      "task_type": "external_pressure_2024",
+      "backbone": "timexer",
+      "country": "FRA",
+      "training_mode": "natural",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__FRA__natural/selected_gates.json",
+      "selected_gates_sha256": "3e8cbda3b44462f96ac6ad1e2a88e5649ebf4904b7902ce90539a45bd4070d70",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__FRA__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__FRA__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__FRA__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__FRA__C__s11",
+        "22": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__FRA__C__s22",
+        "33": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__FRA__C__s33"
+      }
+    },
+    {
+      "task_id": "external__timexer__FRA__augmented",
+      "task_type": "external_pressure_2024",
+      "backbone": "timexer",
+      "country": "FRA",
+      "training_mode": "augmented",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__FRA__augmented/selected_gates.json",
+      "selected_gates_sha256": "98642ec73eb95080288f0f8604708031da6ab5066505dff8a1427d122946127e",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__FRA__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__FRA__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__FRA__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__timexer__augmented__FRA__C__s11",
+        "22": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__timexer__augmented__FRA__C__s22",
+        "33": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__timexer__augmented__FRA__C__s33"
+      }
+    },
+    {
+      "task_id": "external__timexer__DEU__natural",
+      "task_type": "external_pressure_2024",
+      "backbone": "timexer",
+      "country": "DEU",
+      "training_mode": "natural",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__DEU__natural/selected_gates.json",
+      "selected_gates_sha256": "ddb3a61803f46ae28cdde5c542763ac1be3234bd27f06fa18d1cec7a58cb3d70",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__DEU__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__DEU__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__DEU__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__DEU__C__s11",
+        "22": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__DEU__C__s22",
+        "33": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__DEU__C__s33"
+      }
+    },
+    {
+      "task_id": "external__timexer__DEU__augmented",
+      "task_type": "external_pressure_2024",
+      "backbone": "timexer",
+      "country": "DEU",
+      "training_mode": "augmented",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__DEU__augmented/selected_gates.json",
+      "selected_gates_sha256": "d3448d5350b996e0a0de163af9ce6b1e9f27a53b62e0760c54aa4b8c13ee6106",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__DEU__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__DEU__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__DEU__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__timexer__augmented__DEU__C__s11",
+        "22": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__timexer__augmented__DEU__C__s22",
+        "33": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__timexer__augmented__DEU__C__s33"
+      }
+    },
+    {
+      "task_id": "external__timexer__BEL__natural",
+      "task_type": "external_pressure_2024",
+      "backbone": "timexer",
+      "country": "BEL",
+      "training_mode": "natural",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__BEL__natural/selected_gates.json",
+      "selected_gates_sha256": "67bd0f254f21822be97d007fc9be3284e3fbbea1019840a60f5f12f057c0a2d3",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__BEL__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__BEL__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__BEL__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__BEL__C__s11",
+        "22": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__BEL__C__s22",
+        "33": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__BEL__C__s33"
+      }
+    },
+    {
+      "task_id": "external__timexer__BEL__augmented",
+      "task_type": "external_pressure_2024",
+      "backbone": "timexer",
+      "country": "BEL",
+      "training_mode": "augmented",
+      "group": "C",
+      "train_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenario_limit": null,
+      "batch_size": 32,
+      "torch_threads": 4,
+      "selected_gates_path": "runs/rq1_pressure_20261121/pressure/tasks/pressure__timexer__BEL__augmented/selected_gates.json",
+      "selected_gates_sha256": "e6ad27372bb01e263833136d1c1286c80068cd9ba4df266cf404f8701bea69a5",
+      "local_prediction_paths": {
+        "11": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__BEL__L__s11/predictions.csv",
+        "22": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__BEL__L__s22/predictions.csv",
+        "33": "runs/rq1_2024_secondary/tasks/2024base__timexer__natural__BEL__L__s33/predictions.csv"
+      },
+      "cross_base_task_dirs": {
+        "11": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__timexer__augmented__BEL__C__s11",
+        "22": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__timexer__augmented__BEL__C__s22",
+        "33": "runs/rq1_2024_pressure_external/base_tasks/tasks/2024base__timexer__augmented__BEL__C__s33"
+      }
+    }
+  ],
+  "base_task_contract": {
+    "required_files": [
+      "config.json",
+      "model_spec.json",
+      "final_state.pt",
+      "reload_verification.json",
+      "predictions.csv"
+    ],
+    "config_backbone_aliases": [
+      "backbone",
+      "model"
+    ],
+    "reload_required": [
+      "passed=true",
+      "labels_read=false",
+      "prediction_rows=366",
+      "config_sha256",
+      "model_spec_sha256",
+      "final_state_sha256",
+      "data_fingerprint_sha256 (or data_sha256)",
+      "scaler_sha256"
+    ],
+    "msgnet_natural_reproduction": {
+      "max_abs_max": 0.001,
+      "mean_abs_max": 0.0001
+    }
+  },
+  "prediction_contract": {
+    "base_rows_per_task": 24156,
+    "wide_rows_per_task_scenario": 1098,
+    "wide_rows_total": 289872,
+    "method_prediction_rows_total": 2318976,
+    "wide_columns": [
+      "pred__local_alpha0",
+      "pred__direct_C",
+      "pred__fixed_R_02",
+      "pred__pressure_fixed_alpha",
+      "pred__mono_full",
+      "pred__mono_missing_only",
+      "pred__mono_recency_only",
+      "pred__grouped_alpha",
+      "alpha__local_alpha0",
+      "alpha__direct_C",
+      "alpha__fixed_R_02",
+      "alpha__pressure_fixed_alpha",
+      "alpha__mono_full",
+      "alpha__mono_missing_only",
+      "alpha__mono_recency_only",
+      "alpha__grouped_alpha"
+    ],
+    "no_y_true": true,
+    "atomic_sidecar_required": true
+  },
+  "pre_label_manifest": "predictions_pre_label_manifest.json"
+}

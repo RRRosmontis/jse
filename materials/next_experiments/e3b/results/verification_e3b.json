@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": {
+    "all_bridge_zero": true,
+    "all_factorial_zero": true,
+    "bridge_row_count": true,
+    "factorial_row_count": true,
+    "unit_rosters": true,
+    "C7_48_per_unit": true,
+    "C7_12_groups_and_4_doses": true,
+    "support_keys_unique": true,
+    "support_core_finite": true,
+    "ucb_equals_mean_plus_width": true,
+    "passed_consistent_with_ucb": true,
+    "eligible_consistent_with_support": true,
+    "all_support_failed": true,
+    "all_support_eligible": true,
+    "required_formula_and_inf_rule": true,
+    "K0_identity": true,
+    "finite_curve": true,
+    "no_nan_reasons": true
+  },
+  "input_hashes": {
+    "materials/next_experiments/e3a/results_v4/support_and_widths.csv": "9e8b63272b1921065a36a8dc36227005a148b4ab4187d6ac2f466319dd7c610c",
+    "materials/next_experiments/e3a/results_v4/bridge_configs.csv": "8029bead1b83be95dc351d7ecb444164a7aad71b95e346063dc3a1e071d1376b",
+    "materials/next_experiments/e3a/results_v4/factorial8.csv": "432028dc59d460962026c847c00a7f1d38bf740074fee54eb313591bac635271"
+  },
+  "protocol_sha256": "607551e7b4caa5b74a59e1615e2de6253250e98b0e7163c08ed224fd03c3f3bc",
+  "script_sha256": "98e70085a7269f33455279f401ddaa8dce035c3074bf9a6d73bd8561c7faefb5",
+  "evidence_role": "retrospective_power_diagnostic",
+  "planning_only": true,
+  "no_new_certificate": true
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": {
+    "three_countries": true,
+    "holm_dominates_raw": true,
+    "reconstruction_exact": true
+  },
+  "protocol_sha256": "a4f0aa87f6f68850944450342421452e6ca1f2878aa3e22d422ed6864fb07732",
+  "script_sha256": "1d818c23de19f625b79a21498c9e11eeb684ddae7916bd8a19c007474a4a399b"
+}

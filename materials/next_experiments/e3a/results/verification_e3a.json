@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "faults": [],
+  "protocol_sha256": "8429746ba65c7472fd64c83ee8a91891d22c2a0f6ea9f86059a26cbe7e1e7af1",
+  "input_files": {
+    "materials/cdr_fusion/replay_v1_all_units/data/dev/msgnet__natural__development.csv": "56e8d2bf103cb6cc77b62067886dfceec764fa4644acc7d029ee43fa89aa97b0",
+    "materials/cdr_fusion/replay_v1_all_units/data/dev/msgnet__natural__validation.csv": "62bf4fe0c2747b8ff26816da4587fd7a72479adcceca6ba98063677080c46077",
+    "materials/cdr_fusion/replay_v1_all_units/data/dev/timexer__natural__development.csv": "701b59989607e25fc96306e8d1d56054e2706c943676dec1e626017f609501ee",
+    "materials/cdr_fusion/replay_v1_all_units/data/dev/timexer__natural__validation.csv": "18c5c2baab50f88426d05fd94a94c64d0b77699f72c888e66e894c74ae7b6bb9",
+    "materials/cdr_fusion/replay_v1_all_units/selection/msgnet__natural/selection.json": "55b8329e1abcaa593f8a793f4b5adaa3068ea79e52800341397f228cc65978c9",
+    "materials/cdr_fusion/replay_v1_all_units/selection/timexer__natural/selection.json": "b6c74158cb0085e1850176bf9e02b3fa368c8dac9468362d49e5f490ca47c555"
+  },
+  "C7_reproduced_all_zero": true,
+  "C7_cells": 48,
+  "C7_passed": 0,
+  "C7_max_abs_ucb_delta": 8.881784197001252e-15,
+  "rows": 14,
+  "factorial_rows": 16,
+  "all_configs_zero": true,
+  "role": "retrospective bridge; no confirmatory claim; all-zero means no factor attribution"
+}

@@ -1,0 +1,225 @@
+{
+  "protocol_id": "E4a_pressure_decomposition_v1",
+  "frozen_at": "2026-11-25T13:45:00+08:00",
+  "status": "frozen_after_dry_run_before_formal_scores",
+  "evidence_role": "retrospective_secondary_pressure_analysis",
+  "important_limits": [
+    "The 2024 labels and external-pressure results were already read in prior work; E4a is a reanalysis with a newly frozen multiplicity rule, not a new holdout.",
+    "The MSGNet pressure branch is replicated_base_strict, not the original frozen MSGNet C numerical model.",
+    "The 22 scenarios are a fixed stress design and do not represent the distribution of real missingness.",
+    "Seed and scenario replication do not increase independent time sample size; complete target dates are the bootstrap unit."
+  ],
+  "target": "official ECON-PowerCI consumption-side carbon intensity, kg CO2/MWh",
+  "countries": [
+    "FRA",
+    "DEU",
+    "BEL"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "dates": {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "expected": 366
+  },
+  "units": [
+    {
+      "backbone": "msgnet",
+      "training_mode": "natural",
+      "label": "MSGNet natural (replicated_base_strict)"
+    },
+    {
+      "backbone": "msgnet",
+      "training_mode": "augmented",
+      "label": "MSGNet augmented (replicated_base_strict)"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "natural",
+      "label": "TimeXer natural"
+    },
+    {
+      "backbone": "timexer",
+      "training_mode": "augmented",
+      "label": "TimeXer augmented"
+    }
+  ],
+  "inputs": {
+    "method_predictions_tar": {
+      "path": "materials/next_experiments/inputs/remote_pressure_method_predictions_20261125.tar.gz",
+      "sha256": "662d32017431605120aa1724c0c9b4013a28bcf576c2758ec8d5efade23734ad",
+      "files": 264,
+      "remote_source": "/data/public/AgentX/paper-xb/研究实施/rq1_deep_models/runs/rq1_2024_pressure_external/tasks"
+    },
+    "labels": {
+      "path": "materials/实验交接_20261120/核查资料/econ.csv",
+      "sha256": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923"
+    },
+    "prior_scores": {
+      "path": "materials/final_2024_external_pressure/scores_external_pressure_2024.csv",
+      "sha256": "30d6057d1a27c84748c0ba035864ab3d57f0a79285fef3dc767bcc99cae20941"
+    },
+    "prior_contrasts": {
+      "path": "materials/final_2024_external_pressure/contrasts_external_pressure_2024_by_country_scenario.csv",
+      "sha256": "d8978f8014b97717db5c6660c9200f798be6e75c65bc5d3089f3edbffa48ad77"
+    },
+    "prior_metrics": {
+      "path": "materials/final_2024_external_pressure/metrics_external_pressure_2024.csv",
+      "sha256": "31f530ca0dfc90e9dd8b8cedee4cfda5c6a07743a4c1311680435a8453d4a695"
+    },
+    "replicated_base_identity": {
+      "path": "materials/final_2024_external_pressure/replicated_base_natural_mae_comparison.json",
+      "sha256": "3a5961d54b67c979584f137f4afdf635c5f3e6979ec6a513037ae049e43ef05e"
+    }
+  },
+  "methods": {
+    "candidate": "mono_full",
+    "reference": "pressure_fixed_alpha",
+    "supporting": [
+      "fixed_R_02",
+      "local_alpha0",
+      "grouped_alpha"
+    ]
+  },
+  "scenario_families": {
+    "natural": [
+      "natural"
+    ],
+    "random": [
+      "random10_p101",
+      "random10_p202",
+      "random10_p303",
+      "random30_p101",
+      "random30_p202",
+      "random30_p303",
+      "random50_p101",
+      "random50_p202",
+      "random50_p303"
+    ],
+    "block": [
+      "block1_p101",
+      "block1_p202",
+      "block1_p303",
+      "block3_p101",
+      "block3_p202",
+      "block3_p303",
+      "block7_p101",
+      "block7_p202",
+      "block7_p303"
+    ],
+    "delay": [
+      "delay1",
+      "delay3",
+      "delay7"
+    ]
+  },
+  "severe_family_definitions": {
+    "natural": "natural",
+    "random": "equal mean of random50_p101/random50_p202/random50_p303",
+    "block": "equal mean of block7_p101/block7_p202/block7_p303",
+    "delay": "delay7",
+    "note": "Severity is fixed by design, not selected by observed performance."
+  },
+  "aggregation": {
+    "per_seed": "absolute error per country/date/scenario/seed, then average seeds within country/date/scenario",
+    "country": "country-specific mean over dates and assigned scenarios",
+    "equal_country": "arithmetic mean of FRA/DEU/BEL country means",
+    "all22": "equal weight over all 22 fixed scenarios",
+    "family": "equal weight over scenarios in that family",
+    "severe_family": "equal weight over the fixed severe set described above",
+    "forbidden": "pooling dates as independent rows; averaging predictions before absolute error; post-outcome scenario weighting"
+  },
+  "primary_family": {
+    "comparisons": "mono_full - pressure_fixed_alpha, all22, equal-country, one row per unit",
+    "family_size": 4,
+    "multiplicity": "Holm over four two-sided bootstrap p-values at alpha=0.05",
+    "direction": "negative is better for mono_full",
+    "claim_rule": "claim a unit-level difference only when Holm-adjusted p<0.05; otherwise report insufficient evidence",
+    "role": "new multiplicity-adjusted supplement to report 20; no old unadjusted interval is deleted"
+  },
+  "secondary_family": {
+    "comparisons": "within each unit, four scenario-family contrasts versus pressure_fixed_alpha",
+    "family_size": 4,
+    "multiplicity": "Holm within each unit",
+    "role": "secondary decomposition; cannot promote a family result to the primary all22 conclusion",
+    "interaction_warning": "families share dates and scenarios are not independent; no cross-family interaction test is claimed"
+  },
+  "exploratory_outputs": {
+    "country_scenario": "all unit x country x scenario contrasts with unadjusted 95% intervals",
+    "equal_country_scenario": "all unit x scenario contrasts with unadjusted 95% intervals",
+    "country": "all unit x country all22 contrasts with unadjusted 95% intervals",
+    "observed_worst": "report the observed maximum candidate-minus-reference scenario as descriptive only; it is selected on the same outcome and is not a confirmatory worst-case estimate",
+    "design_severe": "report the pre-specified severe-family aggregation separately"
+  },
+  "bootstrap": {
+    "unit": "complete target dates with all countries retained jointly",
+    "block_days": 14,
+    "circular": true,
+    "draws": 2000,
+    "seed": 20261105,
+    "ci": "unadjusted 95% percentile interval of the equal-country paired mean difference",
+    "p_value": "center the daily paired-difference series at its observed mean, resample complete dates, p=(1+count(|bootstrap mean|>=|observed mean|))/(draws+1)",
+    "holm_simultaneous_display": "also report Bonferroni-style 98.75% intervals for the four-unit primary family as a descriptive simultaneous display; inference is driven by Holm-adjusted p"
+  },
+  "reproduction_checks": {
+    "expected_files": 264,
+    "rows_per_method_file": 1098,
+    "methods_per_file": 8,
+    "expected_unit_rows": 289872,
+    "prior_primary": {
+      "msgnet_natural": {
+        "difference": -0.020491,
+        "ci95": [
+          -0.06480079909550375,
+          0.025141336240023758
+        ]
+      },
+      "msgnet_augmented": {
+        "difference": 0.019012,
+        "ci95": [
+          -0.00648545320285281,
+          0.04517182602994193
+        ]
+      },
+      "timexer_natural": {
+        "difference": -0.006249,
+        "ci95": [
+          -0.02217718228484498,
+          0.007817362143012124
+        ]
+      },
+      "timexer_augmented": {
+        "difference": 0.080816,
+        "ci95": [
+          0.037162085261906064,
+          0.1276544021730559
+        ]
+      }
+    },
+    "point_tolerance": 1e-06,
+    "ci_tolerance": 1e-06,
+    "failure_action": "stop and investigate; do not change dates, scenarios or multiplicity"
+  },
+  "outputs_required": [
+    "run_manifest.json",
+    "unit_primary_e4a.csv",
+    "family_by_unit_e4a.csv",
+    "severe_family_e4a.csv",
+    "country_all22_e4a.csv",
+    "scenario_equal_country_e4a.csv",
+    "country_scenario_e4a.csv",
+    "observed_worst_e4a.csv",
+    "method_mae_e4a.csv",
+    "verification_e4a.json"
+  ],
+  "freeze_type": "pre_computation_freeze_not_preregistration",
+  "dry_run": {
+    "path": "/tmp/e4a_dry2_20261125",
+    "role": "implementation validation only; not an E4a evidence artifact and not used to choose scenarios, units or multiplicity",
+    "results_reported": false,
+    "performed_before_this_freeze": true
+  }
+}

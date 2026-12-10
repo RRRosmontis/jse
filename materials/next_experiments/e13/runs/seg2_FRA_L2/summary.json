@@ -1,0 +1,12 @@
+{
+  "backbone": "timexer",
+  "country": "FRA",
+  "seed": 11,
+  "epochs": 14,
+  "group": "C",
+  "masked": true,
+  "input_channels": 52,
+  "trainable_parameters": 53385,
+  "seconds": 21.844948284095153,
+  "device": "cuda:0"
+}

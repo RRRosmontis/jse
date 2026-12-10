@@ -1,0 +1,18 @@
+{
+  "rows": 2,
+  "years": [
+    2022,
+    2023
+  ],
+  "alpha": {
+    "FRA": 1.0,
+    "DEU": 0.45,
+    "BEL": 0.1
+  },
+  "input_channels": {
+    "FRA": 52,
+    "DEU": 84,
+    "BEL": 44
+  },
+  "evidence": "2022/2023 fixed-generation; 2024 blocked_missing_2024_windows"
+}

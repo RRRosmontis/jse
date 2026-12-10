@@ -1,0 +1,13 @@
+segment,country,cross,lo,hi
+H1,FRA,-0.0467,,
+H1,DEU,-0.1998,,
+H1,BEL,-0.0605,,
+H1,equal,-0.1023,-0.3025,0.1066
+H2,FRA,-0.1301,,
+H2,DEU,0.1414,,
+H2,BEL,-0.0115,,
+H2,equal,-0.0001,-0.1525,0.1518
+annual,FRA,-0.0886,,
+annual,DEU,-0.0283,,
+annual,BEL,-0.0358,,
+annual,equal,-0.0509,-0.1777,0.0696

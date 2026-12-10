@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "e45c9474eb78df7c397f9d48c73230079d69b8b34351eee7a7cc195c49cb1875",
+  "script_sha256": "01e294862bb766a2364d745340f7ebaf24455c89efc31e24e717882d836f94ff",
+  "result_manifest_sha256": "249fb755806e72ed5feeeb3135827d45acb193cbefdb9541f0a3cad343458642",
+  "output_hashes": {
+    "input_hashes.json": "79a7ab254d83d2755e0c4137c0aac94fc0414aaec25e596d5b10407319d76469",
+    "main_block_sensitivity.csv": "644a790e823c0ea70903cde4d8c48a7962f66178597eb7db48304dc823e6aff5",
+    "main_group_metrics.csv": "817cf67ca97b2eca7f096a3d04b13d6ee3e312d87a11ecb0dad83c9cc58a9ea0",
+    "pressure_absolute_mae.csv": "b2d14cf9560c928ce2591fda797035024adbb2d28fd2f0d325160fa155797468",
+    "pressure_contrasts.csv": "db6d3ab8db2b7bced5213f8e4af4b3a50d2cde6710ff93d6a63f1bed56c6730a",
+    "raw_member_hashes.json": "fdab3beef1bbd3166f2021b945d6cb4589775c573c9bae299fb6ecd696febe47",
+    "result_manifest.json": "249fb755806e72ed5feeeb3135827d45acb193cbefdb9541f0a3cad343458642",
+    "verification_e4b.json": "7d82e968df749c899fbf3299d5feb413b9e19d8ace32499727db55c70311b98f"
+  }
+}

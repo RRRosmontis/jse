@@ -1,0 +1,30 @@
+{
+  "created_at_utc": "2026-11-22T06:18:52.526902+00:00",
+  "passed": true,
+  "labels_read_after_complete_manifest": true,
+  "pre_label_manifest_sha256": "1cb6bac4120d32f550b4c130afa0303a2c16ab728f1067d823ced76259e85be9",
+  "checks": {
+    "tasks": 12,
+    "scenarios_per_task": 22,
+    "training_seeds": 3,
+    "origins_per_country_seed_scenario": 366,
+    "wide_prediction_rows": 289872,
+    "method_prediction_values": 2318976,
+    "duplicate_prediction_keys": 0,
+    "all_predictions_finite": true,
+    "all_alphas_finite": true,
+    "label_rows": 1098,
+    "label_duplicate_country_dates": 0,
+    "primary_units": 4,
+    "dynamic_mlp_05_included": false
+  },
+  "output_sha256": {
+    "scores_external_pressure_2024.csv": "30d6057d1a27c84748c0ba035864ab3d57f0a79285fef3dc767bcc99cae20941",
+    "contrasts_external_pressure_2024_secondary.csv": "cb1c3840dc0a434037b30bbb0ab52859b338685714c395f9095521155da927ae",
+    "contrasts_external_pressure_2024_by_country_scenario.csv": "d8978f8014b97717db5c6660c9200f798be6e75c65bc5d3089f3edbffa48ad77",
+    "metrics_external_pressure_2024.csv": "31f530ca0dfc90e9dd8b8cedee4cfda5c6a07743a4c1311680435a8453d4a695",
+    "worst_scenarios_external_pressure_2024.csv": "0ac7415c3d47a92619be2ffe4479edb1d51adeb16b546420b93a23620ff2c459",
+    "perturbation_seed_descriptives.csv": "8c9fc203eadc485205acb29c4a4a078d88d8558f6b287c84f8fc7eb7bf3a46c0"
+  },
+  "scores_sha256": "c1d08b3576dcf1b8a16d2bb3d92c43739800483978bf08345075f61ea33635a3"
+}

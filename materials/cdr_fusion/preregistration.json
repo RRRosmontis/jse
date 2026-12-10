@@ -1,0 +1,90 @@
+{
+  "version": "1.0.0",
+  "status": "frozen_before_any_cdr_selection_calibration_or_test_execution",
+  "date": "2026-11-22",
+  "method": "CDR-Fusion",
+  "target": "next-day official ECON-PowerCI consumption-side carbon intensity in kg CO2/MWh",
+  "evidence_identity": {
+    "development_2022_2023": "previously used research data; algorithmic split only, not pristine confirmatory data",
+    "external_2024": "retrospective replay; previously used in RQ1/RQ2 and sensitivity analyses",
+    "msgnet_external": "replicated_base_strict only",
+    "future_2025": "eligible only after method and all settings are frozen; otherwise development"
+  },
+  "units": {
+    "backbones": ["msgnet", "timexer"],
+    "training_modes": ["natural", "augmented"],
+    "countries": ["BEL", "DEU", "FRA"],
+    "seeds": [11, 22, 33],
+    "scenarios": 22,
+    "certificate_level": "0.95 per backbone x training_mode unit; no simultaneous claim across units"
+  },
+  "selection": {
+    "period": "validation2022",
+    "direction": "q * clip(alpha_base_02 * (y_pred_cross-y_pred_local), -B_h, B_h)",
+    "q": "I(cross-border observation available) * exp(-beta_missing*missing_ratio-beta_recency*recency/28)",
+    "unavailable": "missing_ratio>=1 or recency>=28",
+    "layers": "country x four bins: 2*I(missing_ratio>0.1)+I(recency>0)",
+    "cap_candidates_quantiles": [0.25, 0.5, 0.75, 0.9],
+    "cap_target": "selection empirical quantile of abs(y_true-y_pred_local) within country x reliability layer",
+    "cap_min_rows": 100,
+    "cap_fallback": "country-level selection quantile if layer has fewer than cap_min_rows",
+    "cap_selection_protocol": "Jan1-Jun30 2022 cap fit; Jul1-Dec27 2022 mock calibration and selection-only scoring; choose the cap-quantile x UCB pair with smallest mock MAE, then larger active-dose coverage, then smaller quantile, then Hoeffding; recompute selected cap on full validation2022 and freeze the selected UCB",
+    "ucb_candidates": ["heterogeneous-range Hoeffding", "common-range Maurer-Pontil empirical Bernstein"],
+    "ucb_selection": "one UCB per unit chosen using selection2022 only; no post-calibration choice and no same-budget min of two bounds",
+    "selection_only_optimism": "cap/UCB mock scoring is for selection only and need not be a valid certificate; final 2023 calibration is never used to choose the cap or UCB"
+  },
+  "dose_grid": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "calibration": {
+    "period": "development2023",
+    "macroblock_days": 14,
+    "complete_blocks_only": true,
+    "expected_complete_blocks": 25,
+    "daily_aggregation": "equal country x scenario x seed design weights; per-seed absolute errors, never seed-mean predictions before absolute error",
+    "layer_contribution": "zero-filled country x layer contribution within each complete date macroblock",
+    "min_occupied_rows": 100,
+    "min_occupied_blocks": 5,
+    "ineligible_layer_action": "local fallback",
+    "bound": "forecast-time q and selection-frozen cap; heterogeneous block radii for Hoeffding or their preregistered common maximum for empirical Bernstein",
+    "ucb": "one selection-frozen candidate: independent unequal-range Hoeffding OR common-range Maurer-Pontil empirical Bernstein with unbiased sample variance and log(2/epsilon)",
+    "delta": 0.05,
+    "delta_allocation": "equal over 12 country-layers x 4 positive doses; lambda=0 is deterministic and consumes no delta",
+    "selection_rule": "maximum grid dose with UCB<=0; if none, zero",
+    "independence": "macroblocks must be assumed independent conditional on selection/design; contiguous blocks alone do not prove independence"
+  },
+  "deployment": {
+    "dose_lookup": "forecast-time country x reliability layer; dose map fixed until revocation or a new independent calibration",
+    "unseen_or_insufficient_or_revoked": "local fallback",
+    "q_zero": "effective local prediction even if a positive layer dose exists",
+    "revocation": "future blocks only; no retroactive correction and no anytime guarantee",
+    "guarantee": "deployment-distribution expected paired excess MAE under stable layer-conditional paired-loss means, not realized finite-sample MAE"
+  },
+  "test": {
+    "period": "2024-01-01 through 2024-12-31",
+    "all_22_scenarios": true,
+    "all_366_dates": true,
+    "no_2024_reselection": true,
+    "bootstrap": "14-day circular block, 2000 draws, seed 20261105",
+    "primary_metrics": ["country-equal MAE", "paired excess MAE vs local and fixed_R_02", "active certified-dose coverage", "mean certified dose", "fallback rate", "cap binding", "UCB width", "fixed-gain retention"]
+  },
+  "simulation": {
+    "monte_carlo_repetitions": 1000,
+    "seed": 20261122,
+    "primary_distribution": "finite discrete joint distribution with exactly enumerable conditional paired risks",
+    "required_conditions": ["independent_stationary", "state_occupancy_drift", "unseen_state", "heavy_tail", "weak_serial_dependence", "mnar_stable", "mnar_conditional_shift", "conditional_sign_flip_no_revocation", "conditional_sign_flip_delayed_revocation", "multiple_selection_candidates", "repeated_recalibration_invalid"],
+    "violation_definition": "true deployment expected excess risk >0; realized positive test error reported separately"
+  },
+  "required_comparators": ["local", "direct_C", "fixed_R_02", "pressure_fixed_alpha", "mono_full", "binary_LTT_equal_total_delta", "global_certificate", "online_hedge"],
+  "required_ablations": ["no_UCB", "no_multiplicity_control", "row_level_invalid", "selection_calibration_not_separated_invalid", "no_absolute_cap_invalid", "no_drift_revocation", "missing_only", "recency_only", "worst_scenario_direction_selection"],
+  "sensitivities": {
+    "dose_grids": [[0.0, 0.5, 1.0], [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]],
+    "macroblock_days": [7, 28],
+    "cap_quantiles": [0.25, 0.5, 0.75, 0.9],
+    "delta": [0.01, 0.1]
+  },
+  "acceptance": {
+    "coverage": "compliant simulations compatible with nominal level and Monte Carlo error",
+    "failure_exposure": "serial dependence or conditional drift without valid revocation must be reported, not hidden",
+    "utility": "report active-dose coverage and fixed-gain retention; if almost always local or no utility gain over binary/fixed comparators, do not claim practical superiority",
+    "independent_verification": "separate implementation or raw-row recomputation required"
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "protocol_id": "E1_strong_baselines_v1",
+  "frozen_at": "2026-11-25T13:40:00+08:00",
+  "status": "frozen_amendment_1_before_formal_run",
+  "evidence_role": "retrospective_supplementary",
+  "important_limit": "2024 labels have already been read in prior work; E1 cannot become a new confirmatory holdout and does not alter the original frozen MSGNet R-L primary result.",
+  "target": "official ECON-PowerCI consumption-side carbon intensity, kg CO2/MWh",
+  "countries": [
+    "FRA",
+    "DEU",
+    "BEL"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "dates": {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "expected": 366
+  },
+  "inputs": {
+    "per_seed_predictions": {
+      "path": "materials/final_2024_results/predictions_per_seed_frozen.csv",
+      "sha256": "ea0be7e111ce0441434b7846f6e628d1231f78508985832e771d17de86314967"
+    },
+    "labels": {
+      "path": "materials/实验交接_20261120/核查资料/econ.csv",
+      "sha256": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923"
+    },
+    "stack_training": {
+      "path": "materials/cdr_fusion/replay_v1_all_units/data/dev/msgnet__natural__validation.csv",
+      "sha256": "62bf4fe0c2747b8ff26816da4587fd7a72479adcceca6ba98063677080c46077",
+      "split": "validation",
+      "year": 2022,
+      "scenario": "natural",
+      "rows_per_country": 1083,
+      "note": "361 target days x 3 seeds; uses only 2022 natural-row out-of-sample MSGNet L/C predictions"
+    },
+    "prior_scores": {
+      "path": "materials/final_2024_results/scores_2024.json",
+      "sha256": "dffd81aeb87dfe7d371d77252d7fb27746013eaef804a7b05299155a6c2e432e"
+    },
+    "prior_baseline_results": {
+      "path": "materials/final_2024_secondary_results/frozen/baseline_intervals_secondary_2024.csv",
+      "sha256": "06c00a4ba04c316206aab78fd78fc6ec1a74cd360af8ba96931212bcc2c8856f"
+    }
+  },
+  "frozen_alpha": {
+    "BEL": 0.55,
+    "DEU": 0.45,
+    "FRA": 0.45
+  },
+  "methods": {
+    "L": "frozen per-seed pred_L",
+    "C": "frozen per-seed pred_C",
+    "R": "frozen per-seed pred_R; alpha is country-specific and was selected on 2022 validation natural rows before 2024 evaluation",
+    "latest": "observed local target-country CI at D-2; baseline has no training seed and is paired to every seed",
+    "weekly": "observed local target-country CI at D-7; baseline has no training seed and is paired to every seed",
+    "equal": "0.5*L + 0.5*C, computed per seed before absolute error",
+    "stack": "country-specific affine combination intercept + bL*L + bC*C"
+  },
+  "stacking": {
+    "fit_rows": "all natural validation target-country rows for the country, all three seeds, equal row weight",
+    "objective": "minimize sum_i |y_i - (b0 + bL*L_i + bC*C_i)|",
+    "solver": "scipy.optimize.linprog method=highs with nonnegative absolute-error residuals",
+    "tie_break": "add 1e-8*(|b0|+|bL|+|bC|) to the LP objective; this is a small penalty, not a strict lexicographic tie-break",
+    "constraints": "no sign, sum-to-one or intercept restriction; coefficient box [-1e6,1e6] is numerical safety only and must not bind",
+    "freeze": "coefficients fit once on 2022 and frozen before applying to 2024; no 2023 or 2024 rows enter the fit",
+    "report": [
+      "all fitted coefficients",
+      "LP objective",
+      "minimum constraint slack",
+      "coefficient_at_box_bound"
+    ],
+    "role": "secondary descriptive comparator only; not part of the Holm primary family",
+    "generation_limit": "2022 stack training predictions come from the 2019-2021 rolling development model generation, while 2024 L/C predictions come from the 2019-2023 frozen generation; R-stack is therefore a nonstationary secondary comparator",
+    "level_shift": "2022 and 2024 country levels differ materially; a 2022 fitted intercept is not assumed transportable"
+  },
+  "aggregation": {
+    "primary": "for each seed, absolute error by country/date/method; average absolute errors across seeds within country/date; equal weight countries",
+    "baseline_seed_handling": "latest/weekly are deterministic across seeds; pair each baseline error to each seed's R error, then average paired errors as specified above",
+    "forbidden": "do not average predictions across seeds before absolute error; do not pool country-date-seed rows as independent samples",
+    "note_on_seed_symmetry": "All three seeds are present for every country/date; seed means are therefore balanced arithmetic means of per-seed absolute errors."
+  },
+  "primary_family": {
+    "comparisons": [
+      "R-latest",
+      "R-weekly",
+      "R-equal"
+    ],
+    "direction": "negative difference means R has lower MAE",
+    "family_size": 3,
+    "multiplicity": "Holm adjustment over the three two-sided bootstrap p-values at family alpha=0.05",
+    "claim_rule": "claim R outperforms a comparator only when the Holm-adjusted p<0.05 and the point difference is negative; otherwise report insufficient evidence or worsening",
+    "role": "all three are retrospective supplementary comparisons; the historical MSGNet R-L result remains the only original confirmatory result"
+  },
+  "bootstrap": {
+    "unit": "complete target dates, with all countries retained jointly",
+    "block_days": 14,
+    "circular": true,
+    "draws": 2000,
+    "seed": 20261105,
+    "draw_algorithm": "numpy.random.default_rng(20261105).integers(0,n,(draws,ceil(n/block_days))) with circular indices, matching the frozen 2024 scorer",
+    "ci": "95% percentile interval of the resampled equal-country mean paired difference",
+    "p_value": "center each country's daily paired-difference series at its observed mean; resample jointly; p=(1+count(|bootstrap equal-country mean|>=|observed equal-country mean|))/(draws+1)",
+    "secondary_country_intervals": "same bootstrap within each country; exploratory and unadjusted"
+  },
+  "secondary_metrics": {
+    "country_mae": "mean absolute error within country over dates and seed-averaged errors",
+    "equal_country_mae": "arithmetic mean of the three country MAEs",
+    "rmse": "country RMSE from seed/date squared errors, then equal-country mean",
+    "mase": {
+      "numerator": "method country MAE on 2024",
+      "denominator": "mean absolute lag-7 difference for each country over all 1794 target dates 2019-02-01 through 2023-12-30; D-7 labels before the target window are read from the full label file and are available",
+      "country_equal": "equal-country mean of country MASE",
+      "expected_pairs": 1794
+    },
+    "high_carbon": {
+      "prespecified_primary": "2019-2023 country-specific p90 realized-label threshold; report 2024 hit count and flag empty sets as not estimable",
+      "post_hoc_descriptive_set": "within-2024 country-specific top decile of realized labels (37 dates per country in this dataset)",
+      "role": "both are descriptive; the post-hoc set uses 2024 outcomes and cannot support inference or deployment claims",
+      "training_p90_set_empty_flag_required": true
+    },
+    "leave_one_country_out": "for each excluded country, average the two remaining country MAEs",
+    "country_contribution": "per-country one-third contribution to the equal-country difference, reported alongside its share of the total difference"
+  },
+  "sensitivity": {
+    "seed_mean_predictions": "average seed predictions first, then absolute error; labelled sensitivity only",
+    "bootstrap_block_lengths": [
+      7,
+      28
+    ],
+    "leave_one_country_out": true,
+    "mase_scale_period": "fixed as above; no alternative denominator may replace it after seeing results"
+  },
+  "reproduction_checks": {
+    "row_count": 3294,
+    "country_date_count": 1098,
+    "no_missing_or_duplicate_country_date_seed": true,
+    "baseline_expected": {
+      "latest_equal_country_mae": 24.432396178479056,
+      "weekly_equal_country_mae": 29.41964926122951,
+      "tolerance": 1e-08
+    },
+    "prior_primary_R_minus_L": {
+      "difference": -0.913893207033372,
+      "ci95": [
+        -1.4849954713913176,
+        -0.38017053066407885
+      ],
+      "tolerance": 1e-10
+    },
+    "failure_action": "stop and investigate; do not alter the three-comparison family or aggregation"
+  },
+  "outputs_required": [
+    "run_manifest.json",
+    "predictions_e1_2024.csv",
+    "metrics_e1_by_country.csv",
+    "main_family_e1.csv",
+    "country_family_e1.csv",
+    "daily_differences_e1.csv",
+    "stack_coefficients_e1.json",
+    "stack_secondary_e1.csv",
+    "sensitivity_e1.json",
+    "verification_e1.json"
+  ],
+  "protocol_version": "1.1",
+  "freeze_type": "pre_computation_freeze_not_preregistration",
+  "known_information_before_freeze": [
+    "2024 labels and the historical MSGNet R-L result were already read",
+    "report 19 latest/weekly baseline MAEs were already known",
+    "the comparator set was proposed after reading the 2024 main result and before any E1 score was computed",
+    "a pre-run audit found 2022-to-2024 level drift and binding coefficients in the initial affine-stack box"
+  ],
+  "amendment_log": [
+    {
+      "amendment": 1,
+      "date": "2026-11-25",
+      "before_formal_E1_scores": true,
+      "changes": [
+        "removed affine stacking from the inferential primary family because 2022 and 2024 use different model generations, 2022 is an early-stop/alpha-selection year, and the level shift makes a 2022 intercept nonstationary",
+        "primary family is now R-latest, R-weekly and R-equal with Holm family size 3; stacking is retained only as an unadjusted secondary comparator",
+        "widened the affine-stack coefficient box to +/-1e6 so that no coefficient bound is intended to bind; report the LP objective, minimum constraint slack and bound flag",
+        "fixed MASE to use all 1794 target dates in 2019-02-01..2023-12-30 with labels at D-7 outside the target window available",
+        "replaced empty 2019-2023 p90 high-carbon analysis with a clearly retrospective within-2024 top-decile diagnostic; the empty training-threshold set is reported as a design failure, not an estimate"
+      ],
+      "diagnostic_estimates_used_to_select_claims": true,
+      "diagnostic_estimates_seen": true
+    }
+  ],
+  "secondary_meta_comparators": {
+    "stack_affine": "unadjusted descriptive R-stack contrast; no confirmatory or strong-baseline claim",
+    "note": "equal is in the primary family because it requires no fitted meta-parameter; affine stacking is not"
+  },
+  "label_flag_note": "2024 has one F-flag label at DEU 2024-03-31; quality=all remains the frozen scoring population and the flag is disclosed.",
+  "diagnostic_estimates_seen_before_amendment": true,
+  "decision_basis": [
+    "the initial affine stack had a binding +/-10 coefficient box and used a different model generation from 2024",
+    "2022 was also the early-stop and alpha-selection year; a 2022 intercept is not transportable across the large level shift",
+    "the 2019-2023 p90 high-carbon set contained no 2024 dates, so its mean is not estimable",
+    "the primary three-comparison set contains only comparators that require no fitted meta-parameter",
+    "the 2024 point estimates were seen before this pre-computation amendment; they are not used to upgrade evidence"
+  ],
+  "diagnostic_estimates_used_to_select_claims": true,
+  "used_to_upgrade_claim": false,
+  "claim_selection_detail": "Point estimates were not used to upgrade any claim. Pre-run diagnostics were used only to remove an invalid cross-generation affine comparator from the Holm family and to prevent an empty high-carbon set from being reported as an estimate."
+}

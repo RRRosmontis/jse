@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-23",
+  "status": "complete: all preregistered computations and independent verifications passed; practical fusion stopped by gates",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4792,
+      "sha256": "aa219dc111d11e5ff3870744ebf0223c540e663d80e523a15f60a3f0925232d6"
+    },
+    {
+      "path": "preregistration.json",
+      "bytes": 6384,
+      "sha256": "8b17816e91b3b2752e54958d5ac49c53e70f01add026cc88f80a64b0325890a5"
+    },
+    {
+      "path": "THEOREM.md",
+      "bytes": 6008,
+      "sha256": "3f4caac7c082a047097f5ceac35532d19f625be0964c756eb2f1ee22cbb11c51"
+    },
+    {
+      "path": "preregistration_v2.json",
+      "bytes": 6056,
+      "sha256": "e430b66d591d0c9ff312190350ccbfd6685a85647134b96291abb5916e0eb416"
+    },
+    {
+      "path": "THEOREM_V2.md",
+      "bytes": 5549,
+      "sha256": "7f318a8dec25c4969cf1ba3c3bd4cb2a0dc2bff44929c26d65b0a3e0b520f7ae"
+    },
+    {
+      "path": "preregistration_asymptotic.json",
+      "bytes": 6674,
+      "sha256": "95dce71180015336af1b0b4518885f9c9f0454ea5e2e7e475d043865d26b2f2c"
+    },
+    {
+      "path": "THEOREM_ASYMPTOTIC.md",
+      "bytes": 3317,
+      "sha256": "6593ffd5b1ee6aa7e825c4036ad4b8c3016266b627366934aff9d85b74e63a15"
+    },
+    {
+      "path": "POWER_FAILURE.md",
+      "bytes": 3944,
+      "sha256": "3cb2564eeccb414d4a7cd4748286f9cb29c60e0a4254411097a35e2ae2187eea"
+    },
+    {
+      "path": "SIMULATION_RESULTS.md",
+      "bytes": 4644,
+      "sha256": "7d08deefeaa329010c9741efa5cd695038b2be304cf9a48763017d8597f6db15"
+    },
+    {
+      "path": "SIMULATION_V2_RESULTS.md",
+      "bytes": 3249,
+      "sha256": "c287177f59583abddde5787aafd0921f5c52e15262d93c6c509680bd44bf4c16"
+    },
+    {
+      "path": "ASYMPTOTIC_SIMULATION_RESULTS.md",
+      "bytes": 4769,
+      "sha256": "630779879166f299a0893e2276f7f9e507d03bba77a0a8a303768dd2919f6f03"
+    },
+    {
+      "path": "CMB_SIMULATION_REVIEW.md",
+      "bytes": 13576,
+      "sha256": "7d5936cb21cf627c9829710226dd4c565f5edd47c4eaa258c616088b6b8ec08c"
+    },
+    {
+      "path": "key_boundary_receipt.json",
+      "bytes": 2443,
+      "sha256": "7e006fe028dd43b361d87c81b3666419be0df74c4493075fbbd4a78210c84644"
+    },
+    {
+      "path": "V1_INDEPENDENT_VERIFICATION.md",
+      "bytes": 14997,
+      "sha256": "4df3af44f366e30db15736af011c7c6220da580f3af57de34838d8a36bede5c0"
+    },
+    {
+      "path": "replay_v1_complete.tar.gz",
+      "bytes": 23550757,
+      "sha256": "1bb3bc8e199e9276f388e1c734dcb8f090be29fd33399321cddc4c62495addc8"
+    },
+    {
+      "path": "v2_exact_complete.tar.gz",
+      "bytes": 159343,
+      "sha256": "d17e120e13a757efa11294ffaec2271cb02112d4490eddfa4a13ddf3fdc481be"
+    },
+    {
+      "path": "cmb_development_results.tar.gz",
+      "bytes": 1804839,
+      "sha256": "0a54c94d6ac09badc34a6846d93e98af792610613d658eab425030f65e8348d2"
+    },
+    {
+      "path": "../reports/24_CDR-Fusion双轨方法与风险准入评价_20261123.md",
+      "bytes": 13579,
+      "sha256": "9a439b62cdbd7bc41dbf65291899b0ea97e96bf170b78a6ea7ab888f0c2ea663"
+    },
+    {
+      "path": "CMB_REAL_2023_INDEPENDENT_VERIFICATION.md",
+      "bytes": 9923,
+      "sha256": "3e7397078a47b8d182eb00253602eb29c0f724250dd59ae5451a1d068bd8828e"
+    },
+    {
+      "path": "cmb_real_2023_independent_verify.py",
+      "bytes": 26563,
+      "sha256": "4586be1b2238df91e5221969526b7d42da077ff5868e6c9f38dcf021adbf21b0"
+    }
+  ],
+  "real_2024_cmb_run": false,
+  "new_period_run": false,
+  "independent_verification": {
+    "v1": "pass",
+    "v2_adversarial": "pass",
+    "cmb_simulation": "pass",
+    "cmb_real_2023": "pass"
+  },
+  "primary_2023_nonvacuity_gate": false
+}

@@ -1,0 +1,15 @@
+{
+  "labels_read": true,
+  "read_after_prelabel_manifest": true,
+  "pre_label_manifest_sha256": "1cb6bac4120d32f550b4c130afa0303a2c16ab728f1067d823ced76259e85be9",
+  "label_provenance": {
+    "source_path": "/data/public/AgentX/paper-xb/核查资料/econ.csv",
+    "source_sha256": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923",
+    "rows": 1098,
+    "flags": {
+      "N": 1097,
+      "F": 1
+    }
+  },
+  "read_at_utc": "2026-11-22T06:18:16.155588+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "status": "exploratory",
+  "evidence_role": "mechanism_input_sensitivity_replicated_base_strict",
+  "units": [
+    "FRA",
+    "DEU",
+    "BEL"
+  ],
+  "seed": 11,
+  "scenarios": 12,
+  "n_predictions": 13176,
+  "clean_max_abs_vs_task": 5.684341886080802e-14,
+  "no_mae_or_R": true,
+  "pilot_versions": [
+    "pilot_v1",
+    "pilot_v2"
+  ],
+  "files": {
+    "e5b_input_stress_v1.json": {
+      "sha256": "36735692d03bfd52ff52f0416e97cee87407c69e688a272d940e2b55c05a9bda",
+      "bytes": 6424
+    },
+    "e5b_input_stress.py": {
+      "sha256": "a26e0c967a162ddd26ce84022cb35c0370eb9d8a850d463111c3ae122e689c72",
+      "bytes": 8570
+    },
+    "results/predictions_e5b.csv": {
+      "sha256": "09544c8ef183b5af8ee54f778ab379d369168a831eedc6bd097a9820147c9fec",
+      "bytes": 878001
+    },
+    "results/summary_e5b.csv": {
+      "sha256": "e4067f8faa1403821a27a02b98950e89d61feb23a6e40d33471bd1a81743be53",
+      "bytes": 2284
+    },
+    "results/verification_e5b.json": {
+      "sha256": "f588d3d767f5d3b93d4bd51bb583b5f4080332e033c55db58a50350a8f04268b",
+      "bytes": 893
+    },
+    "results/remote_run_manifest.json": {
+      "sha256": "cd5a53384840fc09c0367dc8bb82d4db7b0dd8af80d42911cf28ebea89e1f7a4",
+      "bytes": 591
+    },
+    "smoke_fra_s11_20261125.json": {
+      "sha256": "b6c976765a70b296d467d02abc5a58753a7af6d3013be8ce6bdb2a954dde2f57",
+      "bytes": 2983
+    }
+  },
+  "evidence_note": "v1 independent review FAIL; v3 quick four-point independent PASS; target_history_missing is local_ci; 1-minute freeze window is weak preregistration"
+}

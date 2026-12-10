@@ -1,0 +1,919 @@
+{
+  "B": 9999,
+  "L": [
+    [
+      0.0,
+      -0.08322743289986528,
+      -0.08421693376700079,
+      -0.08502525286449217,
+      -0.085536501792862
+    ],
+    [
+      0.0,
+      -0.0824002087237458,
+      -0.08266262286120256,
+      -0.0828749512891179,
+      -0.08303339391326636
+    ],
+    [
+      0.0,
+      -0.0819107602577898,
+      -0.08169404413277026,
+      -0.0814768298370811,
+      -0.08125077951148059
+    ],
+    [
+      0.0,
+      -0.08388676435283261,
+      -0.0855820010037985,
+      -0.08716216318048388,
+      -0.0885085868554943
+    ],
+    [
+      0.0,
+      -0.09633713611705591,
+      -0.10444196737403783,
+      -0.10939607402572887,
+      -0.10928253459223457
+    ],
+    [
+      0.0,
+      -0.08701630806762845,
+      -0.09012876217752233,
+      -0.09216681687753514,
+      -0.0930908261207905
+    ],
+    [
+      0.0,
+      -0.08272214519240949,
+      -0.08317177627364566,
+      -0.08350127067857138,
+      -0.08359828498970369
+    ],
+    [
+      0.0,
+      -0.10037036942756394,
+      -0.11269302784948876,
+      -0.12207250064273945,
+      -0.1283715606054849
+    ],
+    [
+      0.0,
+      -0.0959304928611334,
+      -0.10592625418918132,
+      -0.11202963997660462,
+      -0.11538871970628281
+    ],
+    [
+      0.0,
+      -0.08353887206556544,
+      -0.08462544331940021,
+      -0.08525474270122832,
+      -0.0854362682026025
+    ],
+    [
+      0.0,
+      -0.08296293521312688,
+      -0.08370290049688099,
+      -0.08436453652223998,
+      -0.08490877826830703
+    ],
+    [
+      0.0,
+      -0.08726617544896467,
+      -0.09140407590638389,
+      -0.09444233917726905,
+      -0.09629025647805928
+    ]
+  ],
+  "U": [
+    [
+      0.0,
+      0.08302707753644738,
+      0.08203757666931187,
+      0.08122925757182049,
+      0.08071800864345066
+    ],
+    [
+      0.0,
+      0.08385430171256686,
+      0.0835918875751101,
+      0.08337955914719476,
+      0.0832211165230463
+    ],
+    [
+      0.0,
+      0.08434375017852286,
+      0.0845604663035424,
+      0.08477768059923156,
+      0.08500373092483207
+    ],
+    [
+      0.0,
+      0.08236774608348005,
+      0.08067250943251417,
+      0.07909234725582878,
+      0.07774592358081836
+    ],
+    [
+      0.0,
+      0.06991737431925675,
+      0.061812543062274836,
+      0.05685843641058379,
+      0.05697197584407809
+    ],
+    [
+      0.0,
+      0.0792382023686842,
+      0.07612574825879032,
+      0.07408769355877752,
+      0.07316368431552214
+    ],
+    [
+      0.0,
+      0.08353236524390317,
+      0.083082734162667,
+      0.08275323975774128,
+      0.08265622544660897
+    ],
+    [
+      0.0,
+      0.06588414100874873,
+      0.05356148258682391,
+      0.044182009793573215,
+      0.03788294983082776
+    ],
+    [
+      0.0,
+      0.07032401757517925,
+      0.06032825624713134,
+      0.05422487045970805,
+      0.05086579073002986
+    ],
+    [
+      0.0,
+      0.08271563837074722,
+      0.08162906711691245,
+      0.08099976773508434,
+      0.08081824223371016
+    ],
+    [
+      0.0,
+      0.08329157522318578,
+      0.08255160993943167,
+      0.08188997391407268,
+      0.08134573216800563
+    ],
+    [
+      0.0,
+      0.07898833498734799,
+      0.07485043452992877,
+      0.07181217125904363,
+      0.06996425395825338
+    ]
+  ],
+  "active_coverage": 0.0,
+  "any_safe": false,
+  "anytime": false,
+  "asymptotic": true,
+  "chunk_size": 128,
+  "date_max": "2023-12-16",
+  "date_min": "2023-01-01",
+  "degeneracy_removed_from_max": false,
+  "distribution_free": false,
+  "dose_grid": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "ell": 14,
+  "finite_sample": false,
+  "hac": {
+    "absolute_tolerance": 1e-12,
+    "all_positive_degenerate": false,
+    "degenerate": [
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "diagnostic_only": true,
+    "gamma0": [
+      [
+        0.0,
+        0.0025381926527724002,
+        0.010154613954260932,
+        0.022821407501522284,
+        0.04060112312216161
+      ],
+      [
+        0.0,
+        5.035216654043866e-05,
+        0.0002011640707443476,
+        0.0004506655295869701,
+        0.0008004582845181742
+      ],
+      [
+        0.0,
+        4.8243775270254826e-05,
+        0.00019306150166350583,
+        0.0004347253122247587,
+        0.0007734282399380778
+      ],
+      [
+        0.0,
+        0.001342165773840106,
+        0.005369577705178502,
+        0.012072887099084169,
+        0.02146482402097605
+      ],
+      [
+        0.0,
+        0.03621008689071327,
+        0.1422928323532159,
+        0.3167006855545912,
+        0.552478486628184
+      ],
+      [
+        0.0,
+        0.004494840419191654,
+        0.017790398393714307,
+        0.03961920654990575,
+        0.06955694615800452
+      ],
+      [
+        0.0,
+        0.00016202556458637954,
+        0.0006455669690368351,
+        0.0014486895763581378,
+        0.0025395752415761147
+      ],
+      [
+        0.0,
+        0.0322767573517895,
+        0.12762461658347254,
+        0.2853365813832434,
+        0.503574345272387
+      ],
+      [
+        0.0,
+        0.003914948596081873,
+        0.015251547911520566,
+        0.033955079173745524,
+        0.059988960240711854
+      ],
+      [
+        0.0,
+        8.667315141970165e-05,
+        0.0003423253747179578,
+        0.0007642556221685255,
+        0.0013472279211342564
+      ],
+      [
+        0.0,
+        2.5948291411471745e-05,
+        0.00010340770630775827,
+        0.0002323279175441296,
+        0.00041226450690054207
+      ],
+      [
+        0.0,
+        0.0005756785095962154,
+        0.0022609816670983666,
+        0.004976391703787433,
+        0.0086910027716867
+      ]
+    ],
+    "lag": 14,
+    "lrv": [
+      [
+        0.0,
+        0.00216984387130264,
+        0.008737740692405727,
+        0.01951584645653606,
+        0.03448143518020792
+      ],
+      [
+        0.0,
+        3.9585431711011816e-05,
+        0.00016118745092675237,
+        0.00036656369099897113,
+        0.0006604100693176414
+      ],
+      [
+        0.0,
+        3.602196016250521e-05,
+        0.00014615706519528507,
+        0.00033071521447161807,
+        0.0005895717988416543
+      ],
+      [
+        0.0,
+        0.0010557647804943992,
+        0.004254850734084021,
+        0.009552633813199221,
+        0.01689744626159258
+      ],
+      [
+        0.0,
+        0.04972855986313599,
+        0.19708608632042948,
+        0.4470469450966118,
+        0.79670272031712
+      ],
+      [
+        0.0,
+        0.004683207765050239,
+        0.01855067119537097,
+        0.041817702442626045,
+        0.0747141311681093
+      ],
+      [
+        0.0,
+        0.00016812895198627228,
+        0.0006593389871312297,
+        0.001465447300239722,
+        0.0025908755193795262
+      ],
+      [
+        0.0,
+        0.042421240772770215,
+        0.16871832327492128,
+        0.3803651866366578,
+        0.6787243070581953
+      ],
+      [
+        0.0,
+        0.008793512367506669,
+        0.03515109407538698,
+        0.08042515309467745,
+        0.14389015021480023
+      ],
+      [
+        0.0,
+        0.0001539042527446057,
+        0.0006076972247298598,
+        0.001398393443049489,
+        0.0024946764680735148
+      ],
+      [
+        0.0,
+        3.287725905791247e-05,
+        0.00013316290440110125,
+        0.0003036704750170166,
+        0.0005434364994600063
+      ],
+      [
+        0.0,
+        0.0011422616111099696,
+        0.0045419217576600085,
+        0.010156491156066214,
+        0.01810788093981446
+      ]
+    ],
+    "relative_tolerance": 1e-08,
+    "removed_from_raw_max": false
+  },
+  "hac_diagnostic_only": true,
+  "layers": {
+    "BEL|0": {
+      "active_weight": 0.16220779220779227,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 11241,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "BEL|1": {
+      "active_weight": 0.025194805194805197,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 1746,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "BEL|2": {
+      "active_weight": 0.01800865800865801,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 1248,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "BEL|3": {
+      "active_weight": 0.127922077922078,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 8865,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "DEU|0": {
+      "active_weight": 0.14991341991342,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 10389,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "DEU|1": {
+      "active_weight": 0.03701298701298702,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 2565,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "DEU|2": {
+      "active_weight": 0.0047619047619047615,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 24,
+      "occupied_rows": 330,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "DEU|3": {
+      "active_weight": 0.14164502164502174,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 9816,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "FRA|0": {
+      "active_weight": 0.15679653679653688,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 10866,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "FRA|1": {
+      "active_weight": 0.029480519480519485,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 2043,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "FRA|2": {
+      "active_weight": 0.009393939393939394,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 651,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    },
+    "FRA|3": {
+      "active_weight": 0.1376623376623377,
+      "audit_failure": false,
+      "certified_dose": 0.0,
+      "degenerate_doses": [],
+      "harm_sequence_reached": [
+        1.0
+      ],
+      "harm_suffix": [],
+      "max_safe_prefix": 0.0,
+      "min_harm_suffix": null,
+      "occupied_blocks": 25,
+      "occupied_rows": 9540,
+      "qualified_support": true,
+      "reason_code": "insufficient_evidence",
+      "safe_prefix": [],
+      "safe_sequence_reached": [
+        0.25
+      ],
+      "state": "insufficient"
+    }
+  },
+  "max_coordinates": 48,
+  "mean": [
+    [
+      0.0,
+      -0.0011298194049907887,
+      -0.0021193202721263072,
+      -0.00292763936961768,
+      -0.003438888297987513
+    ],
+    [
+      0.0,
+      -0.00030259522887131764,
+      -0.0005650093663280755,
+      -0.0007773377942434052,
+      -0.0009357804183918735
+    ],
+    [
+      0.0,
+      0.00018685323708467953,
+      0.00040356936210422784,
+      0.0006207836577933829,
+      0.0008468339833938935
+    ],
+    [
+      0.0,
+      -0.0017891508579581242,
+      -0.003484387508924012,
+      -0.00506454968560939,
+      -0.006410973360619813
+    ],
+    [
+      0.0,
+      -0.014239522622181424,
+      -0.022344353879163333,
+      -0.027298460530854385,
+      -0.027184921097360076
+    ],
+    [
+      0.0,
+      -0.0049186945727539635,
+      -0.00803114868264785,
+      -0.010069203382660655,
+      -0.010993212625916023
+    ],
+    [
+      0.0,
+      -0.0006245316975350053,
+      -0.001074162778771179,
+      -0.0014036571836968938,
+      -0.0015006714948292072
+    ],
+    [
+      0.0,
+      -0.018272755932689448,
+      -0.030595414354614263,
+      -0.03997488714786496,
+      -0.04627394711061041
+    ],
+    [
+      0.0,
+      -0.013832879366258913,
+      -0.02382864069430683,
+      -0.02993202648173012,
+      -0.033291106211408315
+    ],
+    [
+      0.0,
+      -0.001441258570690959,
+      -0.0025278298245257178,
+      -0.003157129206353831,
+      -0.003338654707728007
+    ],
+    [
+      0.0,
+      -0.0008653217182523925,
+      -0.0016052870020065067,
+      -0.0022669230273654837,
+      -0.0028111647734325477
+    ],
+    [
+      0.0,
+      -0.005168561954090182,
+      -0.009306462411509396,
+      -0.012344725682394551,
+      -0.014192642983184794
+    ]
+  ],
+  "method": "raw_signed_max_cmb",
+  "n_days": 350,
+  "numerical_stability": {
+    "decisions_match": true,
+    "primary_signature": [
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ]
+    ],
+    "q_harm_relative_difference": 0.003133752671371566,
+    "q_safe_relative_difference": 0.004455622484494863,
+    "secondary_signature": [
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ],
+      [
+        0.0,
+        "insufficient_evidence"
+      ]
+    ],
+    "stable": true,
+    "tolerance": 0.02
+  },
+  "numerically_stable": true,
+  "q_harm": 0.08209761349487449,
+  "q_safe": 0.08415689694143817,
+  "rank": 9500,
+  "reason_code": null,
+  "seed": 20261125,
+  "state": "complete",
+  "support_removed_from_max": false,
+  "unit_local": true
+}

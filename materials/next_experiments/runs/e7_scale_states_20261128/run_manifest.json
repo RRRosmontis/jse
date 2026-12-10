@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "46836be8c2cf82b30b404e6d1362276451634756994de2eb79353fc0ae7d46de",
+  "script_sha256": "3f9a4037f265540892ccfa6344cd863fae36c4b5ad17a4bb0182c65f18d217fa",
+  "result_manifest_sha256": "7521eb9b31c0cf9181a838eede9821e3e5946c242c55861dcb1491366636e86e",
+  "python": "3.13.15",
+  "pandas": "3.1.1",
+  "numpy": "2.5.3",
+  "output_hashes": {
+    "attribution_decomposition.csv": "d4ae4cf368721f9982f4541ef1ebbfd718fcddb9c9160e6a0baedbafcc8d306d",
+    "normalized_contrasts.csv": "3ba572fbb2a0622e2307d0b885d0765318d39a34eb8c2e999111bb032a70be60",
+    "normalized_metrics.csv": "23e7a9e43d3f073cee25bd11422a295b4da4842cc04bc69caece780ed1671475",
+    "state_strata.csv": "ec8d83ceef2d6581a823f133234059febf095c6f11d78161f475ea73767ea1de",
+    "verification_e7.json": "0095813cb99571cac22c1f4a2710704483ce33486dcc354d980c1c765200fecf"
+  }
+}

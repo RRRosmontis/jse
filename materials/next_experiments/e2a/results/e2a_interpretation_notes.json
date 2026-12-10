@@ -1,0 +1,15 @@
+{
+  "status": "post_verification_interpretation_notes",
+  "primary_claim": "no evidence beyond a local-only ensemble",
+  "gain_reproduction": {
+    "R_minus_L": -0.913893207033372,
+    "R_LL_common_minus_L": -0.890698977,
+    "fraction": 0.974527,
+    "calculation": "0.890698977 / 0.913893207"
+  },
+  "country_caution": "Country-specific intervals are unadjusted and signs differ: FRA negative, DEU positive, BEL uncertain. No country-specific specificity claim.",
+  "l2_vs_l_caution": "The percentile interval excludes zero but the centered bootstrap p=0.05997 exceeds 0.05. Report as edge/inconclusive, not as a significant L2 advantage.",
+  "mask_caution": "Mask audit is recorded by the training script; no masked-sequence digest was archived. The audit verifies channel counts and local_ci preservation at training time.",
+  "confirmatory": false,
+  "evidence_role": "retrospective_mechanism_2024"
+}

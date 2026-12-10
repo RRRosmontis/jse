@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "checks": {
+    "method_mae_reproduced": true,
+    "pressure_primary_reproduced": true,
+    "strategy_rows": true,
+    "raw_file_count": true
+  },
+  "primary_checks": [
+    {
+      "unit": "msgnet__natural",
+      "difference_error": 1.0061396160665481e-16,
+      "ci95_low_error": 2.0816681711721685e-16,
+      "ci95_high_error": 1.5959455978986625e-16
+    },
+    {
+      "unit": "msgnet__augmented",
+      "difference_error": 1.3877787807814457e-17,
+      "ci95_low_error": 5.724587470723463e-17,
+      "ci95_high_error": 0.0
+    },
+    {
+      "unit": "timexer__natural",
+      "difference_error": 2.220446049250313e-16,
+      "ci95_low_error": 1.0408340855860843e-17,
+      "ci95_high_error": 1.0928757898653885e-16
+    },
+    {
+      "unit": "timexer__augmented",
+      "difference_error": 0.0,
+      "ci95_low_error": 2.0816681711721685e-16,
+      "ci95_high_error": 2.7755575615628914e-16
+    }
+  ],
+  "input_hashes": {
+    "materials/next_experiments/runs/e1_strong_baselines_20261125_v2/errors_seed_averaged_e1.csv": "14f303c1e668c8b8eaa5107dfec539223bad91ec1dac9f15ec05ff11b911901f",
+    "materials/实验交接_20261120/核查资料/econ.csv": "6f62a712f0eddcffc587a63c5a28ffd27b26e73f9c51da4de7a3696efe600923",
+    "materials/next_experiments/inputs/remote_pressure_method_predictions_20261125.tar.gz": "662d32017431605120aa1724c0c9b4013a28bcf576c2758ec8d5efade23734ad",
+    "materials/next_experiments/runs/e4a_pressure_decomposition_20261125/method_mae_e4a.csv": "74af518edb2a7671cd2f4ce30ee2b08a68023dda196d6a18222057c15c5ae439",
+    "materials/next_experiments/runs/e4a_pressure_decomposition_20261125/unit_primary_e4a.csv": "4a98cd8c51146ccfa447ab1c227845db9da202a457048fbd7eb83ef6ba8cc06e"
+  },
+  "raw_member_hashes_file": "raw_member_hashes.json",
+  "raw_member_hashes_sha256": "fdab3beef1bbd3166f2021b945d6cb4589775c573c9bae299fb6ecd696febe47",
+  "raw_member_count": 264,
+  "script_sha256": "01e294862bb766a2364d745340f7ebaf24455c89efc31e24e717882d836f94ff",
+  "protocol_sha256": "e45c9474eb78df7c397f9d48c73230079d69b8b34351eee7a7cc195c49cb1875",
+  "evidence_role": "retrospective_robustness_2024"
+}
